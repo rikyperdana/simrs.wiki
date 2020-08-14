@@ -3,72 +3,72 @@ Ini adalah contoh dokumen dari setiap collection yang digunakan dalam aplikasi S
 # Patients
 ```
 {
-  _id: '',
-  updated: 0
+  _id: '2d2qu5r7e0qp52kdcjfbp',
+  updated: 1590416308426
   identitas: {
     no_mr: 123456
     no_antrian: 'A1',
     alias: 1, 
-    nama_lengkap: '',
-    ktp: 0,
-    bpjs: 0,
-    tanggal_lahir: 0,
-    tempat_lahir: 0,
+    nama_lengkap: 'Riky Perdana',
+    ktp: 1471071611890001,
+    bpjs: 123456789987651,
+    tanggal_lahir: 627152400000,
+    tempat_lahir: 'Pekanbaru',
     kelamin: 1,
     agama: 1,
     nikah: 1,
     pendidikan: 1,
     darah: 1,
     pekerjaan: 1,
-    tempat_tinggal: '',
-    kontak: 0,
+    tempat_tinggal: 'Jln. Tamansari No. 1A',
+    kontak: 8117696000,
     keluarga: {
-      ayah: '',
-      ibu: '',
-      pasangan: ''
+      ayah: 'Benjamin Syuaib',
+      ibu: 'Titik Puspa',
+      pasangan: 'Pevita Pearce'
     },
-    petugas: '',
-    tanggal_input: 0
+    petugas: '0njzol9ih4ms42t9tvq4w',
+    tanggal_input: 1597229732739
   },
   rawatJalan: [
     {
-      idrawat: '',
-      tanggal: 0,
-      no_antrian: 0,
+      idrawat: '9x8s3j6p8y898vibnm3c6q',
+      tanggal: 1597229732742,
+      no_antrian: 'P1',
       cara_bayar: 1,
       no_sep: 1,
       klinik: 1,
-      rujukan: '',
-      sumber_rujukan: '',
-      penanggungjawab: '',
+      rujukan: 2,
+      sumber_rujukan: 'RSUD Arifin Achmad',
+      penanggungjawab: 'Sendiri',
       soapPerawat: {
-        anamnesa: '',
+        anamnesa: 'batuk kering tidak berdahak',
         fisik: {
           tekanan_darah: {
-            systolic: 0,
-            diastolic: 0
+            systolic: 120,
+            diastolic: 80
           },
-          nadi: 0,
-          suhu: 0,
+          nadi: 90,
+          suhu: 36.5,
           pernapasan: 0,
-          tinggi: 0,
-          berat: 0,
+          tinggi: 170,
+          berat: 68,
           lila: 0
         },
-        tracer: '',
-        perawat: ''
+        tracer: 'R/12',
+        perawat: 'dy7mh8wlnkbnbfro8kl40n'
       },
       soapDokter: {
-        anamnesa: '',
+        anamnesa: 'tenggorokan pasien gatal',
         diagnosa: [
           {
-            text: '',
-            code: ''
+            text: 'infeksi tenggorokan',
+            code: 'F11'
           },
         ],
         tindakan: [
           {
-            idtindakan: '',
+            idtindakan: 'mldv8bva5rsfln38tour3i',
             jadwal: 0,
             code: ''
           }
