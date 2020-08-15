@@ -53,3 +53,24 @@ A: Sayang sekali tidak bisa. Sistem ini dirancang untuk mengautomasi pekerjaan a
 Q: Dokter ingin meresepkan jenis obat tertentu yang memang tidak tersedia dalam sistem, bagaimana?
 
 A: Silahkan tuliskan resep secara manual di atas kertas atau blanko resep untuk ditebus sendiri oleh pasien di apotek luar.
+***
+Q: Bagaimana jika dokter ingin mengubah isi resep bila sudah terlanjur tersimpan oleh sistem?
+
+A: Sayang sekali tidak bisa. Sebelum menyimpan isi form SOAP, sistem akan bertanya dulu kepada dokter apakah yakin untuk menyimpan form tersebut. Dengan mengonfirmasinya maka sistem telah menganggap dokter komitmen dengan informasi yang diisikan. Lagipula ada kemungkinan obat yang diresepkan sudah terlanjur dikeluarkan oleh apotek dan dikonsumsi oleh pasien saat dokter baru ingin mengubahnya.
+***
+Q: Bagaimana kalau obat yang diresepkan dokter dalam sistem tidak dapat dikeluarkan oleh apotek karena stok di apotek akan obat yang diminta kosong?
+
+A: Hal ini seharusnya tidak terjadi, karena sistem kepada dokter hanya menyediakan pilihan obat yang sudah pasti tersedia stoknya di apotik sesuai catatan sistem. Bila hal ini terjadi maka ada ketidakselarasan antara catatan stok dengan kondisi stok sesungguhnya.
+***
+Q: Bagaimana kalau apoteker ingin menyarankan kepada dokter untuk mengubah isi resep karena tidak bisa mengeluarkan stok obat yang diminta?
+
+A: Silahkan baca kembali kedua jawaban diatas.
+***
+Q: Rumah Sakit kami melakukan pengadaan obat dengan menggunakan dua (atau lebih) sumber anggaran yang berbeda. Bisakah kami atau komputer menentukan obat dari sumber anggaran mana yang akan keluar?
+
+A: Sistem ini agnostik terhadap sumber anggaran barang, seluruh batch yang ada di dalam 1 jenis barang akan seslalu diperlakukan setara oleh sistem.
+***
+Q: Petugas farmasi ingin mengembalikan sebagaian isi sebuah batch kepada PBF karena alasan tertentu, bagaimana?
+
+A: Menekan tombol 'Retur Batch' pada menu rincian batch akan memutasikan seluruh isi batch tersebut ke status retur. Tidak ada/belum ada opsi untuk memindahkannya secara parsial.
+***
