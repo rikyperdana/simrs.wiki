@@ -4,7 +4,7 @@ A: Tombol tambah pasien baru hanya akan muncul setelah petugas pendaftaran melak
 ***
 Q: Bagaimana jika seorang pasien meminta batal pelayanan poliklinik yang telah dipilih?
 
-A: Seorang admin pendaftaran mencari nama pasien tersebut di menu pendaftaran, buka tab rawat jalan, dan klik tombol hapus. Dengan demikian sistem akan menghapus catatan kunjungan yang ditunjuk. BIla pasien tersebut telah membayar registrasi kunjungan poliklinik maka catatan tagihan pembayarannya untuk kunjungan tersebut turt terhapus dan pengembalian dana dapat dilakukan diluar sistem.
+A: Seorang admin pendaftaran mencari nama pasien tersebut di menu pendaftaran, buka tab rawat jalan, dan klik tombol hapus. Dengan demikian sistem akan menghapus catatan kunjungan yang ditunjuk. Bila pasien tersebut telah membayar registrasi kunjungan poliklinik maka catatan tagihan pembayarannya untuk kunjungan tersebut turut terhapus dan pengembalian dana dapat dilakukan diluar sistem.
 ***
 Q: Pada tagihan pembayaran kasir mengapa muncul angka 0 pada harga obat?
 
@@ -38,3 +38,10 @@ Q: Dokter ingin seorang pasien untuk konsultasi ke poliklinik lain yang ia tunju
 
 A: Pada form SOAP dokter, berikan pilihan poliklinik tertentu yang akan dituju pasien tersebut pada field 'rujuk'. Nama pasien tersebut akan segera muncul pada antrian poliklinik yang ditunjuk tersebut. Bila cara bayar yang dipilih oleh pasien tersebut adalah BPJS atau asuransi lainnya, maka dapat langsung mengantri pada poli yang ditunjuk, sementara bila cara bayar umum maka pasien tersebut harus melunasi terlebih dahulu tagihan pendaftaran poliklinik di kasir, baru lanjut mengantri di poliklinik tujuan.
 ***
+Q: Bagaimana bila seorang dokter ingin memberikan obat yang diresepkan untuk pasien inap yang bersumber dari apotik?
+
+A: Pada saat dokter menambahkan observasi dan mengisikan SOAP digitalnya, dokter dapat menginputkan data resep yang nantinya akan dikeluarkan oleh apotik, setelah informasi SOAP disimpan salah satu perawat dapat mengambil obat tersebut di apotik mewakili pasien. Sementara bila pasien mengonsumsi obat yang memang tersedia di instalasi rawat inap, maka butuh catatan fisik untuk ditagihkan kepada pasien tersebut setelah keluar dari rawat inap untuk diinputkan sebagai biaya tambahan oleh petugas kasir.
+***
+Q: Obat yang ingin diresepkan oleh dokter untuk seorang pasien tidak tersedia pada pilihan obat dalam form SOAP?
+
+A: Dokter diberikan izin akses ke menu Storage untuk melihat pilihan obat yang tersedia di apotik dan gudang. Bisa jadi jenis obat tersebut memang belum ada di rumah sakit, atau bila jenis barangnya ada maka kemungkinan disebabkan oleh beberapa hal berikut: 1. dari seluruh batch yang tersedia atas jenis obat tersebut semuanya sudah masuk masa expired date, 2. dari catatan batch yang tersedia stok apotiknya kosong atau dari seluruh batch yang tersedia semuanya sudah diretur, 3. kombinasi dari beberapa kemungkinan diatas. Dokter dapat mengingatkan kebutuhan ragam obatnya kepada apoteker, setelah apoteker menyelesaikan amprah jenis barang ke gudang farmasi maka pilihan obat yang diinginkan tersebut akan kembali tersedia pada form SOAP digital bagi dokter.
