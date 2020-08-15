@@ -44,4 +44,12 @@ A: Pada saat dokter menambahkan observasi dan mengisikan SOAP digitalnya, dokter
 ***
 Q: Obat yang ingin diresepkan oleh dokter untuk seorang pasien tidak tersedia pada pilihan obat dalam form SOAP?
 
-A: Dokter diberikan izin akses ke menu Storage untuk melihat pilihan obat yang tersedia di apotik dan gudang. Bisa jadi jenis obat tersebut memang belum ada di rumah sakit, atau bila jenis barangnya ada maka kemungkinan disebabkan oleh beberapa hal berikut: 1. dari seluruh batch yang tersedia atas jenis obat tersebut semuanya sudah masuk masa expired date, 2. dari catatan batch yang tersedia stok apotiknya kosong atau dari seluruh batch yang tersedia semuanya sudah diretur, 3. kombinasi dari beberapa kemungkinan diatas. Dokter dapat mengingatkan kebutuhan ragam obatnya kepada apoteker, setelah apoteker menyelesaikan amprah jenis barang ke gudang farmasi maka pilihan obat yang diinginkan tersebut akan kembali tersedia pada form SOAP digital bagi dokter.
+A: Dokter diberikan izin akses ke menu Storage untuk melihat pilihan obat yang tersedia di apotik dan gudang. Bisa jadi jenis obat tersebut memang belum ada di rumah sakit, atau bila jenis barangnya ada maka kemungkinan disebabkan oleh beberapa hal berikut: 1. dari seluruh batch yang tersedia atas jenis obat tersebut semuanya sudah masuk masa expired date, 2. dari catatan batch yang tersedia stok apotiknya kosong, 3. dari seluruh batch yang tersedia semuanya sudah diretur, 4. kombinasi dari beberapa kemungkinan diatas. Dokter dapat mengingatkan kebutuhan ragam obatnya kepada apoteker, setelah apoteker menyelesaikan amprah jenis barang ke gudang farmasi maka pilihan obat yang diinginkan tersebut akan kembali tersedia pada form SOAP digital bagi dokter.
+***
+Q:  Bisakah dokter memilih merek obat tertentu dalam resep yang akan dikeluarkan oleh apoteker?
+
+A: Sayang sekali tidak bisa. Sistem ini dirancang untuk mengautomasi pekerjaan apoteker dalam pengeluaran obat. Sistem hanya mempertimbangkan jumlah stok dan tanggal kadaluarsa dari seluruh batch yang ada di dalam jenis obat tertentu. Sistem ini agnostik terhadap merek.
+***
+Q: Dokter ingin meresepkan jenis obat tertentu yang memang tidak tersedia dalam sistem, bagaimana?
+
+A: Silahkan tuliskan resep secara manual di atas kertas atau blanko resep untuk ditebus sendiri oleh pasien di apotek luar.
