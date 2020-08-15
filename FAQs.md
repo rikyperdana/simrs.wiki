@@ -74,3 +74,14 @@ Q: Petugas farmasi ingin mengembalikan sebagaian isi sebuah batch kepada PBF kar
 
 A: Menekan tombol 'Retur Batch' pada menu rincian batch akan memutasikan seluruh isi batch tersebut ke status retur. Tidak ada/belum ada opsi untuk memindahkannya secara parsial.
 ***
+Q: Kami dari instalasi-instalasi selain apotek yang mengamprah berang ke gudang farmasi apakah mendapatkan catatan stok juga seperti apotek?
+
+A: Seistem hanya mendukung pencatatan stok untuk gudang farmasi dan apotek. Seluruh instalasi lain yang mengamprah ke gudang farmasi akan dianggap sebagai obat/barang habis dipakai oleh sistem. Hal ini demi mempermudah pengeluaran stok di instalasi karena tidak harus melalui izin sistem.
+***
+Q: Pada saat pelayanan di poliklinik, kami (perawat & dokter) menggunakan obat/bhp yang memang sudah tersedia di dalam poliklinik, bagaimana cara penagihannya kepada pasien?
+
+A: Sebagaimana yang telah diterangkan dalam jawaban sebelumnya, stok obat selain dari gudang farmasi dan apotik tidak dikelola oleh sistem untuk mempermudah pengeluaran dan penggunaannya. Maka bila ingin ditagihkan ke kasir atau untuk lampiran pengklaiman asuransi sebaiknya ada catatan tertulis akan obat/bhp instalasi yang terpakai.
+***
+Q: Bagaimana cara menginputkan obat resep yang harus dibuat menjadi puyer?
+
+A: Dokter dapat memilih obat apa saja yang akan diracik menjadi puyer oleh apoteker dengan menentukan obat mana dan jumlah berapa. Kolom pyer pada form obat adalah sebagai kode unik puyer yang akan dicampurkan/dibagi. Sebagai contoh: seorang dokter ingin meresepkan 10 bungkus pyer yang bahannya terdiri dari 6 butir Parasetamol 500mg dan 5 butir Asmacare 200mg (tidak untuk ditiru ya). Maka diinputkan ke dalam form masing-masing obat dan jumlahnya, dan isikan pada masing-masing kolom puyer keterangan seperti 'Puyer A: 10 puyer'. Lakukan hal yang sama untuk puyer yang berbeda dengan mengganti kode unik puyernya. Dalam hal ini dokter harus menentukan sendiri jumlah item masing-masing-obat yang akan dikeluarkan oleh apotik untuk mencukupi kandungan obat dalam puyer tersebut. Catatan: jumlah obat tidak bisa pecahan/desimal, silahkan lakukan pembulatan keatas untuk memastikan ketercukupan bahan puyer. BIla masih kurang rinci, silahkan buat catatan tertulis untuk apoteker.
