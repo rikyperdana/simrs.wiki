@@ -8,11 +8,11 @@ A: Seorang admin pendaftaran mencari nama pasien tersebut di menu pendaftaran, b
 ***
 Q: Pada tagihan pembayaran kasir mengapa muncul angka 0 pada harga obat?
 
-A: Sistem hanya bisa menetapkan harga obat yang harus dibayar setelah apoteker mengkonfirmasi penyerahan obat untuk pasien tersebut. Maka pasien mengkonfirmasi kepada apoteker apakah akan lanjut menerima obat atau tidak. BIla dikonfirmasi maka harga akan kembali muncul pada rincian tagihan biaya pada halaman kasir. Sedangkan bila pembayaran dilanjutkan sementra angka harga obat masih 0 maka secara otomatis penyerahan obat ditolak pasien.
+A: Sistem hanya bisa menetapkan harga obat yang harus dibayar setelah apoteker mengkonfirmasi penyerahan obat untuk pasien tersebut. Maka pasien mengkonfirmasi kepada apoteker apakah akan lanjut menerima obat atau tidak. Bila dikonfirmasi maka harga akan kembali muncul pada rincian tagihan biaya pada halaman kasir. Sedangkan bila pembayaran dilanjutkan sementra angka harga obat masih 0 maka secara otomatis penyerahan obat dianggap sistem ditolak pasien.
 ***
 Q: Ada beberapa biaya yang tidak secara otomatis ditagihkan oleh sistem. Bagaimana menambahkannya?
 
-A: Pada modal Rincian Biaya tersedia tombol lTambahan Biaya yang ketika diklik petugas kasir bisa mencantumkan item tagihan berikut biayanya. Setelah disimpan, sistem akan menjumlahkan perhitungan tagihan yang otomatis dan item tagihan tambahan sebelunya.
+A: Pada modal Rincian Biaya tersedia tombol 'Tambahan Biaya' yang ketika diklik petugas kasir bisa mencantumkan item tagihan berikut biayanya. Setelah disimpan, sistem akan menjumlahkan perhitungan tagihan yang otomatis dan item tagihan tambahan sebelunya.
 ***
 Q: Bagimana bila rumah sakit ingin memberikan diskon khusus untuk tagihan pasien tertentu?
 
