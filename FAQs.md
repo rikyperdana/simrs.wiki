@@ -1,3 +1,6 @@
+Berikut ini adalah daftar pertanyaan yang sering atau akan sering ditanyakan pada masa implementasi SIMRS.dev di Rumah Sakit.
+Mohon baca secara utuh untuk pemahaman menyeluruh tentang cara kerja sistem ini.
+
 Q: Kenapa tidak muncul tombol 'Pasien Baru' di menu Pendaftaran?
 
 A: Tombol tambah pasien baru hanya akan muncul setelah petugas pendaftaran melakukan pencarian pasien berdasarkan nama atau No. MR terlebih dahulu. Sistem ini sengaja dirancang demikian untuk membantu mencegah/memperkecil kemungkinan kekeliruan penginputan rekam medis baru untuk pasien yang pernah berobat sebelumnya.
@@ -129,3 +132,6 @@ A: Sistem ini menyediakan fitur untuk cetak berkas SOAP yang mengandung seluruh 
 Q: Bagaimana cara petugas farmasi mengubah angka stok suatu batch?
 
 A: Mutasi nilai stok hanya bisa dilakukan oleh logika sistem (melalui amprahan / pengeluaran obat apotik). Bila keberadaan sebuah batch tidak diinginkan di dalam sistem, silahkan admin farmasi untuk menghapus batch tersebut (sistem akan melupakan batch tersebut pernah ada).
+***
+
+Bila ada pertanyaan yang masih belum terwakili oleh contoh kasus diatas, silahkan sampaikan kepada developer untuk ditambahkan ke dalam halaman ini. Terimakasih.
