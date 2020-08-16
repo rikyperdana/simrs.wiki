@@ -1,6 +1,7 @@
 Berikut ini adalah daftar pertanyaan yang sering atau akan sering ditanyakan pada masa implementasi SIMRS.dev di Rumah Sakit.
 Mohon baca secara utuh untuk pemahaman menyeluruh tentang cara kerja sistem ini.
 
+## Tentang Pendaftaran
 Q: Kenapa tidak muncul tombol 'Pasien Baru' di menu Pendaftaran?
 
 A: Tombol tambah pasien baru hanya akan muncul setelah petugas pendaftaran melakukan pencarian pasien berdasarkan nama atau No. MR terlebih dahulu. Sistem ini sengaja dirancang demikian untuk membantu mencegah/memperkecil kemungkinan kekeliruan penginputan rekam medis baru untuk pasien yang pernah berobat sebelumnya.
@@ -9,6 +10,8 @@ Q: Bagaimana jika seorang pasien meminta batal pelayanan poliklinik yang telah d
 
 A: Seorang admin pendaftaran mencari nama pasien tersebut di menu pendaftaran, buka tab rawat jalan, dan klik tombol hapus. Dengan demikian sistem akan menghapus catatan kunjungan yang ditunjuk. Bila pasien tersebut telah membayar registrasi kunjungan poliklinik maka catatan tagihan pembayarannya untuk kunjungan tersebut turut terhapus dan pengembalian dana dapat dilakukan diluar sistem.
 ***
+
+## Tentang Kasir
 Q: Pada tagihan pembayaran kasir mengapa muncul angka 0 pada harga obat?
 
 A: Sistem hanya bisa menetapkan harga obat yang harus dibayar setelah apoteker mengkonfirmasi penyerahan obat untuk pasien tersebut. Maka pasien mengkonfirmasi kepada apoteker apakah akan lanjut menerima obat atau tidak. Bila dikonfirmasi maka harga akan kembali muncul pada rincian tagihan biaya pada halaman kasir. Sedangkan bila pembayaran dilanjutkan sementra angka harga obat masih 0 maka secara otomatis penyerahan obat dianggap sistem ditolak pasien.
@@ -25,6 +28,8 @@ Q: Setelah selesai pelayanan oleh dokter dan mendapat tindakan, pasien pulang ta
 
 A: Seharusnya hal ini dapat dihindari dengan melakukan pemanduan pasien ke kasir untuk penyelesaian tagihan. Pada halaman kasir akan terus muncul hingga pembayaran dilunasi, tapi bila tidak memungkinkan juga maka riwayat tagihan tersebut dapat dihapus dari sistem sebagaimana seorang admin pendaftaran menghapus riwayat layanan.
 ***
+
+## Tentang Rekam Medis
 Q: Pada menu rekam medis, Rincian Kunjungan pasien tidak dapat dibuka/diisi SOAPnya. Kenapa?
 
 A: Bila pasien tersebut memilih cara bayar umum maka pastikan pasien tersebut telah melunasi biaya pendaftaran poliklinik di menu kasir.
@@ -37,10 +42,16 @@ Q: Bagaimana peranan berkas rekam medis dalam sistem ini?
 
 A: Sistem ini berupaya seoptimal mungkin untuk memanfaatkan teknologi informasi untuk menyimpan, mengelola, dan menyajikan informasi rekam medis secara digital untuk mempermudah pekerjaan seluruh user di rumah sakit. Walau demikian tidak berarti berkas rekam medis fisik kehilangan peranannya dalam sistem. Terdapat beberapa hal terkait rekam medis fisik yang belum didukung atau tidak direncanakan untuk diambil alih secara digital oleh sistem, seperti pengkajian khusus spesialistik, berkas perencanaan anestesi dan berdah, dan dokumen medis spesifik lainnya yang tidak urgen untuk didigitalisir. Maka untuk mendukung berkas rekam medik fisik tersebut sistem ini menyediakan kolom isian 'File Tracer' pada form SOAP digital baik bagi perawat maupun dokter untuk mempermudah pencarian berkas berdasarkan kode rak pada halaman rekam medis digitalnya.
 ***
+Q: Apakah petugas medis masih harus menuliskan isi berkas rekam medis secara manual bila sudah ada yang versi digital dalam sistem?
+
+A: Sistem ini menyediakan fitur untuk cetak berkas SOAP yang mengandung seluruh informasi yang diinput oleh tenaga medis ke dalam sistem. Untuk informasi lainnya yang tidak/belum tercakup di dalam sistem, silahkan tulis berkasnya secara manual dan melampirkan kode berkas sesuai dengan yang tertera di SOAP digital.
+***
 Q: Dokter ingin seorang pasien untuk konsultasi ke poliklinik lain yang ia tunjuk, bagaimana prosedurnya?
 
 A: Pada form SOAP dokter, berikan pilihan poliklinik tertentu yang akan dituju pasien tersebut pada field 'rujuk'. Nama pasien tersebut akan segera muncul pada antrian poliklinik yang ditunjuk tersebut. Bila cara bayar yang dipilih oleh pasien tersebut adalah BPJS atau asuransi lainnya, maka dapat langsung mengantri pada poli yang ditunjuk, sementara bila cara bayar umum maka pasien tersebut harus melunasi terlebih dahulu tagihan pendaftaran poliklinik di kasir, baru lanjut mengantri di poliklinik tujuan.
 ***
+
+## Tentang Resep & Farmasi
 Q: Bagaimana bila seorang dokter ingin memberikan obat yang diresepkan untuk pasien inap yang bersumber dari apotik?
 
 A: Pada saat dokter menambahkan observasi dan mengisikan SOAP digitalnya, dokter dapat menginputkan data resep yang nantinya akan dikeluarkan oleh apotik, setelah informasi SOAP disimpan salah satu perawat dapat mengambil obat tersebut di apotik mewakili pasien. Sementara bila pasien mengonsumsi obat yang memang tersedia di instalasi rawat inap, maka butuh catatan fisik untuk ditagihkan kepada pasien tersebut setelah keluar dari rawat inap untuk diinputkan sebagai biaya tambahan oleh petugas kasir.
@@ -89,6 +100,16 @@ Q: Bagaimana cara menginputkan obat resep yang harus dibuat menjadi puyer?
 
 A: Dokter dapat memilih obat apa saja yang akan diracik menjadi puyer oleh apoteker dengan menentukan obat mana dan jumlah berapa. Kolom puyer pada form obat adalah sebagai kode unik puyer yang akan dicampurkan/dibagi. Sebagai contoh: seorang dokter ingin meresepkan 10 bungkus puyer yang bahannya terdiri dari 6 butir Parasetamol 500mg dan 5 butir Asmacare 200mg (sekedar contoh). Maka diinputkan ke dalam form masing-masing obat dan jumlahnya, dan isikan pada masing-masing kolom puyer keterangan seperti 'Puyer A: 10 puyer'. Lakukan hal yang sama untuk puyer yang berbeda dengan mengganti kode unik puyernya. Dalam hal ini dokter harus menentukan sendiri jumlah item masing-masing obat yang akan dikeluarkan oleh apotik untuk mencukupi kandungan obat dalam puyer tersebut. Catatan: jumlah obat tidak bisa pecahan/desimal, silahkan lakukan pembulatan keatas untuk memastikan ketercukupan bahan puyer. Bila masih kurang rinci untuk keterangan yang lebih kompleks (ex: mf pulv dtd), silahkan buat catatan tertulis untuk apoteker.
 ***
+Q: Memang kenapa kalau apoteker menyerahkan obat resep ke pasien tidak sesuai dengan instruksi sistem?
+
+A: Niscaya pencatatan stok di dalam sistem akan terganggu dan akan mempercepat siklus stok opname.
+***
+Q: Bagaimana cara petugas farmasi mengubah angka stok suatu batch?
+
+A: Mutasi nilai stok hanya bisa dilakukan oleh logika sistem (melalui amprahan / pengeluaran obat apotik). Bila keberadaan sebuah batch tidak diinginkan di dalam sistem, silahkan admin farmasi untuk menghapus batch tersebut (sistem akan melupakan batch tersebut pernah ada).
+***
+
+## Tentang IGD dan Rawat Inap
 Q: Bagaimana cara melayani pasien yang masuk ke IGD melalui sistem?
 
 A: Nama pasien tersebut hanya akan muncul di daftar pasien IGD setelah petugas pendaftaran meregistrasikannya ke layanan IGD. Skenario pertama, perawat atau keluarga yang mewakili pasien meregistrasikan identitas pasien di loket pendaftaran. Skenario kedua (bila pasien tersebut datang sendiri), sementara SOAP dapat ditulis secara manual pada blanko SOAP dan setelah selesai dari GID pasien pendaftarkan dirinya ke loket pendaftaran untuk melaporkan bahwa sudah mendapatkan pelayanan IGD. Bila pasien ingin dibekali obat, dokter menginputkan daftar obatnya ke dalam form SOAP digital. Bila ada obat/bhp yang terpakai selama masa pelayanan maka silahkan buat catatan tertulis untuk disampaikan ke petugas kasir.
@@ -97,6 +118,8 @@ Q: Pasien yang sedang menginap ingin pindah bed atau pindah kelas, bagaimana?
 
 A: Sejauh ini sistem belum menyediakan fungsi perpindahan bed. Mungkin akan dipertimbangkan untuk pengembangan kedepannya.
 ***
+
+## Tentang User
 Q: Sistem mencatat bahwa saya (merespon amprah/menyerahkan obat/menjual obat/menerima uang di kasir), tapi saya yakin tidak melakukannya, bagaimana?
 
 A: Jika user tersebut memang jujur, bisa jadi akunnya telah digunakan oleh orang lain tanpa disadarii. Penting bagi user untuk senantiasa melindungi akunnya dengan logout saat tidak digunakan dan menjaga kerahasiaan password. Silahkan ganti password secara berkala secara mandiri di menu profil atau meminta bantuan admin manajemen untuk melakukannya.
@@ -104,15 +127,14 @@ A: Jika user tersebut memang jujur, bisa jadi akunnya telah digunakan oleh orang
 Q: Dokter tidak mampu atau tidak bersedia untuk menginput data SOAP secara digital, bagaimana?
 
 A: Hal ini dapat dipahami/dimaklumi. Dokter dapat mengizinkan perawat untuk mengisikan SOAP elektronik mewakili dokter. Namun isi dari SOAP elektronik tersebut tetap tanggungjawab DPJP.
-***
-Q: Memang kenapa kalau apoteker menyerahkan obat resep ke pasien tidak sesuai dengan instruksi sistem?
 
-A: Niscaya pencatatan stok di dalam sistem akan terganggu dan akan mempercepat siklus stok opname.
 ***
 Q: Salah seorang pegawai kami sudah tidak bekerja lagi di Rumah Sakit ini, bagaimana untuk mencegah ia login ke dalam sistem ini lagi?
 
 A: Pada halaman manajemen user, cari nama user tersebut, update akunnya dengan mengganti status keaktifan menjadi 'non-aktif'
 ***
+
+## Tentang Sistem
 Q: Kami ingin mengganti susunan bed pada rawat inap, bagaimana?
 
 A: Minta kepada programmer Rumah Sakit atau developer untuk mengganti isi variabel `beds` pada jile `development/inpatient.js`. Kemudian pada terminal lakukan `npm run bundle` untuk menyiapkan aplikasi versi produksi.
@@ -124,14 +146,6 @@ A: Minta kepada programmer Rumah Sakit atau developer untuk mengubah isi propert
 Q: Bagaimana cara mengaktifkan modul radiologi dan laboratorium?
 
 A: Sementara kedua fitur tersebut termasuk ke dalam versi beta. Maka jika ingin diaktifkan, seluruh user di Rumah Sakit secara bersama-sama mengaktifkan versi beta dari menu profil.
-***
-Q: Apakah petugas medis masih harus menuliskan isi berkas rekam medis secara manual bila sudah ada yang versi digital dalam sistem?
-
-A: Sistem ini menyediakan fitur untuk cetak berkas SOAP yang mengandung seluruh informasi yang diinput oleh tenaga medis ke dalam sistem. Untuk informasi lainnya yang tidak/belum tercakup di dalam sistem, silahkan tulis berkasnya secara manual dan melampirkan kode berkas sesuai dengan yang tertera di SOAP digital.
-***
-Q: Bagaimana cara petugas farmasi mengubah angka stok suatu batch?
-
-A: Mutasi nilai stok hanya bisa dilakukan oleh logika sistem (melalui amprahan / pengeluaran obat apotik). Bila keberadaan sebuah batch tidak diinginkan di dalam sistem, silahkan admin farmasi untuk menghapus batch tersebut (sistem akan melupakan batch tersebut pernah ada).
 ***
 
 Bila ada pertanyaan yang masih belum terwakili oleh contoh kasus diatas, silahkan sampaikan kepada developer untuk ditambahkan ke dalam halaman ini. Terimakasih.
