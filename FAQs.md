@@ -85,3 +85,28 @@ A: Sebagaimana yang telah diterangkan dalam jawaban sebelumnya, stok obat selain
 Q: Bagaimana cara menginputkan obat resep yang harus dibuat menjadi puyer?
 
 A: Dokter dapat memilih obat apa saja yang akan diracik menjadi puyer oleh apoteker dengan menentukan obat mana dan jumlah berapa. Kolom puyer pada form obat adalah sebagai kode unik puyer yang akan dicampurkan/dibagi. Sebagai contoh: seorang dokter ingin meresepkan 10 bungkus puyer yang bahannya terdiri dari 6 butir Parasetamol 500mg dan 5 butir Asmacare 200mg (sekedar contoh). Maka diinputkan ke dalam form masing-masing obat dan jumlahnya, dan isikan pada masing-masing kolom puyer keterangan seperti 'Puyer A: 10 puyer'. Lakukan hal yang sama untuk puyer yang berbeda dengan mengganti kode unik puyernya. Dalam hal ini dokter harus menentukan sendiri jumlah item masing-masing obat yang akan dikeluarkan oleh apotik untuk mencukupi kandungan obat dalam puyer tersebut. Catatan: jumlah obat tidak bisa pecahan/desimal, silahkan lakukan pembulatan keatas untuk memastikan ketercukupan bahan puyer. Bila masih kurang rinci untuk keterangan yang lebih kompleks (ex: mf pulv dtd), silahkan buat catatan tertulis untuk apoteker.
+***
+Q: Bagaimana cara melayani pasien yang masuk ke IGD melalui sistem?
+
+A: Nama pasien tersebut hanya akan muncul di daftar pasien IGD setelah petugas pendaftaran meregistrasikannya ke layanan IGD. Skenario pertama, perawat atau keluarga yang mewakili pasien meregistrasikan identitas pasien di loket pendaftaran. Skenario kedua (bila pasien tersebut datang sendiri), sementara SOAP dapat ditulis secara manual pada blanko SOAP dan setelah selesai dari GID pasien pendaftarkan dirinya ke loket pendaftaran untuk melaporkan bahwa sudah mendapatkan pelayanan IGD. Bila pasien ingin dibekali obat, dokter menginputkan daftar obatnya ke dalam form SOAP digital. Bila ada obat/bhp yang terpakai selama masa pelayanan maka silahkan buat catatan tertulis untuk disampaikan ke petugas kasir.
+***
+Q: Pasien yang sedang menginap ingin pindah bed atau pindah kelas, bagaimana?
+
+A: Sejauh ini sistem belum menyediakan fungsi perpindahan bed. Mungkin akan dipertimbangkan untuk pengembangan kedepannya.
+***
+Q: Sistem mencatat bahwa saya (merespon amprah/menyerahkan obat/menjual obat/menerima uang di kasir), tapi saya yakin tidak melakukannya, bagaimana?
+
+A: Jika user tersebut memang jujur, bisa jadi akunnya telah digunakan oleh orang lain tanpa disadarii. Penting bagi user untuk senantiasa melindungi akunnya dengan logout saat tidak digunakan dan menjaga kerahasiaan password. Silahkan ganti password secara berkala secara mandiri di menu profil atau meminta bantuan admin manajemen untuk melakukannya.
+***
+Q: Dokter tidak mampu atau tidak bersedia untuk menginput data SOAP secara digital, bagaimana?
+
+A: Hal ini dapat dipahami/dimaklumi. Dokter dapat mengizinkan perawat untuk mengisikan SOAP elektronik mewakili dokter. Namun isi dari SOAP elektronik tersebut tetap tanggungjawab DPJP.
+***
+Q: Memang kenapa kalau apoteker menyerahkan obat resep ke pasien tidak sesuai dengan instruksi sistem?
+
+A: Niscaya pencatatan stok di dalam sistem akan terganggu dan akan mempercepat siklus stok opname.
+***
+Q: Salah seorang pegawai kami sudah tidak bekerja lagi di Rumah Sakit ini, bagaimana untuk mencegah ia login ke dalam sistem ini lagi?
+
+A: Pada halaman manajemen user, cari nama user tersebut, update akunnya dengan mengganti status keaktifan menjadi 'non-aktif'
+***
