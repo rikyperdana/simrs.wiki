@@ -110,3 +110,22 @@ Q: Salah seorang pegawai kami sudah tidak bekerja lagi di Rumah Sakit ini, bagai
 
 A: Pada halaman manajemen user, cari nama user tersebut, update akunnya dengan mengganti status keaktifan menjadi 'non-aktif'
 ***
+Q: Kami ingin mengganti susunan bed pada rawat inap, bagaimana?
+
+A: Minta kepada programmer Rumah Sakit atau developer untuk mengganti isi variabel `beds` pada jile `development/inpatient.js`. Kemudian pada terminal lakukan `npm run bundle` untuk menyiapkan aplikasi versi produksi.
+***
+Q: Kami ingin menambah/mengurangi ragam poliklinik, atau memperbaharui tarifnya, bagaimana?
+
+A: Minta kepada programmer Rumah Sakit atau developer untuk mengubah isi property `klinik` dan `tarif_klinik` file `development/selects.js`. Kemudian pada terminal lakukan `npm run bundle` untuk menyiapkan aplikasi versi produksi. Catatan: angka pada baris `tarif_klinik` mewakili tarif pada klinik yang tepat berada diatasnya.
+***
+Q: Bagaimana cara mengaktifkan modul radiologi dan laboratorium?
+
+A: Sementara kedua fitur tersebut termasuk ke dalam versi beta. Maka jika ingin diaktifkan, seluruh user di Rumah Sakit secara bersama-sama mengaktifkan versi beta dari menu profil.
+***
+Q: Apakah petugas medis masih harus menuliskan isi berkas rekam medis secara manual bila sudah ada yang versi digital dalam sistem?
+
+A: Sistem ini menyediakan fitur untuk cetak berkas SOAP yang mengandung seluruh informasi yang diinput oleh tenaga medis ke dalam sistem. Untuk informasi lainnya yang tidak/belum tercakup di dalam sistem, silahkan tulis berkasnya secara manual dan melampirkan kode berkas sesuai dengan yang tertera di SOAP digital.
+***
+Q: Bagaimana cara petugas farmasi mengubah angka stok suatu batch?
+
+A: Mutasi nilai stok hanya bisa dilakukan oleh logika sistem (melalui amprahan / pengeluaran obat apotik). Bila keberadaan sebuah batch tidak diinginkan di dalam sistem, silahkan admin farmasi untuk menghapus batch tersebut (sistem akan melupakan batch tersebut pernah ada).
