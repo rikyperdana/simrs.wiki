@@ -14,11 +14,11 @@ A: Seorang admin pendaftaran mencari nama pasien tersebut di menu pendaftaran, b
 ## Tentang Kasir
 Q: Pada tagihan pembayaran kasir mengapa muncul angka 0 pada harga obat?
 
-A: Sistem hanya bisa menetapkan harga obat yang harus dibayar setelah apoteker mengkonfirmasi penyerahan obat untuk pasien tersebut. Maka pasien mengkonfirmasi kepada apoteker apakah akan lanjut menerima obat atau tidak. Bila dikonfirmasi maka harga akan kembali muncul pada rincian tagihan biaya pada halaman kasir. Sedangkan bila pembayaran dilanjutkan sementra angka harga obat masih 0 maka secara otomatis penyerahan obat dianggap sistem ditolak pasien.
+A: Sistem hanya bisa menetapkan harga obat yang harus dibayar setelah apoteker mengkonfirmasi penyerahan obat untuk pasien tersebut. Maka pasien mengkonfirmasi kepada apoteker apakah akan lanjut menerima obat atau tidak. Bila dikonfirmasi maka harga akan kembali muncul pada rincian tagihan biaya pada halaman kasir. Sedangkan bila pembayaran dilanjutkan sementara angka harga obat masih 0 maka secara otomatis penyerahan obat dianggap sistem ditolak pasien.
 ***
 Q: Ada beberapa biaya yang tidak secara otomatis ditagihkan oleh sistem. Bagaimana menambahkannya?
 
-A: Pada modal Rincian Biaya tersedia tombol 'Tambahan Biaya' yang ketika diklik petugas kasir bisa mencantumkan item tagihan berikut biayanya. Setelah disimpan, sistem akan menjumlahkan perhitungan tagihan yang otomatis dan item tagihan tambahan sebelunya.
+A: Pada modal Rincian Biaya tersedia tombol 'Tambahan Biaya' yang ketika diklik petugas kasir bisa mencantumkan item tagihan berikut biayanya. Setelah disimpan, sistem akan menjumlahkan perhitungan tagihan yang otomatis dan item tagihan tambahan sebelumnya.
 ***
 Q: Bagimana bila rumah sakit ingin memberikan diskon khusus untuk tagihan pasien tertentu?
 
@@ -40,7 +40,7 @@ A: Daftar pasien yang tertera pada halaman antrian poliklinik hanya untuk menunj
 ***
 Q: Bagaimana peranan berkas rekam medis dalam sistem ini?
 
-A: Sistem ini berupaya seoptimal mungkin untuk memanfaatkan teknologi informasi untuk menyimpan, mengelola, dan menyajikan informasi rekam medis secara digital untuk mempermudah pekerjaan seluruh user di rumah sakit. Walau demikian tidak berarti berkas rekam medis fisik kehilangan peranannya dalam sistem. Terdapat beberapa hal terkait rekam medis fisik yang belum didukung atau tidak direncanakan untuk diambil alih secara digital oleh sistem, seperti pengkajian khusus spesialistik, berkas perencanaan anestesi dan berdah, dan dokumen medis spesifik lainnya yang tidak urgen untuk didigitalisir. Maka untuk mendukung berkas rekam medik fisik tersebut sistem ini menyediakan kolom isian 'File Tracer' pada form SOAP digital baik bagi perawat maupun dokter untuk mempermudah pencarian berkas berdasarkan kode rak pada halaman rekam medis digitalnya.
+A: Sistem ini berupaya seoptimal mungkin untuk memanfaatkan teknologi informasi untuk menyimpan, mengelola, dan menyajikan informasi rekam medis secara digital untuk mempermudah pekerjaan seluruh user di rumah sakit. Walau demikian tidak berarti berkas rekam medis fisik kehilangan peranannya dalam sistem. Terdapat beberapa hal terkait rekam medis fisik yang belum didukung atau tidak direncanakan untuk diambil alih secara digital oleh sistem, seperti pengkajian khusus spesialistik, berkas perencanaan anestesi dan bedah, dan dokumen medis spesifik lainnya yang tidak urgen untuk didigitalisir. Maka untuk mendukung berkas rekam medik fisik tersebut sistem ini menyediakan kolom isian 'File Tracer' pada form SOAP digital baik bagi perawat maupun dokter untuk mempermudah pencarian berkas berdasarkan kode rak pada halaman rekam medis digitalnya.
 ***
 Q: Apakah petugas medis masih harus menuliskan isi berkas rekam medis secara manual bila sudah ada yang versi digital dalam sistem?
 
@@ -48,7 +48,7 @@ A: Sistem ini menyediakan fitur untuk cetak berkas SOAP yang mengandung seluruh 
 ***
 Q: Dokter ingin seorang pasien untuk konsultasi ke poliklinik lain yang ia tunjuk, bagaimana prosedurnya?
 
-A: Pada form SOAP dokter, berikan pilihan poliklinik tertentu yang akan dituju pasien tersebut pada field 'rujuk'. Nama pasien tersebut akan segera muncul pada antrian poliklinik yang ditunjuk tersebut. Bila cara bayar yang dipilih oleh pasien tersebut adalah BPJS atau asuransi lainnya, maka dapat langsung mengantri pada poli yang ditunjuk, sementara bila cara bayar umum maka pasien tersebut harus melunasi terlebih dahulu tagihan pendaftaran poliklinik di kasir, baru lanjut mengantri di poliklinik tujuan.
+A: Pada form SOAP dokter, berikan pilihan poliklinik tertentu yang akan dituju pasien tersebut pada field 'Konsultasikan ke'. Nama pasien tersebut akan segera muncul pada antrian poliklinik yang ditunjuk tersebut. Bila cara bayar yang dipilih oleh pasien tersebut adalah BPJS atau asuransi lainnya, maka dapat langsung mengantri pada poli yang ditunjuk, sementara bila cara bayar umum maka pasien tersebut harus melunasi terlebih dahulu tagihan pendaftaran poliklinik di kasir, baru lanjut mengantri di poliklinik tujuan.
 ***
 
 ## Tentang Resep & Farmasi
@@ -58,7 +58,7 @@ A: Pada saat dokter menambahkan observasi dan mengisikan SOAP digitalnya, dokter
 ***
 Q: Obat yang ingin diresepkan oleh dokter untuk seorang pasien tidak tersedia pada pilihan obat dalam form SOAP?
 
-A: Dokter diberikan izin akses ke menu Storage untuk melihat pilihan obat yang tersedia di apotik dan gudang. Bisa jadi jenis obat tersebut memang belum ada di rumah sakit, atau bila jenis barangnya ada maka kemungkinan disebabkan oleh beberapa hal berikut: 1. dari seluruh batch yang tersedia atas jenis obat tersebut semuanya sudah masuk masa expired date, 2. dari catatan batch yang tersedia stok apotiknya kosong, 3. dari seluruh batch yang tersedia semuanya sudah diretur, 4. kombinasi dari beberapa kemungkinan diatas. Dokter dapat mengingatkan kebutuhan ragam obatnya kepada apoteker, setelah apoteker menyelesaikan amprah jenis barang ke gudang farmasi maka pilihan obat yang diinginkan tersebut akan kembali tersedia pada form SOAP digital bagi dokter.
+A: Dokter diberikan izin akses ke menu Storage untuk melihat pilihan obat yang tersedia di apotik dan gudang. Bisa jadi jenis obat tersebut memang belum ada di rumah sakit, atau bila jenis barangnya ada maka kemungkinan disebabkan oleh beberapa hal berikut: 1. dari seluruh batch yang tersedia atas jenis obat tersebut semuanya sudah masuk masa expired date, 2. dari catatan batch yang tersedia stok apotiknya kosong, 3. dari seluruh batch yang tersedia semuanya sudah diretur, 4. kombinasi dari beberapa kemungkinan diatas. Dokter dapat mengingatkan kebutuhan ragam obatnya kepada apoteker, setelah apoteker menyelesaikan amprah jenis barang tersebut ke gudang farmasi maka pilihan obat yang diinginkan tersebut akan kembali tersedia pada form SOAP digital bagi dokter.
 ***
 Q:  Bisakah dokter memilih merek obat tertentu dalam resep yang akan dikeluarkan oleh apoteker?
 
@@ -74,7 +74,7 @@ A: Sayang sekali tidak bisa. Sebelum menyimpan isi form SOAP, sistem akan bertan
 ***
 Q: Bagaimana kalau obat yang diresepkan dokter dalam sistem tidak dapat dikeluarkan oleh apotek karena stok di apotek akan obat yang diminta kosong?
 
-A: Hal ini seharusnya tidak terjadi, karena sistem kepada dokter hanya menyediakan pilihan obat yang sudah pasti tersedia stoknya di apotik sesuai catatan sistem. Bila hal ini terjadi maka ada ketidakselarasan antara catatan stok dengan kondisi stok sesungguhnya.
+A: Hal ini seharusnya tidak terjadi, karena kepada dokter sistem hanya menyediakan pilihan obat yang sudah pasti tersedia stoknya di apotik sesuai catatan sistem. Bila hal ini terjadi maka ada ketidakselarasan antara catatan stok dengan kondisi stok sesungguhnya.
 ***
 Q: Bagaimana kalau apoteker ingin menyarankan kepada dokter untuk mengubah isi resep karena tidak bisa mengeluarkan stok obat yang diminta?
 
@@ -90,9 +90,9 @@ A: Menekan tombol 'Retur Batch' pada menu rincian batch akan memutasikan seluruh
 ***
 Q: Kami dari instalasi-instalasi selain apotek yang mengamprah berang ke gudang farmasi apakah mendapatkan catatan stok juga seperti apotek?
 
-A: Seistem hanya mendukung pencatatan stok untuk gudang farmasi dan apotek. Seluruh instalasi lain yang mengamprah ke gudang farmasi akan dianggap sebagai obat/barang habis dipakai oleh sistem. Hal ini demi mempermudah pengeluaran stok di instalasi karena tidak harus melalui izin sistem.
+A: Sistem hanya mendukung pencatatan stok untuk gudang farmasi dan apotek. Seluruh instalasi lain yang mengamprah ke gudang farmasi akan dianggap sebagai obat/barang habis dipakai oleh sistem. Hal ini demi mempermudah pengeluaran stok di instalasi karena tidak harus melalui izin sistem.
 ***
-Q: Pada saat pelayanan di poliklinik, kami (perawat & dokter) menggunakan obat/bhp yang memang sudah tersedia di dalam poliklinik, bagaimana cara penagihannya kepada pasien?
+Q: Pada saat pelayanan di poliklinik, kami (perawat & dokter) menggunakan obat/bhp yang memang sudah tersedia di dalam poliklinik/IGD, bagaimana cara penagihannya kepada pasien?
 
 A: Sebagaimana yang telah diterangkan dalam jawaban sebelumnya, stok obat selain dari gudang farmasi dan apotik tidak dikelola oleh sistem untuk mempermudah pengeluaran dan penggunaannya. Maka bila ingin ditagihkan ke kasir atau untuk lampiran pengklaiman asuransi sebaiknya ada catatan tertulis akan obat/bhp instalasi yang terpakai.
 ***
@@ -122,7 +122,7 @@ A: Sejauh ini sistem belum menyediakan fungsi perpindahan bed. Mungkin akan dipe
 ## Tentang User
 Q: Sistem mencatat bahwa saya (merespon amprah/menyerahkan obat/menjual obat/menerima uang di kasir), tapi saya yakin tidak melakukannya, bagaimana?
 
-A: Jika user tersebut memang jujur, bisa jadi akunnya telah digunakan oleh orang lain tanpa disadarii. Penting bagi user untuk senantiasa melindungi akunnya dengan logout saat tidak digunakan dan menjaga kerahasiaan password. Silahkan ganti password secara berkala secara mandiri di menu profil atau meminta bantuan admin manajemen untuk melakukannya.
+A: Jika user tersebut memang jujur, bisa jadi akunnya telah digunakan oleh orang lain tanpa disadari. Penting bagi user untuk senantiasa melindungi akunnya dengan logout saat tidak digunakan dan menjaga kerahasiaan password. Silahkan ganti password secara berkala secara mandiri di menu profil atau meminta bantuan admin manajemen untuk melakukannya.
 ***
 Q: Dokter tidak mampu atau tidak bersedia untuk menginput data SOAP secara digital, bagaimana?
 
