@@ -12,6 +12,8 @@ seluruh kode yang berkaitan dengan halaman login, dashboard, dan fungsi sinkroni
 home-made library untuk membantu membuat form
 - [`cashier.js`](https://github.com/rikyperdana/simrs/blob/master/development/cashier.js),
 seluruh kode yang berkaitan dengan pembayaran di kasir (rawat jalan, igd, rawat inap)
+- [`doms.js`](https://github.com/rikyperdana/simrs/blob/master/development/doms.js),
+kumpulan fungsi pembuat vDom yang dapat digunakan lintas file
 - [`functions.js`](https://github.com/rikyperdana/simrs/blob/master/development/functions.js),
 kumpulan variabel dan fungsi yang rutin digunakan pada seluruh file yang lain
 - `gizi.js`, masih alpha
