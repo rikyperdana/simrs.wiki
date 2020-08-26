@@ -4,7 +4,7 @@ Sistem ini memiliki fitur untuk mengizinkan admin manajemen mengimport data mast
 Ini adalah file import data master yang pertama kali dan yang paling utama untuk diunggah sebelum menggunakan sistem
 - [Pasien](https://docs.google.com/spreadsheets/d/1ePdF_rg5pZoBnjjdfI9tJIJustg6XTKsCZLIS0mCM7g/edit?usp=sharing).
 Mohon ikuti aturan pengisian data sesuai dengan yg terdapat pada file [`selects.js`](https://github.com/rikyperdana/simrs/blob/master/development/selects.js). Format pengisian tanggal harus YYYY-MM-DD. Untuk nilai yang tidak tersedia maka biarkan kosong, jangan diganti simbol '-'/strip. Pada kolom nomor MR harus murni angka, bukan '001234'.
-- [Barang](https://docs.google.com/spreadsheets/d/1LhlOx0rms6AZ6Iy7DdHplNoiG-eTks_CIPMjnR0aKPs/edit?usp=sharing). *Peringatan* setiap baris mewakili 1 batch, bukan barang. Tidak semua kolom wajib diisi. Untuk kolom yang khusus diisi angka, harus mengikuti referensi seperti pada file [`selects.js`](https://github.com/rikyperdana/simrs/blob/master/development/selects.js)
+- [Barang](https://docs.google.com/spreadsheets/d/1LhlOx0rms6AZ6Iy7DdHplNoiG-eTks_CIPMjnR0aKPs/edit?usp=sharing). **Peringatan** setiap baris mewakili 1 batch, bukan barang. Tidak semua kolom wajib diisi. Untuk kolom yang khusus diisi angka, harus mengikuti referensi seperti pada file [`selects.js`](https://github.com/rikyperdana/simrs/blob/master/development/selects.js). Untuk beberapa batch berbeda yang jenis obatnya sama, maka **pastikan** isian kolom 'nama_barang' juga disamakan.
 
 ### Peringatan
 - Mengunggah file import data master tidak sesuai aturan akan merusak database sendiri dan akan mengganggu logika program kedepannya.
