@@ -10,7 +10,14 @@ menggunakan aplikasi ini untuk produksi. Berikut ini adalah perbedaan antara ver
 |Kami yang sediakan domain     |   Tidak   |        Ya        |
 |Kami yang backup database     |   Tidak   |        Ya        |
 |Kami yang pantau server 24/7  |   Tidak   |        Ya        |
+|Pelatihan langsung oleh tim   |   Tidak   |        Ya        |
 |Pencegahan hacker oleh kami   |   Tidak   |        Ya        |
 |Cetak pdf tanpa garis batas   |   Tidak   |        Ya        |
-|------------------------------|-----------|------------------|
 |Harga                         |   Gratis  | Rp 2.000/layanan |
+
+Pada menu Profil User terdapat tombol Unlock yang dapat dimasukkan Key yang akan membuka lisensi Enterprise.
+Kami akan memberikannya untuk seluruh komputer pada Rumah Sakit yang menggunakan.
+
+### Kontak
+- [Tim dosen pengembang](http://manajemen.umri.ac.id/index.php/riky-perdana-s-e-m-m/)
+- Telfon: 08117696000

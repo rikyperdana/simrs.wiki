@@ -151,6 +151,6 @@ A: Sementara kedua fitur tersebut termasuk ke dalam versi beta. Maka jika ingin 
 ## Tentang Lisensi
 Q: Kenapa muncul garis coret pada semua teks di keluaran pdf?
 
-A: Software ini dirancang Open Source untuk tujuan materi pendidikan di perguruan tinggi, sementara untuk Rumah Sakit yang ingin menggunakannya untuk tujuan komersil maka diharapkan untuk mengambil edisi Enterprise. Harap untuk menghubungi [tim dosen pengembang](http://manajemen.umri.ac.id/index.php/riky-perdana-s-e-m-m/) (Kartu Halo: 08117696000) untuk mendapatkan izin tersebut, kami akan memberikan kode akses edisi Enterprise-nya.
+A: Software ini dirancang Open Source untuk tujuan materi pendidikan di perguruan tinggi, sementara untuk Rumah Sakit yang ingin menggunakannya untuk tujuan komersil maka diharapkan untuk mengambil edisi [Enterprise](https://github.com/rikyperdana/simrs/wiki/Enterprise-edition).
 
 Bila ada pertanyaan yang masih belum terwakili oleh contoh kasus diatas, silahkan sampaikan kepada developer untuk ditambahkan ke dalam halaman ini. Terimakasih.
