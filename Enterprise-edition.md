@@ -13,11 +13,18 @@ menggunakan aplikasi ini untuk produksi. Berikut ini adalah perbedaan antara ver
 |Pelatihan langsung oleh tim   |   Tidak   |        Ya        |
 |Pencegahan hacker oleh kami   |   Tidak   |        Ya        |
 |Cetak pdf tanpa garis batas   |   Tidak   |        Ya        |
-|Harga                         |   Gratis  | Rp 2.000/layanan |
+|Harga                         |   Gratis  |   Hubungi kami   |
 
-Pada menu Profil User terdapat tombol Unlock yang dapat dimasukkan Key yang akan membuka lisensi Enterprise.
+Pada halaman Profil User terdapat tombol Unlock yang dapat dimasukkan Key yang akan membuka lisensi Enterprise.
 Kami akan memberikannya untuk seluruh komputer pada Rumah Sakit yang menggunakan.
 
 ### Kontak
 - [Tim dosen pengembang](http://manajemen.umri.ac.id/index.php/riky-perdana-s-e-m-m/)
 - Telfon: 08117696000
+
+### FAQs
+Q: Mengapa harus ada edisi Open Source dan Enterprise?
+A: Karena kami tidak ingin ada pihak luar selain rumah sakit yang memanfaatkan software ini untuk keuntungan pribadi mereka.
+
+Q: Berapa harga yang ditetapkan untuk edisi Enterprise?
+A: Tidak ada harga tetap untuk layanan yang diberikan, semua disesuaikan dengan kebutuhan dan kemampuan Rumah Sakit yang meminta.
