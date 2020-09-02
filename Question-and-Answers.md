@@ -143,10 +143,6 @@ Q: Kami ingin menambah/mengurangi ragam poliklinik, atau memperbaharui tarifnya,
 
 A: Minta kepada programmer Rumah Sakit atau developer untuk mengubah isi property `klinik` dan `tarif_klinik` file `development/selects.js`. Kemudian pada terminal lakukan `npm run bundle` untuk menyiapkan aplikasi versi produksi. Catatan: angka pada baris `tarif_klinik` mewakili tarif pada klinik yang tepat berada diatasnya.
 ***
-Q: Bagaimana cara mengaktifkan modul radiologi dan laboratorium?
-
-A: Sementara kedua fitur tersebut termasuk ke dalam versi beta. Maka jika ingin diaktifkan, seluruh user di Rumah Sakit secara bersama-sama mengaktifkan versi beta dari menu profil.
-***
 
 ## Tentang Lisensi
 Q: Kenapa muncul garis coret pada semua teks di keluaran pdf?

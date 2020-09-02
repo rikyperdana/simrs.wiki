@@ -11,7 +11,6 @@ menggunakan aplikasi ini untuk produksi. Berikut ini adalah perbedaan antara ver
 |Kami yang backup database     |   Tidak   |        Ya        |
 |Kami yang pantau server 24/7  |   Tidak   |        Ya        |
 |Pelatihan langsung oleh tim   |   Tidak   |        Ya        |
-|Pencegahan hacker oleh kami   |   Tidak   |        Ya        |
 |Cetak pdf tanpa garis batas   |   Tidak   |        Ya        |
 |Harga                         |   Gratis  |   Hubungi kami   |
 
