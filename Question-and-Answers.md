@@ -143,10 +143,19 @@ Q: Kami ingin menambah/mengurangi ragam poliklinik, atau memperbaharui tarifnya,
 
 A: Minta kepada programmer Rumah Sakit atau developer untuk mengubah isi property `klinik` dan `tarif_klinik` file `development/selects.js`. Kemudian pada terminal lakukan `npm run bundle` untuk menyiapkan aplikasi versi produksi. Catatan: angka pada baris `tarif_klinik` mewakili tarif pada klinik yang tepat berada diatasnya.
 ***
+Q: Kami hanya ingin mengunakan modul pendaftaran dan kasir saja, yang lain tidak usah. Apakah bisa?
+
+A: Berarti sistem ini tidak cocok untuk rumah sakit Anda, karena sistem ini dirancang untuk terintegrasi penuh melintasi seluruh modul.
+***
 
 ## Tentang Lisensi
 Q: Kenapa muncul garis coret pada semua teks di keluaran pdf?
 
 A: Software ini dirancang Open Source untuk tujuan materi pendidikan di perguruan tinggi, sementara untuk Rumah Sakit yang ingin menggunakannya untuk tujuan komersil maka diharapkan untuk mengambil edisi [Enterprise](https://github.com/rikyperdana/simrs/wiki/Enterprise-edition).
+***
+Q: Saya mahasiswa yang sedang penelitian tentang sistem informasi rumah sakit. Bolehkah saya mengutip dari source code ini?
+
+A: Boleh. Tim developer yang terdiri dari beberapa orang dosen memang mengharapkan software ini dapat menjadi bahan pembelajaran bagi mahasiswa/i yang ingin belajar. Semoga bermanfaat untuk kalian ya.
+***
 
 Bila ada pertanyaan yang masih belum terwakili oleh contoh kasus diatas, silahkan sampaikan kepada developer untuk ditambahkan ke dalam halaman ini. Terimakasih.
