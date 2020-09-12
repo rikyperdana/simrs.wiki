@@ -75,6 +75,10 @@ pilih 'Inap', simpan : Pastikan nama pasien tersebut tercantum pada daftar admis
 - Coba test 'Batal serah' untuk menghilangkan request dari daftar
 - Buka menu 'Storage', pilih salah satu barang, pilih salah satu batch, test input angka amprah
 : Pastikan jumlah permintaan muncul pada modal rincian batch dan pada menu 'Storage'>'Amprah'
+- Sebagai admin kasir coba cetak laporan pengeluaran Apotik
+: Cek apakah ada informasi pada pdf yang ganjil atau tidak lengkap
+- Sebagai admin kasir coba cetak laporan penjualan bebas
+: Cek apakah ada informasi pada pdf yang ganjil atau tidak lengkap
 
 ## Gudang
 - Coba test cari salah satu barang, dan update informasinya
@@ -91,7 +95,6 @@ pilih 'Inap', simpan : Pastikan nama pasien tersebut tercantum pada daftar admis
 : Pastikan akun tersebut menyimpan informasi yang telah diperbaharui
 
 ## Laboratorium
-Untuk menggunakan menu ini, harap aktifkan 'openBeta' pada menu profil masing-masing user.
 Menu laboratorium hanya bisa diakses oleh tenaga medis (perawat/dokter)
 - Dari halaman SOAP Dokter, masukkan permintaan jenis laboratorium dari baris dropdown, dan submit
 : Pastikan item laboratorium yang diminta muncul pada menu 'Radiologi'.
@@ -102,7 +105,6 @@ Coba skenario pada 3 jenis layanan (Rawat Jalan, IGD, Rawat Inap)
 : Pastikan item request laboratorium tersebut tidak muncul lagi pada menu laboratorium
 
 ## Radiologi
-Untuk menggunakan menu ini, harap aktifkan 'openBeta' pada menu profil masing-masing user.
 Menu radiologi hanya bisa diakses oleh tenaga medis (perawat/dokter)
 - Dari halaman SOAP Dokter, masukkan permintaan jenis radiologi dari baris dropdown, dan submit
 : Pastikan item radiologi yang diminta muncul pada menu 'Radiologi'.
@@ -111,3 +113,8 @@ Coba skenario pada 3 jenis layanan (Rawat Jalan, IGD, Rawat Inap)
 : Pastikan pada baris yang diupdate muncul informasi 'Diproses' yang bernilai tanggal
 - Pada salah satu item request radiologi berstatus 'Diproses', isikan form hasil, dan submit
 : Pastikan item request radiologi tersebut tidak muncul lagi pada menu radiologi
+
+## Gizi
+Menu gizi hanya bisa diakses oleh petugas instalasi gizi
+- Dari form SOAP Dokter untuk observasi pasien rawat inap, masukkan informasi nutrisi/gizi
+: Pastikan informasi nutrisi/gizi yang diminta muncul pada menu gizi
