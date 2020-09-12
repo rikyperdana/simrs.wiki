@@ -14,7 +14,7 @@ A: Seorang admin pendaftaran mencari nama pasien tersebut di menu pendaftaran, b
 ## Tentang Kasir
 Q: Pada tagihan pembayaran kasir mengapa muncul angka 0 pada harga obat?
 
-A: Sistem hanya bisa menetapkan harga obat yang harus dibayar setelah apoteker mengkonfirmasi penyerahan obat untuk pasien tersebut. Maka pasien mengkonfirmasi kepada apoteker apakah akan lanjut menerima obat atau tidak. Bila dikonfirmasi maka harga akan kembali muncul pada rincian tagihan biaya pada halaman kasir. Sedangkan bila pembayaran dilanjutkan sementara angka harga obat masih 0 maka secara otomatis penyerahan obat dianggap sistem ditolak pasien.
+A: Sistem hanya bisa menetapkan harga obat yang harus dibayar setelah apoteker mengkonfirmasi penyerahan obat untuk pasien tersebut. Maka pasien mengkonfirmasi kepada apoteker apakah akan lanjut menerima obat atau tidak. Bila dikonfirmasi maka harga akan kembali muncul pada rincian tagihan biaya pada halaman kasir. Sedangkan bila pembayaran dilanjutkan sementara angka harga obat masih 0 maka secara otomatis penyerahan obat dianggap sistem sudah ditolak pasien.
 ***
 Q: Ada beberapa biaya yang tidak secara otomatis ditagihkan oleh sistem. Bagaimana menambahkannya?
 
@@ -26,7 +26,7 @@ A: Perhatikan solusi diatas tentang 'Tambahan Biaya'. Pada form isian item tamba
 ***
 Q: Setelah selesai pelayanan oleh dokter dan mendapat tindakan, pasien pulang tanpa membayar. Bagaimana?
 
-A: Seharusnya hal ini dapat dihindari dengan melakukan pemanduan pasien ke kasir untuk penyelesaian tagihan. Pada halaman kasir akan terus muncul hingga pembayaran dilunasi, tapi bila tidak memungkinkan juga maka riwayat tagihan tersebut dapat dihapus dari sistem sebagaimana seorang admin pendaftaran menghapus riwayat layanan.
+A: Seharusnya hal ini dapat dihindari dengan melakukan pemanduan pasien ke kasir untuk penyelesaian tagihan. Pada halaman kasir akan terus muncul hingga pembayaran dilunasi, tapi bila tidak memungkinkan juga maka riwayat tagihan tersebut dapat dihapus dari sistem sebagaimana seorang admin pendaftaran menghapus riwayat rawat.
 ***
 
 ## Tentang Rekam Medis
@@ -108,11 +108,15 @@ Q: Bagaimana cara petugas farmasi mengubah angka stok suatu batch?
 
 A: Mutasi nilai stok hanya bisa dilakukan oleh logika sistem (melalui amprahan / pengeluaran obat apotik). Bila keberadaan sebuah batch tidak diinginkan di dalam sistem, silahkan admin farmasi untuk menghapus batch tersebut (sistem akan melupakan batch tersebut pernah ada).
 ***
+Q: Apoteker ingin menjual obat secara langsung ke pengunjung rumah sakit, bagaimana caranya?
+
+A: Pada halaman Apotik terdapat tombol 'Penjualan Bebas'. Dalam form tersebut apoteker dapat mengisikan daftar obat dan jumlahnya sesuai dengan permintaan pengunjung. Bila dikonfirmasi, sistem akan menunjukkan berapa biaya yang ditagihkan ke pengunjung berikut dengan daftar sumber batch tempat obat tersebut diambil. Pengunjung tersebut dapat membayar terlebih dahulu di kasir atau langsung di apotik (sesuai kebijakan rumah sakit). Setelah pengunjung membayar dan menunjukkan bukti bayarnya, apoteker klik-ganda pada tombol 'Serahkan' pada modal konfirmasi. Sistem akan merekam riwayat penjualan tersebut untuk pelaporan kedepannya (obat apa, jumlah berapa, keluar dari batch mana, tanggal berapa, dan nama apoteker yang mengeluarkan).
+***
 
 ## Tentang IGD dan Rawat Inap
 Q: Bagaimana cara melayani pasien yang masuk ke IGD melalui sistem?
 
-A: Nama pasien tersebut hanya akan muncul di daftar pasien IGD setelah petugas pendaftaran meregistrasikannya ke layanan IGD. Skenario pertama, perawat atau keluarga yang mewakili pasien meregistrasikan identitas pasien di loket pendaftaran. Skenario kedua (bila pasien tersebut datang sendiri), sementara SOAP dapat ditulis secara manual pada blanko SOAP dan setelah selesai dari GID pasien pendaftarkan dirinya ke loket pendaftaran untuk melaporkan bahwa sudah mendapatkan pelayanan IGD. Bila pasien ingin dibekali obat, dokter menginputkan daftar obatnya ke dalam form SOAP digital. Bila ada obat/bhp yang terpakai selama masa pelayanan maka silahkan buat catatan tertulis untuk disampaikan ke petugas kasir.
+A: Nama pasien tersebut hanya akan muncul di daftar pasien IGD setelah petugas pendaftaran meregistrasikannya ke layanan IGD. Skenario pertama, perawat atau keluarga yang mewakili pasien meregistrasikan identitas pasien di loket pendaftaran. Skenario kedua (bila pasien tersebut datang sendiri), sementara SOAP dapat ditulis secara manual pada blanko SOAP dan setelah selesai dari IGD pasien pendaftarkan dirinya ke loket pendaftaran untuk melaporkan bahwa sudah mendapatkan pelayanan IGD. Bila pasien ingin dibekali obat, dokter menginputkan daftar obatnya ke dalam form SOAP digital. Bila ada obat/bhp yang terpakai selama masa pelayanan maka silahkan buat catatan tertulis untuk disampaikan ke petugas kasir.
 ***
 Q: Pasien yang sedang menginap ingin pindah bed atau pindah kelas, bagaimana?
 
