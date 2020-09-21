@@ -1,0 +1,7 @@
+Sistem ini menggunakan MongoDB untuk menyimpan keseluruhan data yang dibutuhkan aplikasi. Untuk melakukan backup dan restore database, seorang admin dapat menggunakan aplikasi lain seperti Robomongo, Mongo 3T, Compass, atau command line. Aplikasi ini juga menyediakan fitur backup dan restore bawaan yang dapat diakses dari menu Manajemen > Database. Berikut ini adalah hal yang perlu diperhatikan sebelum melakukannya:
+
+### Backup
+Dengan klik pada tombol 'Backup' maka sistem akan mendownloadkan beberapa buah file .csv yang masing-masing mewakili data dari salah satu tabel/collection. Jika dibuka dengan M. Excel, LibreOffice, atau Google Sheet, harap pastikan settingannya UTF-8 dan delimiternya ';' untuk dapat membaca file .csv dengan baik. Setelah terdownload semua, upayakan digabung dalam 1 folder untuk pengarsipan (boleh di-zip juga). Upayakan melakukan backup hanya dalam waktu non-operasional rumah sakit sehingga tidak ada data yang tertinggal.
+
+### Restore
+Dengan klik pada tombol 'Restore' maka sistem akan meminta file .csv yang akan diupload. PERINGATAN: Pastikan upload file .csv dikerjakan satu per satu dan pastikan gunakan file yang tanggal keluarannya sama. Kesalahan dalam prosedur restore berakibat fatal. Bila ragu, maka uji coba dulu pada aplikasi di server latihan.
