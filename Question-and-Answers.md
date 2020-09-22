@@ -137,6 +137,10 @@ Q: Salah seorang pegawai kami sudah tidak bekerja lagi di Rumah Sakit ini, bagai
 
 A: Pada halaman manajemen user, cari nama user tersebut, update akunnya dengan mengganti status keaktifan menjadi 'non-aktif'
 ***
+Q: Di rumah sakit kami beberapa orang perawat/pegawai harus menjalani beberapa peranan yang berbeda sekaligus (contoh: apoteker rangkap kasir), bagaimana?
+
+A: Sistem ini normalnya tidak mengizinkan seorang user menjalani beberapa peranan sekaligus. Solusi alternatifnya adalah membuatkan akun tambahan untuk perawat/pegawai tersebut dengan username, bidang, dan peranan yang berbeda. Bilamana karyawan tersebut sudah tidak berperan ganda lagi, segera non-aktifkan user tambahan yang pernah dibuatkan tersebut.
+***
 
 ## Tentang Sistem
 Q: Kami ingin mengganti susunan bed pada rawat inap, bagaimana?
