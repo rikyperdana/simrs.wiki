@@ -20,6 +20,26 @@ Sistem ini dibangun dengan menggunakan spesifikasi sebagai berikut:
 |Frontend|Mithril JS 2.0.4|
 |CSS|Bulma 0.7.5|
 
+Pertimbangan awal dalam mengembangkan aplikasi ini dengan menggunakan bahasa JavaScript adalah karena beberapa faktor sebagai berikut:
+- Bahasa JavaScript (selanjutnya disingkat JS) adalah bahasa scripting/pemrograman yang relatif mudah dipelajari bagi kebanyakan programmer pemula di Indonesia
+- JS bersifat multi-paradigm yang mengizinkan programmernya untuk memilih salah satu atau menggunakan beberapa sekaligus paradigma seperti imperative, prosedural, object oriented, hingga fungsional. Dalam pengembangan sistem ini, developer memilih untuk menggunakan paradigma fungsional secara murni karena kesederhanaannya dalam menyelesaikan masalah dan membuat keseluruhan source code menjadi lebih singkat.
+- JS tersedia pada seluruh browser yang digunakan oleh user seperti Chrome, Firefox, Edge, Opera, hingga Internet Explorer. Interoperabilitas bahasa lintas platform ini mengizinkan aplikasi untuk dikembangkan dan digunakan secara inklusif.
+- JS mengizinkan developer untuk mengalihkan seluruh logika bisnis pada sisi browser sementara sisi server hanya menangani input/output data ke database. Dengan ini dapat dipastikan bahwa setiap interaksi user dengan sistem secara penuh akan dikerjakan oleh JS sisi browser dan secara drastis mengurangi beban pemrosesan server.
+- Melalui NodeJS engine, JS dapat digunakan pada sisi server sebaik performanya pada sisi browser. Ditambah dengan lingkungan NodeJS yang unik dimana tersedia repositori global seperti NPM (Node Package Manager) yang mempermudah programmer JS untuk dapat mencari dan menggunakan librari-librari yang dibutuhkan untuk pengembangan software sisi server.
+
+Pertimbangan developer dalam memilih MongoDB sebagai pilihan sistem basis data untuk Manajemen Informasi Rumah sakit dipaparkan sebagai berkut:
+- Berdasarkan penelitian yang ditaja oleh developer tentang topologi informasi rekam medis, ditemukan bahwa pada kondisi alamiahnya informasi rekam medis tersusun secara hierarkis dimulai dari informasi umum pasien hingga informasi rinci seperti obat dan sebagainya.
+- MongoDB mengizinkan developer untuk menyusun relasi entitas yang tidak tergantung pada tabel, melainkan dalam wujud struktur data hierarkis, yang nanti akan dijelaskan lebih lanjut pada bab Sumber Kode.
+- Dengan struktur data yang hierarkis, seluruh informasi yang berkaitan dengan rekam medis elektronik dan sumber daya rumah sakit dapat disusun dalam 2 collections saja. Hal ini berbeda dengan SIMRS pada umumnya yang dapat melibatkan ratusan tabel untuk kebutuhan penyimpanan datanya.
+- MongoDB sebagaimana database profesional lainnya, sudah Enterprise ready. Sehingga keamanan, konsistensi, dan syarat penting lainnya dipastikan sudah terpenuhi.
+- MongoDB memiliki sistem query yang sama sekali berbeda dengan database SQL (Structured Query Language), sehingga tidak memungkinkan bagi hacker untuk menyisipkan SQL injection yang dapat membahayakan sistem.
+
+Pertimbangan dalam memilih untuk mengembangan SIMRS dengan menggunakan paradigma Fungsional, sebagai berikut:
+- Meskipun paradigma fungsional adalah konsep yang sama tuanya dengan paradigma lain namun kalah popularitas dengan object oriented bagi masyarakat programmer di Indonesia. Hal ini menjadikan paradigma fungsional konsep yang unik untuk digunakan mengembangkan sistem skala Enterprise.
+- Paradigma fungsional memandang masalah dengan cara yang berbeda dengan object oriented programming (selanjutnya disingkat OOP). Jika OOP memandang permasalahan dan entitas sebagai object yang herediter, maka paradigma fungsional memandang keduanya sebagai fungsi/persamaan matematis. Konsekuensinya dalam pengembangan sistem enterprise adalah programmer harus memberikan solusi atas permasalahan logis dalam bentuk persamaan, sebuah/beberapa fungsi yang menerima input, mengolahnya, hingga menjadi keluaran yang diharapkan. Setiap fungsi dapat berjalan independen atau dependen terhadap fungsi lainnya, dan dnegan catatan bahwa setiap fungsi tidak boleh memutasi data apapun diluar dari fungsi itu sendiri.
+- Sebagai konsekuensi dari berparadigma fungsional, maka sistem ini dalam pengembangannya tidak menggunakan sintaks iterasi seperti 'for loop' maupun 'while do'. Untuk kondisional, tidak menggunakan 'if elseif else' maupun 'switch'. Dan banyak lagi contoh praktik pemrograman konvensional lainnya yang tidak digunakan dalam mengembangkan sistem ini.
+- Konsekuensi kedua dari berparadigma fungsional, bila dihitung seluruh baris yang terdapat pada seluruh file dalam folder sumber kode ini jumlahnya bahkan belum mencapai 3000 (tiga ribu baris). Sumber kode menjadi sederhana dan ringkas karena setiap fungsi dapat dimanfaatkan oleh fungsi lainnya yang membutuhkan, dan secara drastis mengurangi redundansi pengkodean.
+
 ## Persiapan Pra-install
 1. Paham tentang [MongoDB](https://docs.mongodb.com/) dan [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) atau [RedisDB](https://redis.io/)
 2. Paham tentang paradigma
