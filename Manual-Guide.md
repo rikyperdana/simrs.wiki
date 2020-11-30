@@ -20,6 +20,7 @@ Sistem ini dibangun dengan menggunakan spesifikasi sebagai berikut:
 |Frontend|Mithril JS 2.0.4|
 |CSS|Bulma 0.7.5|
 
+![javascript](https://user-images.githubusercontent.com/11875540/100571416-a7eb4980-3305-11eb-9439-74f5dc059571.png)
 Pertimbangan awal dalam mengembangkan aplikasi ini dengan menggunakan bahasa JavaScript adalah karena beberapa faktor sebagai berikut:
 - Bahasa JavaScript (selanjutnya disingkat JS) adalah bahasa scripting/pemrograman yang relatif mudah dipelajari bagi kebanyakan programmer pemula di Indonesia
 - JS bersifat multi-paradigm yang mengizinkan programmernya untuk memilih salah satu atau menggunakan beberapa sekaligus paradigma seperti imperative, prosedural, object oriented, hingga fungsional. Dalam pengembangan sistem ini, developer memilih untuk menggunakan paradigma fungsional secara murni karena kesederhanaannya dalam menyelesaikan masalah dan membuat keseluruhan source code menjadi lebih singkat.
@@ -27,6 +28,7 @@ Pertimbangan awal dalam mengembangkan aplikasi ini dengan menggunakan bahasa Jav
 - JS mengizinkan developer untuk mengalihkan seluruh logika bisnis pada sisi browser sementara sisi server hanya menangani input/output data ke database. Dengan ini dapat dipastikan bahwa setiap interaksi user dengan sistem secara penuh akan dikerjakan oleh JS sisi browser dan secara drastis mengurangi beban pemrosesan server.
 - Melalui NodeJS engine, JS dapat digunakan pada sisi server sebaik performanya pada sisi browser. Ditambah dengan lingkungan NodeJS yang unik dimana tersedia repositori global seperti NPM (Node Package Manager) yang mempermudah programmer JS untuk dapat mencari dan menggunakan librari-librari yang dibutuhkan untuk pengembangan software sisi server.
 
+![mongodb](https://user-images.githubusercontent.com/11875540/100571178-14b21400-3305-11eb-8328-c8a156b0a49b.png)
 Pertimbangan developer dalam memilih MongoDB sebagai pilihan sistem basis data untuk Manajemen Informasi Rumah sakit dipaparkan sebagai berkut:
 - Berdasarkan penelitian yang ditaja oleh developer tentang topologi informasi rekam medis, ditemukan bahwa pada kondisi alamiahnya informasi rekam medis tersusun secara hierarkis dimulai dari informasi umum pasien hingga informasi rinci seperti obat dan sebagainya.
 - MongoDB mengizinkan developer untuk menyusun relasi entitas yang tidak tergantung pada tabel, melainkan dalam wujud struktur data hierarkis, yang nanti akan dijelaskan lebih lanjut pada bab Sumber Kode.
@@ -35,11 +37,35 @@ Pertimbangan developer dalam memilih MongoDB sebagai pilihan sistem basis data u
 - MongoDB memiliki sistem query yang sama sekali berbeda dengan database SQL (Structured Query Language), sehingga tidak memungkinkan bagi hacker untuk menyisipkan SQL injection yang dapat membahayakan sistem.
 - Sebagai alternatif dari MongoDB, maka sistem ini juga mengizinkan penggunaan RedisDB sebagai basis data. Walaupun sama-sama tergolong keluarga No-SQL, RedisDB memiliki arsitektur yang sama sekali berbeda dengan MongoDB. Walau demikian, developer berhasil menciptakan konektor database yang dapat digunakan oleh programmer/admin untuk memilih salah satu atau keduanya sekaligus. Silahkan ikuti panduan khusus RedisDB untuk pemahaman lebih lanjut.
 
-Pertimbangan dalam memilih untuk mengembangan SIMRS dengan menggunakan paradigma Fungsional, sebagai berikut:
+![functional](https://user-images.githubusercontent.com/11875540/100571529-f7317a00-3305-11eb-8e6a-392dd8e22d10.png)
+Pertimbangan dalam memilih untuk mengembangkan SIMRS dengan menggunakan paradigma Fungsional, sebagai berikut:
 - Meskipun paradigma fungsional adalah konsep yang sama tuanya dengan paradigma lain namun kalah popularitas dengan object oriented bagi masyarakat programmer di Indonesia. Hal ini menjadikan paradigma fungsional konsep yang unik untuk digunakan mengembangkan sistem skala Enterprise.
 - Paradigma fungsional memandang masalah dengan cara yang berbeda dengan object oriented programming (selanjutnya disingkat OOP). Jika OOP memandang permasalahan dan entitas sebagai object yang herediter, maka paradigma fungsional memandang keduanya sebagai fungsi/persamaan matematis. Konsekuensinya dalam pengembangan sistem enterprise adalah programmer harus memberikan solusi atas permasalahan logis dalam bentuk persamaan, sebuah/beberapa fungsi yang menerima input, mengolahnya, hingga menjadi keluaran yang diharapkan. Setiap fungsi dapat berjalan independen atau dependen terhadap fungsi lainnya, dan dnegan catatan bahwa setiap fungsi tidak boleh memutasi data apapun diluar dari fungsi itu sendiri.
 - Sebagai konsekuensi dari berparadigma fungsional, maka sistem ini dalam pengembangannya tidak menggunakan sintaks iterasi seperti 'for loop' maupun 'while do'. Untuk kondisional, tidak menggunakan 'if elseif else' maupun 'switch'. Dan banyak lagi contoh praktik pemrograman konvensional lainnya yang tidak digunakan dalam mengembangkan sistem ini.
 - Konsekuensi kedua dari berparadigma fungsional, bila dihitung seluruh baris yang terdapat pada seluruh file dalam folder sumber kode ini jumlahnya bahkan belum mencapai 3000 (tiga ribu baris). Sumber kode menjadi sederhana dan ringkas karena setiap fungsi dapat dimanfaatkan oleh fungsi lainnya yang membutuhkan, dan secara drastis mengurangi redundansi pengkodean.
+
+![mithril](https://user-images.githubusercontent.com/11875540/100571644-34960780-3306-11eb-87ad-33193ca7e61d.png)
+Pertimbangan dalam memilih MithrilJS sebagai frontend framework / kerangka kerja antarmuka adalah sebagai berikut:
+- Dalam lingkungan development JS, terdapat berbagai metode dalam rendering tampilan yang dapat dikategorikan 
+menjadi 'manipulasi dom' dan 'virtual dom'. Metode virtual dom dianggap lebih cepat dan efisien dibandingkan metode 
+manipulasi dom, dan telah sering dibuktikan melalui berbagai komparasi. Contoh framework manipulasi dom adalah 
+Blaze, Spacebar, hingga Angular, sementara dari kategori terdapat React, Vue, hingga MithrilJS.
+- Bila manipulasi dom menerapkan prinsip 'separation of concern', maka virtual dom menerapkan prinsip 'unity of 
+concern' antara logika bisnis dan tampilan. Maka dalam pengembangan sistem ini developer senantiasa mengikuti 
+prinsip tersebut sehingga tidak ada pemisahan antara logika dan tampilan dan membuat keseluruhan kode menjadi 
+ringkas.
+- Berbeda dengan ReactJS dan VueJS yang lebih dulu populer, MithrilJS tidak memiliki sintaks khusus untuk 
+penggunannya. Karena MithrilJS hanya sebuah fungsi yang dapat menerima beberapa argumen untuk menghasilkan objek 
+tampilan. Fleksibilitas ini memungkinkan developer untuk logika-tampilan dari yang sederhana hingga kompleks.
+
+![bulma](https://user-images.githubusercontent.com/11875540/100571703-55f6f380-3306-11eb-84fc-83c2071986f4.png)
+Pertimbangan dalam memilih BulmaCSS sebagai styling framework adalah sebagai berikut:
+- BulmaCSS relatif lebih ringan dibanding kebanyakan framework css lain seperti Bootstrap, Foundation, dan lainnya.
+- BulmaCSS memiliki set kelas yang jelas, ringkas, dan cenderung lebih mudah untuk dipahami dan diterapkan.
+- BulmaCSS tidak memiliki file javascript pendukung bawaan yang dapat berkonflik dengan framework JS lainnya.
+- BulmaCSS mengizinkan aplikasi untuk terlihat adaptif/responsif terhadap ukuran layar perangkat yang mengakses. 
+Sehingga user dapat menggunakan sistem ini pada berbagai perangkat dengan ukuran layar yang berbeda dengan 
+fungsionalitas yang tetap sama (cth: Desktop version dan Mobile version)
 
 ## Persiapan Pra-install
 1. Paham tentang [MongoDB](https://docs.mongodb.com/) dan [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) atau [RedisDB](https://redis.io/)
@@ -56,14 +82,24 @@ Pertimbangan dalam memilih untuk mengembangan SIMRS dengan menggunakan paradigma
 ## Cara Install
 
 ### Bagian App (jika dari Glitch)
+![glitch](https://user-images.githubusercontent.com/11875540/100569825-c8b1a000-3301-11eb-8e3a-d0c6e7b6a766.png)
+#### Tahapan :
 1. Clone project ini dari halaman [Glitch](https://glitch.com/~simrs), rename nama project bila diperlukan
+#### Penjelasan:
+1. Glitch adalah platform online terbuka yang mendukung seluruh developer di dunia untuk mengembangkan dan 
+mempublikasikan karyanya secara online melalui domain acak dan container gratis yang disediakan. Glitch mendukung 
+berbagai pilihan bahasa pemrograman, namun yang paling diutamakan adalah JS karena kemudahannya untuk dipelajari 
+banyak developer pemula.
 
 ### Bagian App (jika dari NodeJS)
+![install 
+node](https://user-images.githubusercontent.com/11875540/100572153-68bdf800-3307-11eb-8bb9-05006b9fa7a9.png)
 1. `git clone https://github.com/rikyperdana/simrs`
 2. `npm install`
 3. `node server.js`
 
 ### Bagian MongoDB
+![atlas](https://user-images.githubusercontent.com/11875540/100572389-eaae2100-3307-11eb-841b-50382789fba2.png)
 1. Login MongoDB Atlas, create Free cluster, klik create cluster
 2. Pada halaman MongoDB Atlas, bagian Cluster, klik Connect
 3. Klik Connect your Application
@@ -81,7 +117,9 @@ dengan alamat server database local Anda. Bila ingin menggunakan RedisDB sebagai
 silahkan ikuti panduan khusus pada halaman [SIMRS.dev dengan RedisDB](https://github.com/rikyperdana/simrs/wiki/RedisDB)
 
 ### Bagian Manajemen
+![login](https://user-images.githubusercontent.com/11875540/100572497-34970700-3308-11eb-934a-0fc8c0dc193d.png)
 1. Login dengan username 'admin' password 'admin'
+
 2. Segera buat akun admin baru dan non-aktifkan akun admin bawaan
 3. Unduh dan ganti isi [Daftar tarif tindakan](https://docs.google.com/spreadsheets/d/1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ/edit?usp=sharing), simpan sebagai .csv dan unggah melalui tombol Import
 4. Selamat mengikuti video tutorial pada playlist youtube berikut ini [Playlist Tutorial Pemakaian SIMRS.dev Open Source](https://www.youtube.com/playlist?list=PL4oE8OvUySlyxLt2G6zROOCvrjeeXxNMR)
@@ -101,13 +139,71 @@ silahkan ikuti panduan khusus pada halaman [SIMRS.dev dengan RedisDB](https://gi
 ### Pengguna
 <img align="left" src="https://user-images.githubusercontent.com/11875540/94102143-a0b64400-fe5b-11ea-8e94-486d6b01badb.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh admin untuk mendaftarkan users yang akan nantinya akan menggunakan sistem. Klik tambah akun dan isikan informasi seperti nama lengkap, username, dan peranannya. Berikutnya sistem akan mengenali user berdasarkan username yang digunakan untuk login dan memberikan hak akses sesuai dengan peranan yang ditetapkan oleh admin.
 
+![manajemen-akun](https://user-images.githubusercontent.com/11875540/100593480-0a0a7580-332b-11eb-87f3-74fa2ae8ebba.png)
+Tahapan menambahkan user:
+1. Login sebagai admin/petugas manajemen
+2. Buka menu Manajemen > Pengguna
+3. Cari dalam daftar dan pastikan nama user yang akan ditambahkan memang belum pernah ada
+4. Klik tombol 'Tambah Akun'
+5. Isi form identitas pengguna baru tersebut, pastikan yang ditandai bintang merah diisi dengan lengkap
+6. Bila telah pasti, klik tombol 'Simpan'
+7. Bila tidak ada respon dari sistem berarti username tersebut kemungkinan telah terpakai sebelumnya
+
+Tahapan update rincian user:
+1. Login sebagai admin/petugas manajemen
+2. Buka menu Manajemen > Pengguna
+3. Cari nama user yang akan diperbaharui, klik
+4. Ganti informasi yang perlu diubah pada form
+5. Bila telah pasti, klik tombol 'Simpan'
+
+Catatan: Untuk menonaktifkan user, pada form update user ganti status menjadi 'Non-Aktif'
 ___
 ### Referensi
 <img align="left" src="https://user-images.githubusercontent.com/11875540/94101410-f7bb1980-fe59-11ea-9cf2-4aef66270d2b.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh admin untuk mendaftarkan tarif tindakan, laboratorium, dan radiologi ke dalam sistem dengan menggunakan file .csv seperti pada file [contoh](https://drive.google.com/open?id=1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ). Silahkan hapus seluruh baris kecuali header pertama dan ganti isinya sesuai dengan tarif pada faskes Anda. Setelah import berhasil, silahkan refresh browser.
 
+![manajemen-tarif](https://user-images.githubusercontent.com/11875540/100593475-0971df00-332b-11eb-83b6-4e1ed9f3afb8.png)
+Tahapan memperbaharui item tarif:
+1. Login sebagai admin manajemen
+2. Buka menu Manajemen > Referensi
+3. Cari dan klik salah satu item tarif yang akan dimodifikasi
+4. Ubah isi form sesuai dengan kebutuhan (PASTIKAN mengikuti format yang telah ada)
+5. Bila telah pasti, klik tombol 'Simpan'
+
+Tahapan menambahkan tarif baru:
+1. Login sebagai admin manajemen
+2. Buka menu Manajemen > Referensi
+3. Cari dan pastikan bahwa item tarif yang akan diisikan memang belum pernah ada di dalam sistem
+4. Klik tombol 'Tambah tarif'
+5. Isikan informasi tarif baru tersebut (PASTIKAN mengikuti format yang telah ada)
+6. Bila telah yakin, klik tombol 'Simpan'
 ___
 ### Database
 <img align="left" src="https://user-images.githubusercontent.com/11875540/94101392-effb7500-fe59-11ea-971a-16b6b4e09de2.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh admin manajemen untuk melakukan backup secara berkala sesuai kebutuhan dan restore database untuk mengembalikan database ke kondisi tertentu. Juga tersedia menu Import data untuk pasien, barang, referensi, dan user.
+
+![manajemen-data](https://user-images.githubusercontent.com/11875540/100593473-08d94880-332b-11eb-9f41-92c50cf85d69.png)
+Tahapan backup data:
+1. Login sebagai admin manajemen
+2. Klik menu Manajemen > Database
+4. Klik tombol 'Backup' untuk menerima 5 buah file backup berformat .csv
+5. Pindahkan dan simpan 5 file tersebut pada folder khusus sesuai tanggal dan jam backup
+Catatan: Upayakan rutin melakukan backup harian, mingguan, atau bulanan pada jam non-operasional Rumah Sakit
+
+Tahapan restore data (WARNING! Hanya digunakan saat darurat):
+1. Login sebagai admin manajemen
+2. Klik menu Manajemen > Database
+3. Klik tombol 'Restore' dan pilih file yang akan direstorasi kedalam database
+4. Lakukan ulang hingga kelima file tersebut berhasil direstorasi
+Catatan: WARNING! Pastikan file yang direstore adalah dari file yang dengan tanggal dan jam yang sama
+
+Tahapan import data master:
+1. Login sebagai admin manajemen
+2. Klik menu Manajemen > Database
+3. Persiapkan file import data master yang telah disesuaikan dengan format yang tercantum pada halaman Panduan 
+Import Data Master
+4. Klik tombol 'Pilih File'
+5. Sistem akan memberitahukan bahwa import selesai
+Catatan: Menu ini hanya untuk digunakan pertama kali segera setelah aplikasi diinstal
+
 ___
 ## Pendaftaran
 <img align="left" src="https://user-images.githubusercontent.com/11875540/94101381-e96cfd80-fe59-11ea-9823-bcbdd4eacbc0.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh user Pendaftaran untuk melakukan pembaharuan identitas pasien, registrasi pasien baru dan mendaftarkan pasien ke poliklinik tertentu, ataupun ke layanan IGD. Tersedia tombol untuk mencetak kartu pasien dan general consent. Kepada Admin Pendaftaran dibukakan akses untuk menghapus item riwayat layanan poliklinik dan IGD (untuk skenario pasien membatalkan layanan rawatnya).
@@ -159,3 +255,56 @@ ___
 <img align="left" src="https://user-images.githubusercontent.com/11875540/94105032-9d728680-fe62-11ea-8c44-faf4ce7309c0.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh instalasi gizi untuk menerima informasi kebutuhan nutrisi pasien yang sedang dirawat di instalasi rawat inap rumah sakit. Pada menu ini petugas instalasi gizi tidak perlu menginputkan informasi apapun, karena sistem akan secara otomatis menunjukkan pasien mana yang sedang menginap dan pada bed mana.
 
 ___
+
+
+## Screenshots
+![dashboard](https://user-images.githubusercontent.com/11875540/100593422-f8c16900-332a-11eb-9531-f861746b7b12.png)
+![respon-admisi](https://user-images.githubusercontent.com/11875540/100593433-fced8680-332a-11eb-901b-527ef3a378f2.png)
+![admisi-inap](https://user-images.githubusercontent.com/11875540/100593444-ffe87700-332a-11eb-8da4-6aac6b1acb80.png)
+![igd-antrian](https://user-images.githubusercontent.com/11875540/100593453-02e36780-332b-11eb-98f8-940686bc3cd0.png)
+![laboratorium-diagnosa](https://user-images.githubusercontent.com/11875540/100593454-04149480-332b-11eb-9a1c-657d64457c88.png)
+![laboratorium-proses](https://user-images.githubusercontent.com/11875540/100593456-04ad2b00-332b-11eb-9dd4-eb5fb546def3.png)
+![laboratorium-respon](https://user-images.githubusercontent.com/11875540/100593458-0545c180-332b-11eb-8e65-542adbeaaed3.png)
+![laboratorium-antrian](https://user-images.githubusercontent.com/11875540/100593461-05de5800-332b-11eb-9b4d-6df15586a727.png)
+![radiologi-diagnosa](https://user-images.githubusercontent.com/11875540/100593465-0676ee80-332b-11eb-98ec-eb6b2a07591a.png)
+![radiologi-proses](https://user-images.githubusercontent.com/11875540/100593466-070f8500-332b-11eb-83d1-04656b239400.png)
+![radiologi-konfirmasi](https://user-images.githubusercontent.com/11875540/100593469-07a81b80-332b-11eb-85fe-4e04b0cadd94.png)
+![radiologi-antrian](https://user-images.githubusercontent.com/11875540/100593472-0840b200-332b-11eb-9e30-871e1cd94e12.png)
+![menu-manajemen](https://user-images.githubusercontent.com/11875540/100593486-0b3ba280-332b-11eb-9e0b-9723ff17fedf.png)
+![respon-amprah](https://user-images.githubusercontent.com/11875540/100593490-0b3ba280-332b-11eb-8f31-9a4cde804e0a.png)
+![riwayat-amprah](https://user-images.githubusercontent.com/11875540/100593496-0c6ccf80-332b-11eb-9ae5-5c65482544c4.png)
+![form-amprah-batch](https://user-images.githubusercontent.com/11875540/100593500-0d056600-332b-11eb-871e-a824110cb0b9.png)
+![rincian-batch](https://user-images.githubusercontent.com/11875540/100593504-0d9dfc80-332b-11eb-8fa2-a7810b1df7f7.png)
+![tambah-batch](https://user-images.githubusercontent.com/11875540/100593508-0ecf2980-332b-11eb-8797-bef361c013f4.png)
+![barang-baru](https://user-images.githubusercontent.com/11875540/100593511-0f67c000-332b-11eb-9d37-e0cb9e589ffb.png)
+![farmasi](https://user-images.githubusercontent.com/11875540/100593513-10005680-332b-11eb-99e5-cb5b08ef3caa.png)
+![serah-obat](https://user-images.githubusercontent.com/11875540/100593516-1098ed00-332b-11eb-9d2d-8b81972d2800.png)
+![apotik-sales](https://user-images.githubusercontent.com/11875540/100593520-11ca1a00-332b-11eb-8d4d-409356bbb08b.png)
+![apotik](https://user-images.githubusercontent.com/11875540/100593522-1262b080-332b-11eb-8d07-6af33c91295f.png)
+![form-dokter-4](https://user-images.githubusercontent.com/11875540/100593525-12fb4700-332b-11eb-8069-7e9e74477562.png)
+![form-dokter-3](https://user-images.githubusercontent.com/11875540/100593528-1393dd80-332b-11eb-9c37-ef069b6ffc56.png)
+![form-dokter-2](https://user-images.githubusercontent.com/11875540/100593533-142c7400-332b-11eb-96cf-13379aba1885.png)
+![form-dokter-1](https://user-images.githubusercontent.com/11875540/100593538-14c50a80-332b-11eb-826d-c38abc8e9403.png)
+![rincian-rajal-perawat](https://user-images.githubusercontent.com/11875540/100593540-155da100-332b-11eb-957f-4e8fd3f2f89f.png)
+![soap-perawat-berisi](https://user-images.githubusercontent.com/11875540/100593545-15f63780-332b-11eb-997b-e5f66eba5665.png)
+![form-perawat](https://user-images.githubusercontent.com/11875540/100593550-168ece00-332b-11eb-9aeb-ce8a107134d3.png)
+![rincian-rajal-daftar](https://user-images.githubusercontent.com/11875540/100593553-17276480-332b-11eb-9020-26813a3dbc69.png)
+![overcharges](https://user-images.githubusercontent.com/11875540/100593556-18589180-332b-11eb-8e9c-a29cba701b70.png)
+![bayar-konsul](https://user-images.githubusercontent.com/11875540/100593557-18f12800-332b-11eb-9706-0eb028c1433a.png)
+![bayar-daftar](https://user-images.githubusercontent.com/11875540/100593559-1989be80-332b-11eb-990e-5ba4af368f07.png)
+![kasir](https://user-images.githubusercontent.com/11875540/100593563-1a225500-332b-11eb-8737-3e5586a51daf.png)
+![user-self-update](https://user-images.githubusercontent.com/11875540/100593569-1abaeb80-332b-11eb-854b-1a1307a76095.png)
+![user-profile](https://user-images.githubusercontent.com/11875540/100593572-1b538200-332b-11eb-98eb-ccf7a4547547.png)
+![igdvisit-berisi](https://user-images.githubusercontent.com/11875540/100593573-1c84af00-332b-11eb-8162-cb488686d203.png)
+![polivisit-kosong](https://user-images.githubusercontent.com/11875540/100593576-1d1d4580-332b-11eb-8641-3de046992d1d.png)
+![polivisit-berisi](https://user-images.githubusercontent.com/11875540/100593577-1db5dc00-332b-11eb-9b0f-da06512abae7.png)
+![rekap-soap](https://user-images.githubusercontent.com/11875540/100593578-1e4e7280-332b-11eb-8b38-68c32d5931ae.png)
+![remed-ranap](https://user-images.githubusercontent.com/11875540/100593579-1ee70900-332b-11eb-96b8-e55124c0e185.png)
+![remed-igd](https://user-images.githubusercontent.com/11875540/100593584-1f7f9f80-332b-11eb-8dda-53eb5ccd578d.png)
+![remed-rajal](https://user-images.githubusercontent.com/11875540/100593589-20b0cc80-332b-11eb-8be5-af5e77c7f7cd.png)
+![pencarian-baru-kosong](https://user-images.githubusercontent.com/11875540/100593592-21496300-332b-11eb-9078-ed448de79318.png)
+![pasien-baru-berisi](https://user-images.githubusercontent.com/11875540/100593596-21e1f980-332b-11eb-802d-16cfde17d516.png)
+![pencarian-nama](https://user-images.githubusercontent.com/11875540/100593601-227a9000-332b-11eb-9016-d00d0af4b75d.png)
+![pencarian-kosong](https://user-images.githubusercontent.com/11875540/100593603-23132680-332b-11eb-9b1c-421d7d137903.png)
+![login-page](https://user-images.githubusercontent.com/11875540/100593606-23abbd00-332b-11eb-80e1-b1760ce561a4.png)
+
