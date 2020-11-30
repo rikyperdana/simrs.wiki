@@ -208,10 +208,51 @@ ___
 ## Pendaftaran
 <img align="left" src="https://user-images.githubusercontent.com/11875540/94101381-e96cfd80-fe59-11ea-9823-bcbdd4eacbc0.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh user Pendaftaran untuk melakukan pembaharuan identitas pasien, registrasi pasien baru dan mendaftarkan pasien ke poliklinik tertentu, ataupun ke layanan IGD. Tersedia tombol untuk mencetak kartu pasien dan general consent. Kepada Admin Pendaftaran dibukakan akses untuk menghapus item riwayat layanan poliklinik dan IGD (untuk skenario pasien membatalkan layanan rawatnya).
 
+![pencarian-kosong](https://user-images.githubusercontent.com/11875540/100593603-23132680-332b-11eb-9b1c-421d7d137903.png)
+![pencarian-nama](https://user-images.githubusercontent.com/11875540/100593601-227a9000-332b-11eb-9016-d00d0af4b75d.png)
+Tahapan pendaftaran pasien lama:
+1. Login sebagai admin/petugas pendaftaran
+2. Buka menu Pendaftaran
+3. Cari pasien dengan menggunakan nama atau nomor rekam medis (bila pasien membawa kartunya)
+4. Konfirmasi alamat dan nama orang tua pasien bila diperlukan oleh petugas
+5. Klik pada salah satu baris nama yang sesuai identitas pasien
+6. Kepada petugas akan terbuka halaman rekam medis pasien
+7. Klik salah satu layanan rawat (rawat jalan / igd) dan klik tombol 'Kunjungi ...'
+8. Petugas mengisikan form kunjungan rawat jalan / igd
+9. Bila telah yakin maka klik 'Simpan'
+
+![pasien-baru-kosong](https://user-images.githubusercontent.com/11875540/100593592-21496300-332b-11eb-9078-ed448de79318.png)
+![pasien-baru-berisi](https://user-images.githubusercontent.com/11875540/100593596-21e1f980-332b-11eb-802d-16cfde17d516.png)
+Tahapan pendaftaran pasien baru:
+1. Login sebagai admin/petugas pendaftaran
+2. Buka menu Pendaftaran
+3. Cari pasien dengan menggunakan nama atau nomor rekam medis (bila pasien membawa kartunya)
+4. Bila sudah dipastikan bahwa pasien tersebut memang belum tercantum dalam database, maka klik tombol 'Tambah 
+Pasien'
+5. Petugas mengisikan form identitas pasien, dan bila telah yakin klik tombol 'Simpan'
+6. Kepada petugas akan ditampilkan halaman rekam medis pasien baru tersebut
+7. Klik salah satu layanan rawat (rawat jalan / igd) dan klik tombol 'Kunjungi ...'
+8. Petugas mengisikan form kunjungan rawat jalan / igd
+9. Bila telah yakin maka klik 'Simpan'
 ___
 ## Emergency Unit
 <img align="left" src="https://user-images.githubusercontent.com/11875540/94101361-de19d200-fe59-11ea-8c84-07aeaf2cb143.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk mengisikan informasi SOAP baik khusus perawat maupun khusus dokter. Kepada level Admin disediakan menu untuk mencetak laporan kunjungan IGD.
+![igdvisit-berisi](https://user-images.githubusercontent.com/11875540/100593573-1c84af00-332b-11eb-8162-cb488686d203.png)
+Tahapan pendaftaran pasien IGD: (telah dijelaskan pada sub-bagian pendaftaran diatas)
 
+![igd-antrian](https://user-images.githubusercontent.com/11875540/100593453-02e36780-332b-11eb-98f8-940686bc3cd0.png)
+![remed-igd](https://user-images.githubusercontent.com/11875540/100593584-1f7f9f80-332b-11eb-8dda-53eb5ccd578d.png)
+Tahapan penanganan pasien IGD pada sistem:
+1. Login sebagai perawat/dokter
+2. Buka menu IGD
+3. Klik pada salah satu nama pasien yang akan ditangani dan diisikan informasi medisnya
+4. Kepada perawat/dokter akan disajikan halaman rekam medis pasien berikut dengan riwayat IGD-nya
+5. Klik pada salah satu item riwayat untuk memunculkan rincian pendaftaran rawat IGD
+6. Perawat/Dokter klik tombol 'SOAP ...' untuk membuka form SOAP
+7. Perawat/Dokter mengisikan informasi medis sebagaimana yang disediakan pada form
+8. Bila telah yakin dengan informasi yang diisikan maka klik tombol 'Simpan'
+Catatan: Nama pasien akan hilang dari daftar antrian IGD setelah dokter mengisikan SOAP (walaupun perawat belum 
+ikut mengisi)
 ___
 ## Rawat Jalan
 <img align="left" src="https://user-images.githubusercontent.com/11875540/94101348-d823f100-fe59-11ea-9940-740a1213f361.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang didaftarkan pada masing-masing poliklinik yang merupakan kelompok/bidang dari tenaga medis tersebut. Tersedia daftar antrian poliklinik, halaman rekam medis, daftar riwayat layanan, form SOAP perawat & dokter, dan tombol cetak pdf SOAP. Kepada level Admin disediakan menu untuk mencetak laporan kunjungan poliklinik tersebut.
@@ -261,7 +302,6 @@ ___
 ![dashboard](https://user-images.githubusercontent.com/11875540/100593422-f8c16900-332a-11eb-9531-f861746b7b12.png)
 ![respon-admisi](https://user-images.githubusercontent.com/11875540/100593433-fced8680-332a-11eb-901b-527ef3a378f2.png)
 ![admisi-inap](https://user-images.githubusercontent.com/11875540/100593444-ffe87700-332a-11eb-8da4-6aac6b1acb80.png)
-![igd-antrian](https://user-images.githubusercontent.com/11875540/100593453-02e36780-332b-11eb-98f8-940686bc3cd0.png)
 ![laboratorium-diagnosa](https://user-images.githubusercontent.com/11875540/100593454-04149480-332b-11eb-9a1c-657d64457c88.png)
 ![laboratorium-proses](https://user-images.githubusercontent.com/11875540/100593456-04ad2b00-332b-11eb-9dd4-eb5fb546def3.png)
 ![laboratorium-respon](https://user-images.githubusercontent.com/11875540/100593458-0545c180-332b-11eb-8e65-542adbeaaed3.png)
@@ -295,16 +335,10 @@ ___
 ![kasir](https://user-images.githubusercontent.com/11875540/100593563-1a225500-332b-11eb-8737-3e5586a51daf.png)
 ![user-self-update](https://user-images.githubusercontent.com/11875540/100593569-1abaeb80-332b-11eb-854b-1a1307a76095.png)
 ![user-profile](https://user-images.githubusercontent.com/11875540/100593572-1b538200-332b-11eb-98eb-ccf7a4547547.png)
-![igdvisit-berisi](https://user-images.githubusercontent.com/11875540/100593573-1c84af00-332b-11eb-8162-cb488686d203.png)
 ![polivisit-kosong](https://user-images.githubusercontent.com/11875540/100593576-1d1d4580-332b-11eb-8641-3de046992d1d.png)
 ![polivisit-berisi](https://user-images.githubusercontent.com/11875540/100593577-1db5dc00-332b-11eb-9b0f-da06512abae7.png)
 ![rekap-soap](https://user-images.githubusercontent.com/11875540/100593578-1e4e7280-332b-11eb-8b38-68c32d5931ae.png)
 ![remed-ranap](https://user-images.githubusercontent.com/11875540/100593579-1ee70900-332b-11eb-96b8-e55124c0e185.png)
-![remed-igd](https://user-images.githubusercontent.com/11875540/100593584-1f7f9f80-332b-11eb-8dda-53eb5ccd578d.png)
 ![remed-rajal](https://user-images.githubusercontent.com/11875540/100593589-20b0cc80-332b-11eb-8be5-af5e77c7f7cd.png)
-![pencarian-baru-kosong](https://user-images.githubusercontent.com/11875540/100593592-21496300-332b-11eb-9078-ed448de79318.png)
-![pasien-baru-berisi](https://user-images.githubusercontent.com/11875540/100593596-21e1f980-332b-11eb-802d-16cfde17d516.png)
-![pencarian-nama](https://user-images.githubusercontent.com/11875540/100593601-227a9000-332b-11eb-9016-d00d0af4b75d.png)
-![pencarian-kosong](https://user-images.githubusercontent.com/11875540/100593603-23132680-332b-11eb-9b1c-421d7d137903.png)
 ![login-page](https://user-images.githubusercontent.com/11875540/100593606-23abbd00-332b-11eb-80e1-b1760ce561a4.png)
 
