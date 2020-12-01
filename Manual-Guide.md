@@ -343,30 +343,30 @@ mana urutan nama pada daftar sesuai dengan tanggal dan jam tagihan diterbitkan o
 
 ![bayar-daftar](https://user-images.githubusercontent.com/11875540/100593559-1989be80-332b-11eb-990e-5ba4af368f07.png)
 Tahapan menangani pembayaran pendaftaran pasien: (lanjutan tahapan sebelumnya)
-5. Perhatikan dengan baik rincian tagihan pendaftaran layanan pasien, pastikan nama-nama tagihan benar sesuai 
+1. Perhatikan dengan baik rincian tagihan pendaftaran layanan pasien, pastikan nama-nama tagihan benar sesuai 
 dengan poliklinik yang dipilih oleh pasien
-6. Bila telah dipastikan maka sebutkan nilai nominal tagihan kepada pasien
-7. Bila dana telah diterima dari pasien berikut kembaliannya, klik tombol 'Sudah Bayar'
+2. Bila telah dipastikan maka sebutkan nilai nominal tagihan kepada pasien
+3. Bila dana telah diterima dari pasien berikut kembaliannya, klik tombol 'Sudah Bayar'
 
 ![bayar-konsul](https://user-images.githubusercontent.com/11875540/100593557-18f12800-332b-11eb-9706-0eb028c1433a.png)
 Tahapan menangani pembayaran konsultasi pasien: (lanjutan tahapan sebelumnya)
-5. Perhatikan dengan baik rincian tagihan konsultasi pasien yang dapat berasal dari rawat jalan, IGD, maupun rawat 
+1. Perhatikan dengan baik rincian tagihan konsultasi pasien yang dapat berasal dari rawat jalan, IGD, maupun rawat 
 inap
-6. Bila ada biaya tambahan yang belum termasuk otomatis oleh sistem silahkan klik tombol 'Tambahan Biaya' mengikuti 
+2. Bila ada biaya tambahan yang belum termasuk otomatis oleh sistem silahkan klik tombol 'Tambahan Biaya' mengikuti 
 tutorial tahapan dibawah ini
-7. Bila seluruh rincian tagihan berikut dengan biaya tambahannya telah dipastikan, sebutkan nominal pembayaran 
+3. Bila seluruh rincian tagihan berikut dengan biaya tambahannya telah dipastikan, sebutkan nominal pembayaran 
 kepada pasien
-8. Setelah menerima dana dari pasien berikut kembaliannya, klik tombol 'Sudah Bayar'
+4. Setelah menerima dana dari pasien berikut kembaliannya, klik tombol 'Sudah Bayar'
 
 ![overcharges](https://user-images.githubusercontent.com/11875540/100593556-18589180-332b-11eb-8e9c-a29cba701b70.png)
 Tahapan menambahkan biaya tambahan lainnya: (lanjutan tahapan sebelumnya)
-7. Klik tombol 'Tambahan Biaya' untuk memunculkan form biaya tambahan
-8. Isi form dengan nama tagihan berikut nominalnya. Kolom biaya hanya diisi murni dengan angka. Contoh 125000, 
+1. Klik tombol 'Tambahan Biaya' untuk memunculkan form biaya tambahan
+2. Isi form dengan nama tagihan berikut nominalnya. Kolom biaya hanya diisi murni dengan angka. Contoh 125000, 
 bukan Rp 125.000,- ataupun 125.000. Untuk pemberian diskon silahkan beri tanda minus (-) sebelum angka diskonnya. 
 Contoh -35000
-9. Bila daftar biaya tambahan telah dipastikan, silahkan klik 'Simpan'. Petugas akan dikembalikan ke halaman kasir 
+3. Bila daftar biaya tambahan telah dipastikan, silahkan klik 'Simpan'. Petugas akan dikembalikan ke halaman kasir 
 dan akan melihat bahwa tagihan telah memiliki tambahan biaya.
-10. Daftar biaya tambahan tersebut masih dapat diganti dengan klik tombol 'Ganti tambahan biaya'
+4. Daftar biaya tambahan tersebut masih dapat diganti dengan klik tombol 'Ganti tambahan biaya'
 
 ___
 ## Storage
