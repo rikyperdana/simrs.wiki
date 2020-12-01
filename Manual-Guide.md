@@ -40,7 +40,7 @@ Pertimbangan developer dalam memilih MongoDB sebagai pilihan sistem basis data u
 ![functional](https://user-images.githubusercontent.com/11875540/100571529-f7317a00-3305-11eb-8e6a-392dd8e22d10.png)
 Pertimbangan dalam memilih untuk mengembangkan SIMRS dengan menggunakan paradigma Fungsional, sebagai berikut:
 - Meskipun paradigma fungsional adalah konsep yang sama tuanya dengan paradigma lain namun kalah popularitas dengan object oriented bagi masyarakat programmer di Indonesia. Hal ini menjadikan paradigma fungsional konsep yang unik untuk digunakan mengembangkan sistem skala Enterprise.
-- Paradigma fungsional memandang masalah dengan cara yang berbeda dengan object oriented programming (selanjutnya disingkat OOP). Jika OOP memandang permasalahan dan entitas sebagai object yang herediter, maka paradigma fungsional memandang keduanya sebagai fungsi/persamaan matematis. Konsekuensinya dalam pengembangan sistem enterprise adalah programmer harus memberikan solusi atas permasalahan logis dalam bentuk persamaan, sebuah/beberapa fungsi yang menerima input, mengolahnya, hingga menjadi keluaran yang diharapkan. Setiap fungsi dapat berjalan independen atau dependen terhadap fungsi lainnya, dan dnegan catatan bahwa setiap fungsi tidak boleh memutasi data apapun diluar dari fungsi itu sendiri.
+- Paradigma fungsional memandang masalah dengan cara yang berbeda dengan object oriented programming (selanjutnya disingkat OOP). Jika OOP memandang permasalahan dan entitas sebagai object yang herediter, maka paradigma fungsional memandang keduanya sebagai fungsi/persamaan matematis. Konsekuensinya dalam pengembangan sistem enterprise adalah programmer harus memberikan solusi atas permasalahan logis dalam bentuk persamaan, sebuah/beberapa fungsi yang menerima input, mengolahnya, hingga menjadi keluaran yang diharapkan. Setiap fungsi dapat berjalan independen atau dependen terhadap fungsi lainnya, dan dengan catatan bahwa setiap fungsi tidak boleh memutasi data apapun diluar dari fungsi itu sendiri.
 - Sebagai konsekuensi dari berparadigma fungsional, maka sistem ini dalam pengembangannya tidak menggunakan sintaks iterasi seperti 'for loop' maupun 'while do'. Untuk kondisional, tidak menggunakan 'if elseif else' maupun 'switch'. Dan banyak lagi contoh praktik pemrograman konvensional lainnya yang tidak digunakan dalam mengembangkan sistem ini.
 - Konsekuensi kedua dari berparadigma fungsional, bila dihitung seluruh baris yang terdapat pada seluruh file dalam folder sumber kode ini jumlahnya bahkan belum mencapai 3000 (tiga ribu baris). Sumber kode menjadi sederhana dan ringkas karena setiap fungsi dapat dimanfaatkan oleh fungsi lainnya yang membutuhkan, dan secara drastis mengurangi redundansi pengkodean.
 
@@ -210,6 +210,8 @@ ___
 
 ![pencarian-kosong](https://user-images.githubusercontent.com/11875540/100593603-23132680-332b-11eb-9b1c-421d7d137903.png)
 ![pencarian-nama](https://user-images.githubusercontent.com/11875540/100593601-227a9000-332b-11eb-9016-d00d0af4b75d.png)
+![polivisit-kosong](https://user-images.githubusercontent.com/11875540/100593576-1d1d4580-332b-11eb-8641-3de046992d1d.png)
+![polivisit-berisi](https://user-images.githubusercontent.com/11875540/100593577-1db5dc00-332b-11eb-9b0f-da06512abae7.png)
 Tahapan pendaftaran pasien lama:
 1. Login sebagai admin/petugas pendaftaran
 2. Buka menu Pendaftaran
@@ -260,6 +262,11 @@ ___
 Tahapan penanganan pasien melalui sistem untuk rawat jalan kurang lebih sama dengan IGD, berikut ini akan 
 ditunjukkan cuplikan layar berikut penjelasannya:
 ![rincian-rajal-daftar](https://user-images.githubusercontent.com/11875540/100593553-17276480-332b-11eb-9020-26813a3dbc69.png)
+1. Ketika perawat/dokter login dan membuka menu Rawat Jalan maka akan ditampilkan halaman seperti pada gambar 
+diatas yang menunjukkan daftar pasien yang sedang mengantri untuk dilayani oleh poliklinik tersebut. Urutan 
+ditampilkan sesuai dengan waktu registrasi. Klik salah satu baris nama untuk mulai membuka rekam medis digital 
+pasien.
+![remed-rajal](https://user-images.githubusercontent.com/11875540/100593589-20b0cc80-332b-11eb-8be5-af5e77c7f7cd.png)
 1. Ini adalah layar yang akan ditampilkan pada saat perawat klik pada salah satu baris item riwayat. Dibawah tabel 
 informasi pasca-pendaftaran terdapat tombol 'Form SOAP', dan 'Cetak SOAP'. Form SOAP akan mengantarkan user 
 tersebut kepada halaman form yang sesuai dengan peruntukannya (form perawat bagi perawat, form dokter bagi dokter). 
@@ -302,6 +309,25 @@ ___
 Pemetaan ketersediaan bed rawat inap dapat diubah pada file `public/inpatient.js` dalam variabel `beds`. Dengan struktur:
 `{kelas: {tarif, kamar: {nama_kamar: jumlah_bed}}}`
 
+
+Tahapan penanganan pasien Rawat Inap melalui sistem:
+![admisi-inap](https://user-images.githubusercontent.com/11875540/100593444-ffe87700-332a-11eb-8da4-6aac6b1acb80.png)
+1. Saat dokter mengisikan SOAP dan memilih 'Inapkan' pada kolom 'Keluar', maka secara otomatis nama pasien tersebut 
+akan langsung tampil dalam daftar antrian admisi rawat inap.
+![respon-admisi](https://user-images.githubusercontent.com/11875540/100593433-fced8680-332a-11eb-901b-527ef3a378f2.png)
+2. Perawat/Dokter dapat klik pada salah satu baris admisi untuk mulai memilihkan kelas, kamar, dan bed yang akan 
+ditinggali pasien.
+![remed-ranap](https://user-images.githubusercontent.com/11875540/100593579-1ee70900-332b-11eb-96b8-e55124c0e185.png)
+3. Saat respon admisi disimpan, maka nama pasien tersebut akan hilang dari daftar antrian admisi dan akan pindah ke 
+tabel daftar pasien menginap pada bagian bawah layar. Untuk mulai menangani pasien tersebut perawat/dokter klik 
+pada salah satu baris dan akan diantarkan ke halaman rekam medis digital pasien khususnya pada tab rawat inap.
+![ranap-observasi](https://user-images.githubusercontent.com/11875540/100733515-e154af80-3400-11eb-8994-bd0a3d163546.png)
+4. Pada saat perawat/dokter klik salah satu baris riwayat inap, maka akan ditampilkan modal rincian observasi 
+seperti pada gambar diatas. Perawat/Dokter dapat klik pada salah satu baris tersebut untuk melihat rinciannya, dan 
+bila ingin menambahkan observasi baru maka klik tombol 'Tambah Observasi'
+5. Bila dalam kurun waktu tertentu pasien sudah sehat dan dapat dipulangkan sesuai dengan keputusan dokter 
+penanggungjawab, maka perawat/dokter dapat klik tombol 'Pulangkan Pasien'. Dengan ini pelayanan inap tersebut 
+dinyatakan selesai dan informasi observasi tidak dapat ditambahkan lagi.
 ___
 ## Kasir
 <img align="left" src="https://user-images.githubusercontent.com/11875540/94101247-b9bdf580-fe59-11ea-9a33-b0d25ef5f317.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh user Kasir untuk menerima daftar tagihan yang muncul dari poliklinik, IGD, dan Rawat Inap. Pada rincian biaya user Kasir juga dapat menambahkan biaya lainnya yang tidak tercakup didalam sistem secara otomatis. Kepada Admin disediakan menu untuk mencetak laporan penerimaan kas yang bersumber dari seluruh layanan yang disediakan.
@@ -339,8 +365,6 @@ ___
 
 ## Screenshots
 ![dashboard](https://user-images.githubusercontent.com/11875540/100593422-f8c16900-332a-11eb-9531-f861746b7b12.png)
-![respon-admisi](https://user-images.githubusercontent.com/11875540/100593433-fced8680-332a-11eb-901b-527ef3a378f2.png)
-![admisi-inap](https://user-images.githubusercontent.com/11875540/100593444-ffe87700-332a-11eb-8da4-6aac6b1acb80.png)
 ![laboratorium-diagnosa](https://user-images.githubusercontent.com/11875540/100593454-04149480-332b-11eb-9a1c-657d64457c88.png)
 ![laboratorium-proses](https://user-images.githubusercontent.com/11875540/100593456-04ad2b00-332b-11eb-9dd4-eb5fb546def3.png)
 ![laboratorium-respon](https://user-images.githubusercontent.com/11875540/100593458-0545c180-332b-11eb-8e65-542adbeaaed3.png)
@@ -366,10 +390,5 @@ ___
 ![kasir](https://user-images.githubusercontent.com/11875540/100593563-1a225500-332b-11eb-8737-3e5586a51daf.png)
 ![user-self-update](https://user-images.githubusercontent.com/11875540/100593569-1abaeb80-332b-11eb-854b-1a1307a76095.png)
 ![user-profile](https://user-images.githubusercontent.com/11875540/100593572-1b538200-332b-11eb-98eb-ccf7a4547547.png)
-![polivisit-kosong](https://user-images.githubusercontent.com/11875540/100593576-1d1d4580-332b-11eb-8641-3de046992d1d.png)
-![polivisit-berisi](https://user-images.githubusercontent.com/11875540/100593577-1db5dc00-332b-11eb-9b0f-da06512abae7.png)
 ![rekap-soap](https://user-images.githubusercontent.com/11875540/100593578-1e4e7280-332b-11eb-8b38-68c32d5931ae.png)
-![remed-ranap](https://user-images.githubusercontent.com/11875540/100593579-1ee70900-332b-11eb-96b8-e55124c0e185.png)
-![remed-rajal](https://user-images.githubusercontent.com/11875540/100593589-20b0cc80-332b-11eb-8be5-af5e77c7f7cd.png)
 ![login-page](https://user-images.githubusercontent.com/11875540/100593606-23abbd00-332b-11eb-80e1-b1760ce561a4.png)
-
