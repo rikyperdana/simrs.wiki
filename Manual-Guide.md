@@ -118,16 +118,16 @@ silahkan ikuti panduan khusus pada halaman [SIMRS.dev dengan RedisDB](https://gi
 
 ### Bagian Manajemen
 ![login](https://user-images.githubusercontent.com/11875540/100572497-34970700-3308-11eb-934a-0fc8c0dc193d.png)
+Tahapan import data master awal:
 1. Login dengan username 'admin' password 'admin'
-
 2. Segera buat akun admin baru dan non-aktifkan akun admin bawaan
 3. Unduh dan ganti isi [Daftar tarif tindakan](https://docs.google.com/spreadsheets/d/1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ/edit?usp=sharing), simpan sebagai .csv dan unggah melalui tombol Import
 4. Selamat mengikuti video tutorial pada playlist youtube berikut ini [Playlist Tutorial Pemakaian SIMRS.dev Open Source](https://www.youtube.com/playlist?list=PL4oE8OvUySlyxLt2G6zROOCvrjeeXxNMR)
 
 ## Cara Menjalankan
-### Development
+### Versi Development
 1. `nodemon server.js`
-### Production
+### Versi Production
 1. Pada .env berikan `production=true` (jika belum ada)
 2. `npm run bundle` (setiap kali pindah ke mode production)
 3. `node server.js`
@@ -257,6 +257,45 @@ ___
 ## Rawat Jalan
 <img align="left" src="https://user-images.githubusercontent.com/11875540/94101348-d823f100-fe59-11ea-9940-740a1213f361.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang didaftarkan pada masing-masing poliklinik yang merupakan kelompok/bidang dari tenaga medis tersebut. Tersedia daftar antrian poliklinik, halaman rekam medis, daftar riwayat layanan, form SOAP perawat & dokter, dan tombol cetak pdf SOAP. Kepada level Admin disediakan menu untuk mencetak laporan kunjungan poliklinik tersebut.
 
+Tahapan penanganan pasien melalui sistem untuk rawat jalan kurang lebih sama dengan IGD, berikut ini akan 
+ditunjukkan cuplikan layar berikut penjelasannya:
+![rincian-rajal-daftar](https://user-images.githubusercontent.com/11875540/100593553-17276480-332b-11eb-9020-26813a3dbc69.png)
+1. Ini adalah layar yang akan ditampilkan pada saat perawat klik pada salah satu baris item riwayat. Dibawah tabel 
+informasi pasca-pendaftaran terdapat tombol 'Form SOAP', dan 'Cetak SOAP'. Form SOAP akan mengantarkan user 
+tersebut kepada halaman form yang sesuai dengan peruntukannya (form perawat bagi perawat, form dokter bagi dokter). 
+Tombol 'Cetak SOAP' akan mengeluarkan sebuah file PDF yang telah terformat dan berisi rincian medis riwayat 
+kunjungan tersebut.
+![form-perawat](https://user-images.githubusercontent.com/11875540/100593550-168ece00-332b-11eb-9aeb-ce8a107134d3.png)
+2. Ini adalah contoh halaman form SOAP perawat yang dapat diisi oleh perawat sesuai pantauan perawat terhadap 
+pasien. Kolom yang ditandai bintang merah berarti wajib diisi sementara selebihnya opsional (walau tetap lebih 
+baik bila diisi).
+![rincian-rajal-perawat](https://user-images.githubusercontent.com/11875540/100593540-155da100-332b-11eb-957f-4e8fd3f2f89f.png)
+3. Ini adalah contoh modal rincian rawat jalan yang telah diisikan oleh perawat dan siap untuk ditindaklanjuti oleh 
+dokter
+![form-dokter-1](https://user-images.githubusercontent.com/11875540/100593538-14c50a80-332b-11eb-826d-c38abc8e9403.png)
+4. Ketika tombol 'SOAP Dokter' diklik, maka akan ditampilkan halaman seperti gambar diatas. Kepada dokter diberikan 
+ragam kolom yang lebih banyak untuk menunjang berbagai jenis informasi medis yang ingin disimpan oleh dokter dan 
+menjadi bahan instruksi bagi instalasi lainnya untuk proses lanjutan.
+![form-dokter-2](https://user-images.githubusercontent.com/11875540/100593533-142c7400-332b-11eb-96cf-13379aba1885.png)
+5. Kepada dokter disediakan sub-form yang hierarkis seperti Diagnosa, Tindakan, Obat, BHP (barang medis habis 
+pakai), Radiologi, Laboratorium. Dimana masing-masing kelompok tersebut berupa himpunan, yang artinya jumlah kolom 
+bisa ditambah maupun dikurangi sesuai dengan kebutuhan dokter akan kapasitas informasinya. Setiap kolom diagnosa 
+merupakan kolom teks yang dapat diisi dengan kata atau kalimat diagnosis oleh dokter. Setiap kolom tindakan 
+merupakan kolom pilihan dimana daftar tindakan yang bisa dipilih adalah yang tersedia pada daftar tarif yang telah 
+diimport oleh admin dan merupakan wewenang klinis dari dokter yang mengisikan.
+![form-dokter-3](https://user-images.githubusercontent.com/11875540/100593528-1393dd80-332b-11eb-9c37-ef069b6ffc56.png)
+6. Serupa dengan form sebelumnya, kolom radiologi dan laboratorium juga merupakan himpunan yang jumlahnya bisa 
+disesuaikan dengan keinginan dokter. Daftar pilihan item labor dan radiologi mengacu pada daftar tarif yang 
+diimport oleh admin manajemen pada awal instalasi sistem. Khusus untuk sub-form radiologi tersedia kolom catatan 
+untuk menyimpan dan mengirimkan informasi tambahan kepada petugas radiologi yang akan menangani pasien.
+![form-dokter-4](https://user-images.githubusercontent.com/11875540/100593525-12fb4700-332b-11eb-8069-7e9e74477562.png)
+7. Pada bagian terbawah form terdapat beberapa kolom seperti Planning, pilihan Keluar, pilihan Konsultasikan ke 
+poliklinik lain, dan File Tracer. Kolom planning dapat digunakan dokter untuk mencatatkan rencana kedepan bagi 
+pasien tersebut. Kolom keluar adalah untuk memutuskan tindak lanjut bagi pasien apakah akan diizinkan pulang, 
+diarahkkan ke poliklinik lain, atau akan diadmisi ke rawat inap. Kolom File Tracer dapat digunakan untuk 
+mereferensikan rekam medis digital ini dengan berkas fisik yang telah diberi nomor khusus sesuai format Rumah Sakit 
+sendiri.
+
 ___
 ## Rawat Inap
 <img align="left" src="https://user-images.githubusercontent.com/11875540/94101265-bfb3d680-fe59-11ea-8971-0117dd154e81.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang butuh diadmisi ke rawat inap dan yang telah ditempatkan pada bed. Pada rincian rawat inap, tersedia baris observasi yang bisa ditambah dan diisi dengan SOAP perawat/dokter, berikut dengan tombol untuk memulangkan pasien.
@@ -321,14 +360,6 @@ ___
 ![serah-obat](https://user-images.githubusercontent.com/11875540/100593516-1098ed00-332b-11eb-9d2d-8b81972d2800.png)
 ![apotik-sales](https://user-images.githubusercontent.com/11875540/100593520-11ca1a00-332b-11eb-8d4d-409356bbb08b.png)
 ![apotik](https://user-images.githubusercontent.com/11875540/100593522-1262b080-332b-11eb-8d07-6af33c91295f.png)
-![form-dokter-4](https://user-images.githubusercontent.com/11875540/100593525-12fb4700-332b-11eb-8069-7e9e74477562.png)
-![form-dokter-3](https://user-images.githubusercontent.com/11875540/100593528-1393dd80-332b-11eb-9c37-ef069b6ffc56.png)
-![form-dokter-2](https://user-images.githubusercontent.com/11875540/100593533-142c7400-332b-11eb-96cf-13379aba1885.png)
-![form-dokter-1](https://user-images.githubusercontent.com/11875540/100593538-14c50a80-332b-11eb-826d-c38abc8e9403.png)
-![rincian-rajal-perawat](https://user-images.githubusercontent.com/11875540/100593540-155da100-332b-11eb-957f-4e8fd3f2f89f.png)
-![soap-perawat-berisi](https://user-images.githubusercontent.com/11875540/100593545-15f63780-332b-11eb-997b-e5f66eba5665.png)
-![form-perawat](https://user-images.githubusercontent.com/11875540/100593550-168ece00-332b-11eb-9aeb-ce8a107134d3.png)
-![rincian-rajal-daftar](https://user-images.githubusercontent.com/11875540/100593553-17276480-332b-11eb-9020-26813a3dbc69.png)
 ![overcharges](https://user-images.githubusercontent.com/11875540/100593556-18589180-332b-11eb-8e9c-a29cba701b70.png)
 ![bayar-konsul](https://user-images.githubusercontent.com/11875540/100593557-18f12800-332b-11eb-9706-0eb028c1433a.png)
 ![bayar-daftar](https://user-images.githubusercontent.com/11875540/100593559-1989be80-332b-11eb-990e-5ba4af368f07.png)
