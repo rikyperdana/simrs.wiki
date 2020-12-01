@@ -328,9 +328,45 @@ bila ingin menambahkan observasi baru maka klik tombol 'Tambah Observasi'
 5. Bila dalam kurun waktu tertentu pasien sudah sehat dan dapat dipulangkan sesuai dengan keputusan dokter 
 penanggungjawab, maka perawat/dokter dapat klik tombol 'Pulangkan Pasien'. Dengan ini pelayanan inap tersebut 
 dinyatakan selesai dan informasi observasi tidak dapat ditambahkan lagi.
+
 ___
 ## Kasir
 <img align="left" src="https://user-images.githubusercontent.com/11875540/94101247-b9bdf580-fe59-11ea-9a33-b0d25ef5f317.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh user Kasir untuk menerima daftar tagihan yang muncul dari poliklinik, IGD, dan Rawat Inap. Pada rincian biaya user Kasir juga dapat menambahkan biaya lainnya yang tidak tercakup didalam sistem secara otomatis. Kepada Admin disediakan menu untuk mencetak laporan penerimaan kas yang bersumber dari seluruh layanan yang disediakan.
+
+![kasir](https://user-images.githubusercontent.com/11875540/100593563-1a225500-332b-11eb-8737-3e5586a51daf.png)
+Tahapan penanganan antrian kasir/loket pembayaran:
+1. Login sebagai petugas/admin kasir
+2. Klik menu Kasir
+3. Kepada petugas akan ditampilkan daftar nama pasien yang sedang mengantri untuk melakukan pembayaran yang 
+mana urutan nama pada daftar sesuai dengan tanggal dan jam tagihan diterbitkan oleh sistem
+4. Klik pada salah satu baris nama pasien yang akan diterima pembayarannya
+
+![bayar-daftar](https://user-images.githubusercontent.com/11875540/100593559-1989be80-332b-11eb-990e-5ba4af368f07.png)
+Tahapan menangani pembayaran pendaftaran pasien: (lanjutan tahapan sebelumnya)
+5. Perhatikan dengan baik rincian tagihan pendaftaran layanan pasien, pastikan nama-nama tagihan benar sesuai 
+dengan poliklinik yang dipilih oleh pasien
+6. Bila telah dipastikan maka sebutkan nilai nominal tagihan kepada pasien
+7. Bila dana telah diterima dari pasien berikut kembaliannya, klik tombol 'Sudah Bayar'
+
+![bayar-konsul](https://user-images.githubusercontent.com/11875540/100593557-18f12800-332b-11eb-9706-0eb028c1433a.png)
+Tahapan menangani pembayaran konsultasi pasien: (lanjutan tahapan sebelumnya)
+5. Perhatikan dengan baik rincian tagihan konsultasi pasien yang dapat berasal dari rawat jalan, IGD, maupun rawat 
+inap
+6. Bila ada biaya tambahan yang belum termasuk otomatis oleh sistem silahkan klik tombol 'Tambahan Biaya' mengikuti 
+tutorial tahapan dibawah ini
+7. Bila seluruh rincian tagihan berikut dengan biaya tambahannya telah dipastikan, sebutkan nominal pembayaran 
+kepada pasien
+8. Setelah menerima dana dari pasien berikut kembaliannya, klik tombol 'Sudah Bayar'
+
+![overcharges](https://user-images.githubusercontent.com/11875540/100593556-18589180-332b-11eb-8e9c-a29cba701b70.png)
+Tahapan menambahkan biaya tambahan lainnya: (lanjutan tahapan sebelumnya)
+7. Klik tombol 'Tambahan Biaya' untuk memunculkan form biaya tambahan
+8. Isi form dengan nama tagihan berikut nominalnya. Kolom biaya hanya diisi murni dengan angka. Contoh 125000, 
+bukan Rp 125.000,- ataupun 125.000. Untuk pemberian diskon silahkan beri tanda minus (-) sebelum angka diskonnya. 
+Contoh -35000
+9. Bila daftar biaya tambahan telah dipastikan, silahkan klik 'Simpan'. Petugas akan dikembalikan ke halaman kasir 
+dan akan melihat bahwa tagihan telah memiliki tambahan biaya.
+10. Daftar biaya tambahan tersebut masih dapat diganti dengan klik tombol 'Ganti tambahan biaya'
 
 ___
 ## Storage
@@ -384,10 +420,6 @@ ___
 ![serah-obat](https://user-images.githubusercontent.com/11875540/100593516-1098ed00-332b-11eb-9d2d-8b81972d2800.png)
 ![apotik-sales](https://user-images.githubusercontent.com/11875540/100593520-11ca1a00-332b-11eb-8d4d-409356bbb08b.png)
 ![apotik](https://user-images.githubusercontent.com/11875540/100593522-1262b080-332b-11eb-8d07-6af33c91295f.png)
-![overcharges](https://user-images.githubusercontent.com/11875540/100593556-18589180-332b-11eb-8e9c-a29cba701b70.png)
-![bayar-konsul](https://user-images.githubusercontent.com/11875540/100593557-18f12800-332b-11eb-9706-0eb028c1433a.png)
-![bayar-daftar](https://user-images.githubusercontent.com/11875540/100593559-1989be80-332b-11eb-990e-5ba4af368f07.png)
-![kasir](https://user-images.githubusercontent.com/11875540/100593563-1a225500-332b-11eb-8737-3e5586a51daf.png)
 ![user-self-update](https://user-images.githubusercontent.com/11875540/100593569-1abaeb80-332b-11eb-854b-1a1307a76095.png)
 ![user-profile](https://user-images.githubusercontent.com/11875540/100593572-1b538200-332b-11eb-98eb-ccf7a4547547.png)
 ![rekap-soap](https://user-images.githubusercontent.com/11875540/100593578-1e4e7280-332b-11eb-8b38-68c32d5931ae.png)
