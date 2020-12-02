@@ -438,9 +438,34 @@ ___
 Adalah menu yang dapat digunakan oleh user apotik untuk mengeksekusi instruksi penyerahan obat dari resep dokter ke pasien dengan cara yang terotomatisasi oleh sistem. User apotik dapat memantau stok dan me-request mutasi barang dari gudang farmasi ke apotik melalui menu Storage dan Amprah. Apoteker juga dapat melakukan penjualan bebas atas pilihan obat yang tersedia melalui menu penjualan obat.
 
 ![apotik](https://user-images.githubusercontent.com/11875540/100593522-1262b080-332b-11eb-8d07-6af33c91295f.png)
-Keterangan: Gambar diatas 
+Keterangan: Gambar diatas menunjukkan daftar antrian resep digital yang telah diterbitkan oleh dokter kepada pasien 
+yang telah dilayani. Daftar tersusun berdasarkan tanggal secara kronologis mulai dari yang terlama hingga yang 
+terbaru.
+
 ![serah-obat](https://user-images.githubusercontent.com/11875540/100593516-1098ed00-332b-11eb-9d2d-8b81972d2800.png)
+Tahapan penyerahan obat oleh petugas apotik kepada pasien:
+1. Petugas apotik membuka menu Apotik
+2. Klik pada salah satu nama pasien yang akan dilayani penyerahan obatnya
+3. Perhatikan pada tabel bagian tengah terdapat nama obat berikut kode batch dan jumlah yang harus diserahkan. 
+Setiap baris merupakan perhitungan otomatis oleh sistem berdasarkan siklus FEFO (First Expired First Out).
+4. Tersedia tombol 'Cetak salinan resep' untuk mengeluarkan file pdf yang bisa dicetak dan berisi salinan untuk 
+apoteker dan salinan resep untuk pasien.
+5. Bila obat besera salinan resep sudah diserahkan dan diterima oleh pasien, klik tombol 'Serahkan'.
+Catatan: Bila pasien mengkonfirmasi untuk menolak pemberian obat oleh apotik, atau tidak hadir ke apotik setelah 
+beberapa kali panggilan maka dapat gunakan tombol 'Batal Serah' untuk membatalkan penyerahan obat dan 
+menghilangkannya dari daftar antrian.
+
 ![apotik-sales](https://user-images.githubusercontent.com/11875540/100593520-11ca1a00-332b-11eb-8d4d-409356bbb08b.png)
+Tahapan penjualan obat apotik secara bebas:
+1. Apoteker dapat menjual obat secara bebas kepada pembeli diluar pasien dengan klik tombol 'Penjualan Bebas' pada 
+bagian bawah halaman
+2. Pada form tersedia kolom obat dan BHP (barang medis habis pakai) untuk dijual yang jumlah kolomnya dapat ditambah atau dikurangi sesuai kebutuhan
+3. Pada sub-form obat user dapat memilih obat yang akan dibeli oleh pasien, atau mempersingkat pencariannya dengan 
+menggunakan kolom pencarian disebelah kirinya. Pada sub-form BHP user hanya dimintai nama barang berikut jumlahnya.
+4. Bila daftar barang belanja tersebut telah dipastikan silahkan klik tombol 'Submit' dan sistem akan secara 
+otomatis memilihkan dari batch mana setiap obat atau bhp tersebut akan dikeluarkan.
+5. Ambilkan barang SESUAI dengan yang tertera pada sistem.
+6. Setelah dana diterima dari pembeli dan barang sudah diserahkan, silahkan klik tombol 'Serahkan'
 
 ___
 ## Radiologi
