@@ -343,6 +343,7 @@ pada salah satu baris dan akan diantarkan ke halaman rekam medis digital pasien 
 4. Pada saat perawat/dokter klik salah satu baris riwayat inap, maka akan ditampilkan modal rincian observasi 
 seperti pada gambar diatas. Perawat/Dokter dapat klik pada salah satu baris tersebut untuk melihat rinciannya, dan 
 bila ingin menambahkan observasi baru maka klik tombol 'Tambah Observasi'
+![riwayatobservasi](https://user-images.githubusercontent.com/11875540/100767580-846eee80-342c-11eb-8cca-047e8c73a679.png)
 5. Bila dalam kurun waktu tertentu pasien sudah sehat dan dapat dipulangkan sesuai dengan keputusan dokter 
 penanggungjawab, maka perawat/dokter dapat klik tombol 'Pulangkan Pasien'. Dengan ini pelayanan inap tersebut 
 dinyatakan selesai dan informasi observasi tidak dapat ditambahkan lagi.
@@ -470,26 +471,63 @@ otomatis memilihkan dari batch mana setiap obat atau bhp tersebut akan dikeluark
 ___
 ## Radiologi
 Adalah menu yang dapat digunakan oleh petugas radiologi untuk menerima permintaan uji radiologi bagi pasien tertentu. Proses respon terdiri dari 2 tahap, dimana yang pertama adalah untuk menyatakan bahwa pasien sudah diproses oleh instalasi radiologi, dan tahap kedua dimana proses uji selesai dan hasil diagnosa radiologist diisikan pada form untuk dicetakkan dan dilampirkan otomatis secara digital ke SOAP dokter yang meminta tersebut.
-![radiologi-diagnosa](https://user-images.githubusercontent.com/11875540/100593465-0676ee80-332b-11eb-98ec-eb6b2a07591a.png)
-![radiologi-proses](https://user-images.githubusercontent.com/11875540/100593466-070f8500-332b-11eb-83d1-04656b239400.png)
-![radiologi-konfirmasi](https://user-images.githubusercontent.com/11875540/100593469-07a81b80-332b-11eb-85fe-4e04b0cadd94.png)
-![radiologi-antrian](https://user-images.githubusercontent.com/11875540/100593472-0840b200-332b-11eb-9e30-871e1cd94e12.png)
+Tahapan penanganan pasien radiologi:
+![radiologiantrian](https://user-images.githubusercontent.com/11875540/100593472-0840b200-332b-11eb-9e30-871e1cd94e12.png)
+1. User radiologi buka menu Radiologi dan akan ditampilkan halaman seperti pada gambar diatas. Daftar berurut 
+secara kronologis berdasarkan waktu permintaan dokter, namun user radiologi dapat klik pada baris mana saja untuk 
+mulai menangani pasien melalui sistem.
 
+![radiologi-confir](https://user-images.githubusercontent.com/11875540/100593469-07a81b80-332b-11eb-85fe-4e04b0cadd94.png)
+2. Akan muncul modal rincian permintaan radiologi yang berisi kolom pilihan apakah instalasi radiologi sudah siap 
+untuk menerima dan menangani pasien tersebut. Disertai catatan tambahan dari dokter bila tersdia.
+
+![radiologi-proses](https://user-images.githubusercontent.com/11875540/100593466-070f8500-332b-11eb-83d1-04656b239400.png)
+3. Setelah satu/beberapa pasien dikonfirmasi maka baris item pada daftar akan berubah ditandai dengan sudah 
+dikonfirmasi dan dimulainya tindakan radiologi bagi pasien tersebut.
+
+![radiologi-diagno](https://user-images.githubusercontent.com/11875540/100593465-0676ee80-332b-11eb-98ec-eb6b2a07591a.png)
+4. Setelah pasien selesai mendapatkan tindakan radiologi, maka user radiologi klik pada salah satu baris nama 
+pasien yang telah dikonfirmasi sebelumnya dan akan ditampilkan form diagnosa radiologi seperti pada gambar diatas. 
+User radiologi dapat mengisikan teks hasil diagnosa pasien tersebut yang kemudian ketika disimpan akan mengeluarkan 
+file pdf salinan hasil radiologi. Sekaligus hasil radiologi sudah tersimpan dalam rekam medis digital, yang bisa 
+dilihat dan dipantau oleh dokter yang menangani berikutnya.
 ___
 ## Laboratorium
 Adalah menu yang dapat digunakan oleh petugas radiologi untuk menerima permintaan uji labor bagi pasien tertentu. Proses respon terdiri dari 2 tahapan, dimana yang pertama adalah untuk menyatakan bahwa pasien sudah diproses oleh instalasi laboratorium, dan tahap kedua dimana proses uji selesai dan hasil diagnosa laborist diisikan pada form untuk dicetakkan dan dilampirkan secara otomatis ke SOAP dokter yang meminta tersebut.
-![laboratorium-diagnosa](https://user-images.githubusercontent.com/11875540/100593454-04149480-332b-11eb-9a1c-657d64457c88.png)
-![laboratorium-proses](https://user-images.githubusercontent.com/11875540/100593456-04ad2b00-332b-11eb-9dd4-eb5fb546def3.png)
-![laboratorium-respon](https://user-images.githubusercontent.com/11875540/100593458-0545c180-332b-11eb-8e65-542adbeaaed3.png)
-![laboratorium-antrian](https://user-images.githubusercontent.com/11875540/100593461-05de5800-332b-11eb-9b4d-6df15586a727.png)
+Tahapan penanganan pasien melalui sistem:
+![labor-antrian](https://user-images.githubusercontent.com/11875540/100593461-05de5800-332b-11eb-9b4d-6df15586a727.png)
+1. User laboratorium login dan masuk ke halaman Laboratorium. Pada gambar diatas terlihat daftar antrian pasien 
+yang sedang menunggu untuk diambil sampelnya. Daftar diurut berdasarkan tanggal request dokter untuk pasien 
+tersebut.
+![labor-respon](https://user-images.githubusercontent.com/11875540/100593458-0545c180-332b-11eb-8e65-542adbeaaed3.png)
+2. Klik pada salah satu baris nama pasien yang akan segera dilayani untuk membuka form konfirmasi pengambilan 
+sampel. Pilih 'Proses' dan klik tombol 'Simpan' bila pasien mengkonfirmasi untuk melanjutkan dan instalasi 
+laboratorium siap sedia untuk melayani. Pilih 'Tolak' bila pasien mengkonfirmasi untuk membatalkan, atau pasien 
+tidak hadir setelah dipanggil beberapa kali, atau alasan tertentu lainnya yang tidak memungkinkan pengambilan 
+sampel.
+![labor-proses](https://user-images.githubusercontent.com/11875540/100593456-04ad2b00-332b-11eb-9dd4-eb5fb546def3.png)
+3. Pada gambar diatas terlihat bahwa baris permintaan labor yang telah dikonfirmasi akan memiliki tanggal dan jam 
+'Diproses'. Dengan ini maka petugas laboratorium siap untuk pengambilan sampel dari pasien dan melakukan uji 
+klinisnya.
+![labor-diagnosa](https://user-images.githubusercontent.com/11875540/100593454-04149480-332b-11eb-9a1c-657d64457c88.png)
+4. Bila hasil diagnosa radiologi sudah tersedia, maka klik pada baris yang telah diproses tersebut dan sistem akan 
+menampilkan sebuah form diagnosa laboratorium yang berupa daftar item uji laboratorium dan kolom kosong untuk 
+pengisian hasilnya. Bila keseluruhan form sudah terisi, maka bisa klik tombol 'Simpan', dan sistem akan secara 
+otomatis memberikan file PDF yang berisi laporan diagnosa laboratorium atas pasien tersebut untuk dicetak ataupun 
+diarsipkan secara digital. Sekaligus rekam medis elektronik pasien tersebut telah diperbaharui dan dapat dilihat 
+oleh dokter pada SOAP digitalnya.
 
 ___
 ## ICD 10 & 9-CM
 Adalah menu yang dapat digunakan oleh petugas kodifikasi/casemix untuk melakukan kodifikasi atas diagnosa maupun tindakan yang telah diisikan oleh dokter pada SOAP digital. Hasil SOAP yang sudah diisikan oleh petugas dapat dicetak oleh admin pendaftaran yang dapat membuka halaman rekam medis pasien tertentu.
+![form-kodifikasi-icd](https://user-images.githubusercontent.com/11875540/100767576-833dc180-342c-11eb-8a20-f10205c4b5f5.png)
+![icd10-antrian](https://user-images.githubusercontent.com/11875540/100767579-83d65800-342c-11eb-9860-d8677303511b.png)
 
 ___
 ## Gizi
 Adalah menu yang dapat digunakan oleh instalasi gizi untuk menerima informasi kebutuhan nutrisi pasien yang sedang dirawat di instalasi rawat inap rumah sakit. Pada menu ini petugas instalasi gizi tidak perlu menginputkan informasi apapun, karena sistem akan secara otomatis menunjukkan pasien mana yang sedang menginap dan pada bed mana.
+![rincian-gizi](https://user-images.githubusercontent.com/11875540/100767566-80db6780-342c-11eb-9d7f-243f5cbf485a.png)
+![antrian-gizi](https://user-images.githubusercontent.com/11875540/100767573-82a52b00-342c-11eb-97cd-1e259c493577.png)
 
 ___
 
