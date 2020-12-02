@@ -85,7 +85,7 @@ fungsionalitas yang tetap sama (cth: Desktop version dan Mobile version)
 ![glitch](https://user-images.githubusercontent.com/11875540/100569825-c8b1a000-3301-11eb-8e3a-d0c6e7b6a766.png)
 #### Tahapan :
 1. Clone project ini dari halaman [Glitch](https://glitch.com/~simrs), rename nama project bila diperlukan
-#### Penjelasan:
+#### Keterangan:
 1. Glitch adalah platform online terbuka yang mendukung seluruh developer di dunia untuk mengembangkan dan 
 mempublikasikan karyanya secara online melalui domain acak dan container gratis yang disediakan. Glitch mendukung 
 berbagai pilihan bahasa pemrograman, namun yang paling diutamakan adalah JS karena kemudahannya untuk dipelajari 
@@ -132,12 +132,26 @@ Tahapan import data master awal:
 2. `npm run bundle` (setiap kali pindah ke mode production)
 3. `node server.js`
 
+![login-page](https://user-images.githubusercontent.com/11875540/100593606-23abbd00-332b-11eb-80e1-b1760ce561a4.png)
+Keterangan: Gambar diatas adalah bentuk halaman login yang dapat diakses seluruh user untuk masuk ke dalam sistem. 
+User dan password seorang pengguna hanya dapat dibuat oleh persetujuan admin. Bila lupa atau salah password, dapat 
+meminta bantuan admin manajemen untuk melakukan reset ulang. Harap tidak memberikan informasi username maupun 
+password kepada orang lain.
+![dashboard](https://user-images.githubusercontent.com/11875540/100593422-f8c16900-332a-11eb-9531-f861746b7b12.png)
+Keterangan: Gambar diatas adalah halaman dashboard yang menjadi antar muka utama yang akan selalu didapati oleh 
+seorang user setelah berhasil login. Seorang user hanya akan dapat mengakses menu yang ia berhak akses. Terdapat 
+tombol 'Sync' yang dapat digunakan untuk melakukan sinkronisasi data dengan server secara manual, maupun otomatis 
+setiap beberapa menit sekali tanpa perlu diklik.
+
 # Tutorial Modul
 
 ## Manajemen
+![menu-manajemen](https://user-images.githubusercontent.com/11875540/100593486-0b3ba280-332b-11eb-9e0b-9723ff17fedf.png)
+Keterangan: Pada gambar diatas terlihat bahwa menu manajemen memiliki beberapa sub-menu yang masing-masing memiliki 
+fungsi khusus untuk pengelolan sistem manajemen informasi rumah sakit ini.
 
 ### Pengguna
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94102143-a0b64400-fe5b-11ea-8e94-486d6b01badb.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh admin untuk mendaftarkan users yang akan nantinya akan menggunakan sistem. Klik tambah akun dan isikan informasi seperti nama lengkap, username, dan peranannya. Berikutnya sistem akan mengenali user berdasarkan username yang digunakan untuk login dan memberikan hak akses sesuai dengan peranan yang ditetapkan oleh admin.
+Adalah menu yang dapat digunakan oleh admin untuk mendaftarkan users yang akan nantinya akan menggunakan sistem. Klik tambah akun dan isikan informasi seperti nama lengkap, username, dan peranannya. Berikutnya sistem akan mengenali user berdasarkan username yang digunakan untuk login dan memberikan hak akses sesuai dengan peranan yang ditetapkan oleh admin.
 
 ![manajemen-akun](https://user-images.githubusercontent.com/11875540/100593480-0a0a7580-332b-11eb-87f3-74fa2ae8ebba.png)
 Tahapan menambahkan user:
@@ -159,7 +173,7 @@ Tahapan update rincian user:
 Catatan: Untuk menonaktifkan user, pada form update user ganti status menjadi 'Non-Aktif'
 ___
 ### Referensi
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94101410-f7bb1980-fe59-11ea-9cf2-4aef66270d2b.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh admin untuk mendaftarkan tarif tindakan, laboratorium, dan radiologi ke dalam sistem dengan menggunakan file .csv seperti pada file [contoh](https://drive.google.com/open?id=1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ). Silahkan hapus seluruh baris kecuali header pertama dan ganti isinya sesuai dengan tarif pada faskes Anda. Setelah import berhasil, silahkan refresh browser.
+Adalah menu yang dapat digunakan oleh admin untuk mendaftarkan tarif tindakan, laboratorium, dan radiologi ke dalam sistem dengan menggunakan file .csv seperti pada file [contoh](https://drive.google.com/open?id=1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ). Silahkan hapus seluruh baris kecuali header pertama dan ganti isinya sesuai dengan tarif pada faskes Anda. Setelah import berhasil, silahkan refresh browser.
 
 ![manajemen-tarif](https://user-images.githubusercontent.com/11875540/100593475-0971df00-332b-11eb-83b6-4e1ed9f3afb8.png)
 Tahapan memperbaharui item tarif:
@@ -178,7 +192,7 @@ Tahapan menambahkan tarif baru:
 6. Bila telah yakin, klik tombol 'Simpan'
 ___
 ### Database
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94101392-effb7500-fe59-11ea-971a-16b6b4e09de2.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh admin manajemen untuk melakukan backup secara berkala sesuai kebutuhan dan restore database untuk mengembalikan database ke kondisi tertentu. Juga tersedia menu Import data untuk pasien, barang, referensi, dan user.
+Adalah menu yang dapat digunakan oleh admin manajemen untuk melakukan backup secara berkala sesuai kebutuhan dan restore database untuk mengembalikan database ke kondisi tertentu. Juga tersedia menu Import data untuk pasien, barang, referensi, dan user.
 
 ![manajemen-data](https://user-images.githubusercontent.com/11875540/100593473-08d94880-332b-11eb-9f41-92c50cf85d69.png)
 Tahapan backup data:
@@ -206,7 +220,7 @@ Catatan: Menu ini hanya untuk digunakan pertama kali segera setelah aplikasi dii
 
 ___
 ## Pendaftaran
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94101381-e96cfd80-fe59-11ea-9823-bcbdd4eacbc0.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh user Pendaftaran untuk melakukan pembaharuan identitas pasien, registrasi pasien baru dan mendaftarkan pasien ke poliklinik tertentu, ataupun ke layanan IGD. Tersedia tombol untuk mencetak kartu pasien dan general consent. Kepada Admin Pendaftaran dibukakan akses untuk menghapus item riwayat layanan poliklinik dan IGD (untuk skenario pasien membatalkan layanan rawatnya).
+Adalah menu yang dapat digunakan oleh user Pendaftaran untuk melakukan pembaharuan identitas pasien, registrasi pasien baru dan mendaftarkan pasien ke poliklinik tertentu, ataupun ke layanan IGD. Tersedia tombol untuk mencetak kartu pasien dan general consent. Kepada Admin Pendaftaran dibukakan akses untuk menghapus item riwayat layanan poliklinik dan IGD (untuk skenario pasien membatalkan layanan rawatnya).
 
 ![pencarian-kosong](https://user-images.githubusercontent.com/11875540/100593603-23132680-332b-11eb-9b1c-421d7d137903.png)
 ![pencarian-nama](https://user-images.githubusercontent.com/11875540/100593601-227a9000-332b-11eb-9016-d00d0af4b75d.png)
@@ -238,7 +252,7 @@ Pasien'
 9. Bila telah yakin maka klik 'Simpan'
 ___
 ## Emergency Unit
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94101361-de19d200-fe59-11ea-8c84-07aeaf2cb143.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk mengisikan informasi SOAP baik khusus perawat maupun khusus dokter. Kepada level Admin disediakan menu untuk mencetak laporan kunjungan IGD.
+Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk mengisikan informasi SOAP baik khusus perawat maupun khusus dokter. Kepada level Admin disediakan menu untuk mencetak laporan kunjungan IGD.
 ![igdvisit-berisi](https://user-images.githubusercontent.com/11875540/100593573-1c84af00-332b-11eb-8162-cb488686d203.png)
 Tahapan pendaftaran pasien IGD: (telah dijelaskan pada sub-bagian pendaftaran diatas)
 
@@ -257,7 +271,7 @@ Catatan: Nama pasien akan hilang dari daftar antrian IGD setelah dokter mengisik
 ikut mengisi)
 ___
 ## Rawat Jalan
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94101348-d823f100-fe59-11ea-9940-740a1213f361.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang didaftarkan pada masing-masing poliklinik yang merupakan kelompok/bidang dari tenaga medis tersebut. Tersedia daftar antrian poliklinik, halaman rekam medis, daftar riwayat layanan, form SOAP perawat & dokter, dan tombol cetak pdf SOAP. Kepada level Admin disediakan menu untuk mencetak laporan kunjungan poliklinik tersebut.
+Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang didaftarkan pada masing-masing poliklinik yang merupakan kelompok/bidang dari tenaga medis tersebut. Tersedia daftar antrian poliklinik, halaman rekam medis, daftar riwayat layanan, form SOAP perawat & dokter, dan tombol cetak pdf SOAP. Kepada level Admin disediakan menu untuk mencetak laporan kunjungan poliklinik tersebut.
 
 Tahapan penanganan pasien melalui sistem untuk rawat jalan kurang lebih sama dengan IGD, berikut ini akan 
 ditunjukkan cuplikan layar berikut penjelasannya:
@@ -303,11 +317,15 @@ diarahkkan ke poliklinik lain, atau akan diadmisi ke rawat inap. Kolom File Trac
 mereferensikan rekam medis digital ini dengan berkas fisik yang telah diberi nomor khusus sesuai format Rumah Sakit 
 sendiri.
 
+![rekap-soap](https://user-images.githubusercontent.com/11875540/100593578-1e4e7280-332b-11eb-8b38-68c32d5931ae.png)
+Keterangan: Gambar diatas menunjukkan tampilan halaman ketika tombol 'Rekap SOAP' pada halaman rekam medis diklik. 
+Pada modal yang tampil disediakan daftar kronologis ringkasan riwayat kunjungan pasien selama ini, termasuk 
+diantaranya dari rawat jalan, IGD, dan rawat inap.
 ___
 ## Rawat Inap
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94101265-bfb3d680-fe59-11ea-8971-0117dd154e81.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang butuh diadmisi ke rawat inap dan yang telah ditempatkan pada bed. Pada rincian rawat inap, tersedia baris observasi yang bisa ditambah dan diisi dengan SOAP perawat/dokter, berikut dengan tombol untuk memulangkan pasien.
-Pemetaan ketersediaan bed rawat inap dapat diubah pada file `public/inpatient.js` dalam variabel `beds`. Dengan struktur:
-`{kelas: {tarif, kamar: {nama_kamar: jumlah_bed}}}`
+Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang butuh 
+diadmisi ke rawat inap dan yang telah ditempatkan pada bed. Pada rincian rawat inap, tersedia baris observasi yang 
+bisa ditambah dan diisi dengan SOAP perawat/dokter, berikut dengan tombol untuk memulangkan pasien. Pemetaan ketersediaan bed rawat inap dapat diubah pada file `public/inpatient.js` dalam variabel `beds`. Dengan struktur: `{kelas: {tarif, kamar: {nama_kamar: jumlah_bed}}}`
 
 
 Tahapan penanganan pasien Rawat Inap melalui sistem:
@@ -331,7 +349,7 @@ dinyatakan selesai dan informasi observasi tidak dapat ditambahkan lagi.
 
 ___
 ## Kasir
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94101247-b9bdf580-fe59-11ea-9a33-b0d25ef5f317.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh user Kasir untuk menerima daftar tagihan yang muncul dari poliklinik, IGD, dan Rawat Inap. Pada rincian biaya user Kasir juga dapat menambahkan biaya lainnya yang tidak tercakup didalam sistem secara otomatis. Kepada Admin disediakan menu untuk mencetak laporan penerimaan kas yang bersumber dari seluruh layanan yang disediakan.
+Adalah menu yang dapat digunakan oleh user Kasir untuk menerima daftar tagihan yang muncul dari poliklinik, IGD, dan Rawat Inap. Pada rincian biaya user Kasir juga dapat menambahkan biaya lainnya yang tidak tercakup didalam sistem secara otomatis. Kepada Admin disediakan menu untuk mencetak laporan penerimaan kas yang bersumber dari seluruh layanan yang disediakan.
 
 ![kasir](https://user-images.githubusercontent.com/11875540/100593563-1a225500-332b-11eb-8737-3e5586a51daf.png)
 Tahapan penanganan antrian kasir/loket pembayaran:
@@ -370,57 +388,87 @@ dan akan melihat bahwa tagihan telah memiliki tambahan biaya.
 
 ___
 ## Storage
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94101231-af036080-fe59-11ea-9702-ee58633fb04f.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh user gudang, apoteker, dan tenaga medis dengan level akses yang berbeda-beda. Seorang user gudang dapat memperbaharui data barang, menambahkan jenis barang baru, menambah beberapa batch atas barang tersebut, melakukan retur stok, melakukan stok opname atau jenis barang tertentu, dan merespon request amprah dari apotik dan instalasi lainnya. User apotik dan tenaga medis instalasi dapat mengakses menu ini untuk meninjau ketersediaan stok, menambah request amprah atas batch tertentu, dan melihat riwayatnya.
+Adalah menu yang dapat digunakan oleh user gudang, apoteker, dan tenaga medis dengan level akses yang berbeda-beda. Seorang user gudang dapat memperbaharui data barang, menambahkan jenis barang baru, menambah beberapa batch atas barang tersebut, melakukan retur stok, melakukan stok opname atau jenis barang tertentu, dan merespon request amprah dari apotik dan instalasi lainnya. User apotik dan tenaga medis instalasi dapat mengakses menu ini untuk meninjau ketersediaan stok, menambah request amprah atas batch tertentu, dan melihat riwayatnya.
+
+![rincian-batch](https://user-images.githubusercontent.com/11875540/100593504-0d9dfc80-332b-11eb-8fa2-a7810b1df7f7.png)
+![tambah-batch](https://user-images.githubusercontent.com/11875540/100593508-0ecf2980-332b-11eb-8797-bef361c013f4.png)
+![barang-baru](https://user-images.githubusercontent.com/11875540/100593511-0f67c000-332b-11eb-9d37-e0cb9e589ffb.png)
+![farmasi](https://user-images.githubusercontent.com/11875540/100593513-10005680-332b-11eb-99e5-cb5b08ef3caa.png)
 
 ___
 ### Amprah
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94101202-a3179e80-fe59-11ea-8e62-22c72ebea4ed.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan bersama oleh petugas farmasi, apotik, dan seluruh instalasi medis lainnya untuk melakukan permintaan/penyerahan atau mutasi barang. Peminta dapat memilih barang dan batch yang diinginkan, mengetikkan jumlah yang diminta, yang akan direspon oleh gudang farmasi untuk penyerahannya.
+Adalah menu yang dapat digunakan bersama oleh petugas farmasi, apotik, dan seluruh instalasi medis lainnya untuk melakukan permintaan/penyerahan atau mutasi barang. Peminta dapat memilih barang dan batch yang diinginkan, mengetikkan jumlah yang diminta, yang akan direspon oleh gudang farmasi untuk penyerahannya.
+
+![riwayat-amprah](https://user-images.githubusercontent.com/11875540/100593496-0c6ccf80-332b-11eb-9ae5-5c65482544c4.png)
+Keterangan: Gambar diatas menunjukkan menu Amprah yang menampilkan 2 tabel yaitu Daftar Antrian Amprah dan Daftar 
+Riwayat Amprah. Tabel yang diatas menunjukkan antrian permintaan amprah/mutasi barang dari ruangan lainnya ke 
+gudang farmasi. Tabel yang dibawah menunjukkan daftar permintaan amprah/mutasi barang yang telah direspon oleh 
+pihak gudang farmasi dan selesai diserahkan.
+
+![form-amprahbatch](https://user-images.githubusercontent.com/11875540/100593500-0d056600-332b-11eb-871e-a824110cb0b9.png)
+Tahapan amprah/mutasi barang dari ruangan peminta ke farmasi:
+1. User bidang apotik, rawat jalan, igd, atau rawat inap membuka menu Storage/Gudang Farmasi
+2. User melakukan pencarian nama barang melalui kolom pencarian yang telah tersedia
+3. Klik pada salah satu nama barang untuk membuka halaman rincian barang
+4. Pada halaman rincian barang, perhatikan daftar batch barang yang tersedia
+5. Klik pada salah satu batch untuk melihat rincian batch tersebut
+6. Bila telah yakin untuk meminta sejumlah barang dari batch tersebut, isikan angka jumlah yang diminta, dan klik 
+tombol 'Simpan'
+7. Otomatis informasi jumlah permintaan, asal ruangan, dan peminta akan direkam oleh sistem dan tercatat pada modal 
+rincian batch serta muncul pada tabel Daftar Antrian Amprah pada sub-menu Amprah
+8. User menunggu user bidang farmasi untuk merespon permintaan barang melalui sistem
+
+![respon-amprah](https://user-images.githubusercontent.com/11875540/100593490-0b3ba280-332b-11eb-8f31-9a4cde804e0a.png)
+Tahapan respon amprah oleh gudang farmasi:
+1. User gudang farmasi membuka sub-menu Storage > Amprah
+2. Pada tabel Daftar Antrian Amprah akan terlihat riwayat permintaan yang dapat segera direspon user farmasi
+3. Klik pada salah satu item permintaan yang akan direspon
+4. Pada modal rincian permintaan akan diinformasikan nama barang yang diminta, kode batch-nya, berikut jumlahnya
+5. Petugas farmasi mengisikan sejumlah angka yang akan diserahkan kepada ruangan yang meminta. Jumlah angka yang 
+diserahkan harus lebih kecil dari jumlah stok gudang farmasi yang tersedia dan boleh lebih kecil dari jumlah yang 
+diminta.
+6. Petugas farmasi menyerahkan fisik barang yang diminta tersebut kepada ruangan yang meminta
+7. Bila penyerahan batch barang tersebut telah dipastikan selesai, maka klik tombol 'Simpan'
+8. Dengan ini sistem akan secara otomatis mengurangi jumlah stok di gudang farmasi. Bila yang meminta adalah dari 
+apotik, maka jumlah stok batch barang tersebut akan otomatis ditambahkan. Sementara bila yang meminta adalah 
+ruangan selain apotik maka sistem tidak mencatatkannya.
 
 ___
 ## Apotik
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94101172-93985580-fe59-11ea-88d1-e8893acef157.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh user apotik untuk mengeksekusi instruksi penyerahan obat dari resep dokter ke pasien dengan cara yang terotomatisasi oleh sistem. User apotik dapat memantau stok dan me-request mutasi barang dari gudang farmasi ke apotik melalui menu Storage dan Amprah. Apoteker juga dapat melakukan penjualan bebas atas pilihan obat yang tersedia melalui menu penjualan obat.
+Adalah menu yang dapat digunakan oleh user apotik untuk mengeksekusi instruksi penyerahan obat dari resep dokter ke pasien dengan cara yang terotomatisasi oleh sistem. User apotik dapat memantau stok dan me-request mutasi barang dari gudang farmasi ke apotik melalui menu Storage dan Amprah. Apoteker juga dapat melakukan penjualan bebas atas pilihan obat yang tersedia melalui menu penjualan obat.
+
+![apotik](https://user-images.githubusercontent.com/11875540/100593522-1262b080-332b-11eb-8d07-6af33c91295f.png)
+Keterangan: Gambar diatas 
+![serah-obat](https://user-images.githubusercontent.com/11875540/100593516-1098ed00-332b-11eb-9d2d-8b81972d2800.png)
+![apotik-sales](https://user-images.githubusercontent.com/11875540/100593520-11ca1a00-332b-11eb-8d4d-409356bbb08b.png)
 
 ___
 ## Radiologi
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94101129-782d4a80-fe59-11ea-95b6-c7facfc0d924.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh petugas radiologi untuk menerima permintaan uji radiologi bagi pasien tertentu. Proses respon terdiri dari 2 tahap, dimana yang pertama adalah untuk menyatakan bahwa pasien sudah diproses oleh instalasi radiologi, dan tahap kedua dimana proses uji selesai dan hasil diagnosa radiologist diisikan pada form untuk dicetakkan dan dilampirkan otomatis secara digital ke SOAP dokter yang meminta tersebut.
+Adalah menu yang dapat digunakan oleh petugas radiologi untuk menerima permintaan uji radiologi bagi pasien tertentu. Proses respon terdiri dari 2 tahap, dimana yang pertama adalah untuk menyatakan bahwa pasien sudah diproses oleh instalasi radiologi, dan tahap kedua dimana proses uji selesai dan hasil diagnosa radiologist diisikan pada form untuk dicetakkan dan dilampirkan otomatis secara digital ke SOAP dokter yang meminta tersebut.
+![radiologi-diagnosa](https://user-images.githubusercontent.com/11875540/100593465-0676ee80-332b-11eb-98ec-eb6b2a07591a.png)
+![radiologi-proses](https://user-images.githubusercontent.com/11875540/100593466-070f8500-332b-11eb-83d1-04656b239400.png)
+![radiologi-konfirmasi](https://user-images.githubusercontent.com/11875540/100593469-07a81b80-332b-11eb-85fe-4e04b0cadd94.png)
+![radiologi-antrian](https://user-images.githubusercontent.com/11875540/100593472-0840b200-332b-11eb-9e30-871e1cd94e12.png)
 
 ___
 ## Laboratorium
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94101146-83807600-fe59-11ea-890c-14cb6b9c4a37.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh petugas radiologi untuk menerima permintaan uji labor bagi pasien tertentu. Proses respon terdiri dari 2 tahapan, dimana yang pertama adalah untuk menyatakan bahwa pasien sudah diproses oleh instalasi laboratorium, dan tahap kedua dimana proses uji selesai dan hasil diagnosa laborist diisikan pada form untuk dicetakkan dan dilampirkan secara otomatis ke SOAP dokter yang meminta tersebut.
+Adalah menu yang dapat digunakan oleh petugas radiologi untuk menerima permintaan uji labor bagi pasien tertentu. Proses respon terdiri dari 2 tahapan, dimana yang pertama adalah untuk menyatakan bahwa pasien sudah diproses oleh instalasi laboratorium, dan tahap kedua dimana proses uji selesai dan hasil diagnosa laborist diisikan pada form untuk dicetakkan dan dilampirkan secara otomatis ke SOAP dokter yang meminta tersebut.
+![laboratorium-diagnosa](https://user-images.githubusercontent.com/11875540/100593454-04149480-332b-11eb-9a1c-657d64457c88.png)
+![laboratorium-proses](https://user-images.githubusercontent.com/11875540/100593456-04ad2b00-332b-11eb-9dd4-eb5fb546def3.png)
+![laboratorium-respon](https://user-images.githubusercontent.com/11875540/100593458-0545c180-332b-11eb-8e65-542adbeaaed3.png)
+![laboratorium-antrian](https://user-images.githubusercontent.com/11875540/100593461-05de5800-332b-11eb-9b4d-6df15586a727.png)
 
 ___
 ## ICD 10 & 9-CM
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94105244-11149380-fe63-11ea-80ac-d6b440f6469c.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh petugas kodifikasi/casemix untuk melakukan kodifikasi atas diagnosa maupun tindakan yang telah diisikan oleh dokter pada SOAP digital. Hasil SOAP yang sudah diisikan oleh petugas dapat dicetak oleh admin pendaftaran yang dapat membuka halaman rekam medis pasien tertentu.
+Adalah menu yang dapat digunakan oleh petugas kodifikasi/casemix untuk melakukan kodifikasi atas diagnosa maupun tindakan yang telah diisikan oleh dokter pada SOAP digital. Hasil SOAP yang sudah diisikan oleh petugas dapat dicetak oleh admin pendaftaran yang dapat membuka halaman rekam medis pasien tertentu.
 
 ___
 ## Gizi
-<img align="left" src="https://user-images.githubusercontent.com/11875540/94105032-9d728680-fe62-11ea-8c44-faf4ce7309c0.png" alt="drawing" width="200"/> Adalah menu yang dapat digunakan oleh instalasi gizi untuk menerima informasi kebutuhan nutrisi pasien yang sedang dirawat di instalasi rawat inap rumah sakit. Pada menu ini petugas instalasi gizi tidak perlu menginputkan informasi apapun, karena sistem akan secara otomatis menunjukkan pasien mana yang sedang menginap dan pada bed mana.
+Adalah menu yang dapat digunakan oleh instalasi gizi untuk menerima informasi kebutuhan nutrisi pasien yang sedang dirawat di instalasi rawat inap rumah sakit. Pada menu ini petugas instalasi gizi tidak perlu menginputkan informasi apapun, karena sistem akan secara otomatis menunjukkan pasien mana yang sedang menginap dan pada bed mana.
 
 ___
 
 
 ## Screenshots
-![dashboard](https://user-images.githubusercontent.com/11875540/100593422-f8c16900-332a-11eb-9531-f861746b7b12.png)
-![laboratorium-diagnosa](https://user-images.githubusercontent.com/11875540/100593454-04149480-332b-11eb-9a1c-657d64457c88.png)
-![laboratorium-proses](https://user-images.githubusercontent.com/11875540/100593456-04ad2b00-332b-11eb-9dd4-eb5fb546def3.png)
-![laboratorium-respon](https://user-images.githubusercontent.com/11875540/100593458-0545c180-332b-11eb-8e65-542adbeaaed3.png)
-![laboratorium-antrian](https://user-images.githubusercontent.com/11875540/100593461-05de5800-332b-11eb-9b4d-6df15586a727.png)
-![radiologi-diagnosa](https://user-images.githubusercontent.com/11875540/100593465-0676ee80-332b-11eb-98ec-eb6b2a07591a.png)
-![radiologi-proses](https://user-images.githubusercontent.com/11875540/100593466-070f8500-332b-11eb-83d1-04656b239400.png)
-![radiologi-konfirmasi](https://user-images.githubusercontent.com/11875540/100593469-07a81b80-332b-11eb-85fe-4e04b0cadd94.png)
-![radiologi-antrian](https://user-images.githubusercontent.com/11875540/100593472-0840b200-332b-11eb-9e30-871e1cd94e12.png)
-![menu-manajemen](https://user-images.githubusercontent.com/11875540/100593486-0b3ba280-332b-11eb-9e0b-9723ff17fedf.png)
-![respon-amprah](https://user-images.githubusercontent.com/11875540/100593490-0b3ba280-332b-11eb-8f31-9a4cde804e0a.png)
-![riwayat-amprah](https://user-images.githubusercontent.com/11875540/100593496-0c6ccf80-332b-11eb-9ae5-5c65482544c4.png)
-![form-amprah-batch](https://user-images.githubusercontent.com/11875540/100593500-0d056600-332b-11eb-871e-a824110cb0b9.png)
-![rincian-batch](https://user-images.githubusercontent.com/11875540/100593504-0d9dfc80-332b-11eb-8fa2-a7810b1df7f7.png)
-![tambah-batch](https://user-images.githubusercontent.com/11875540/100593508-0ecf2980-332b-11eb-8797-bef361c013f4.png)
-![barang-baru](https://user-images.githubusercontent.com/11875540/100593511-0f67c000-332b-11eb-9d37-e0cb9e589ffb.png)
-![farmasi](https://user-images.githubusercontent.com/11875540/100593513-10005680-332b-11eb-99e5-cb5b08ef3caa.png)
-![serah-obat](https://user-images.githubusercontent.com/11875540/100593516-1098ed00-332b-11eb-9d2d-8b81972d2800.png)
-![apotik-sales](https://user-images.githubusercontent.com/11875540/100593520-11ca1a00-332b-11eb-8d4d-409356bbb08b.png)
-![apotik](https://user-images.githubusercontent.com/11875540/100593522-1262b080-332b-11eb-8d07-6af33c91295f.png)
 ![user-self-update](https://user-images.githubusercontent.com/11875540/100593569-1abaeb80-332b-11eb-854b-1a1307a76095.png)
 ![user-profile](https://user-images.githubusercontent.com/11875540/100593572-1b538200-332b-11eb-98eb-ccf7a4547547.png)
-![rekap-soap](https://user-images.githubusercontent.com/11875540/100593578-1e4e7280-332b-11eb-8b38-68c32d5931ae.png)
-![login-page](https://user-images.githubusercontent.com/11875540/100593606-23abbd00-332b-11eb-80e1-b1760ce561a4.png)
