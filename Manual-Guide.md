@@ -1,3 +1,5 @@
+![intro-banner](https://user-images.githubusercontent.com/11875540/101067987-c03fba80-35ca-11eb-9534-0793223a9353.png)
+
 # Petunjuk Teknis Pengoperasian SIMRS.dev
 
 # 1. Pengantar
