@@ -390,12 +390,54 @@ dan akan melihat bahwa tagihan telah memiliki tambahan biaya.
 ___
 ## Storage
 Adalah menu yang dapat digunakan oleh user gudang, apoteker, dan tenaga medis dengan level akses yang berbeda-beda. Seorang user gudang dapat memperbaharui data barang, menambahkan jenis barang baru, menambah beberapa batch atas barang tersebut, melakukan retur stok, melakukan stok opname atau jenis barang tertentu, dan merespon request amprah dari apotik dan instalasi lainnya. User apotik dan tenaga medis instalasi dapat mengakses menu ini untuk meninjau ketersediaan stok, menambah request amprah atas batch tertentu, dan melihat riwayatnya.
+![farmasi](https://user-images.githubusercontent.com/11875540/100593513-10005680-332b-11eb-99e5-cb5b08ef3caa.png)
+Keterangan: Gambar diatas menunjukkan halaman yang muncul ketika user masuk ke halaman Storage/Gudang Farmasi. Menu 
+ini dapat diakses oleh user farmasi, apotik, perawat/dokter, dengan level-akses yang berbeda-beda. Tersedia sebuah 
+tabel yang berisi daftar obat berikut angka akumulasi jumlah gabungan stok barang tersebut yang tersedia di gudang 
+farmasi dan apotik. Khusus untuk jumlah stok yang dibawah ambang batas minimum akan ditandai dengan warna merah. 
+Kolom karantina menandakan bahwa sebagian batch atas barang tersebut telah dipindahkan ke karantina. Tersedia kolom 
+pencarian pada bagian atas layar untuk mempermudah pencarian obat berdasarkan nama atau kandungannya. Tersedia juga 
+pilihan penyaringan berdasarkan kriteria tertentu untuk memperpendek panjang daftar barang. Pada bagian bawah 
+halaman tersedia menu partisi halaman (pagination) dengan menggunakan angka untuk membuat panjang halaman tetap 
+ringkas.
+
+![barang-baru](https://user-images.githubusercontent.com/11875540/100593511-0f67c000-332b-11eb-9d37-e0cb9e589ffb.png)
+Tahapan penambahan barang baru:
+1. Sebelum memutuskan untuk menambahkan barang baru hendaknya seorang user gudang farmasi mencari terlebih dahulu 
+pada keseluruhan daftar bahwa barang tersebut memang belum pernah ada di dalam database. Redudansi data barang akan 
+berakibat fatal.
+2. Pada bagian bawah halaman tersedia tombol 'Tambah Barang' yang bila diklik akan mengantarkan user ke halaman 
+form Tambah Jenis Barang Baru seperti yang terlihat pada gambar diatas.
+3. Kolom yang ditandai bintang merah berarti wajib diisi, sementara selebihnya opsional meski lebih baik turut 
+diisi. Pemberia nama barang sebaiknya menggunakan nama generik obat/bhp barang tersebut berikut dengan dosis 
+miligram atau mililiternya, tanpa disertai merek, nama perusahaan atau lainnya. Sebagai contoh, 'Amlodipin 5mg' dan 
+'Amlodipin 10mg' adalah jenis obat yang berbeda. Penting bagi petugas farmasi untuk konsensus dalam format 
+penulisan nama obat, apakah akan menggunakan Camel Case (Asam Mefenamat), Capitalized (ASAM MEFENAMAT), atau 
+Lowercase (asam mefenamat) untuk menjaga konsistensi data.
+4. Bila telah yakin dengan seluruh informasi yang diberikan, maka klik 'Simpan'.
+5. User akan diantarkan ke halaman rincian barang tersebut yang mengandung informasi sebagaimana yang telah 
+diinputkan sebelumnya.
+
+![tambah-batch](https://user-images.githubusercontent.com/11875540/100593508-0ecf2980-332b-11eb-8797-bef361c013f4.png)
+Tahapan penambahan batch baru:
+1. User farmasi login dan masuk ke halaman Storage/Gudang Farmasi
+2. User cari dan klik pada salah satu nama barang yang akan ditambahkan batchnya
+3. Kepada user akan ditampilkan halaman rincian barang berikut dengan daftar batch yang tersedia atas nama barang 
+tersebut
+4. User klik tombol 'Tambah Batch' untuk menampilkan form seperti yang terlihat pada gambar diatas.
+5. User mengisikan informasi secara lengkap dimana yang ditandai bintang merah adalah wajib sementara selebihnya 
+opsional meski lebih baik tetap diisi. Untuk diperhatikan, angka yang harus dimasukkan ke dalam kolom 'Stok Gudang' 
+adalah unit terkecil dari barang tersebut seperti butir, tablet, atau piece, bukan 2 kotak atau 1 kardus.
+6. Bila telah yakin dengan seluruh data yang diisikan, maka silahkan klik tombol 'Simpan'.
+Catatan: Setelah data batch diinputkan maka jumlah barang tersebut tidak bisa diubah oleh siapapun kecuali logika 
+sistem sendiri seperti mutasi barang atau penyerahan obat. Bila terjadi kesalahan dalam pengisian silahkan minta 
+bantuan admin untuk menghapus data batch yang salah tersebut, dimana tombol hapus batch hanya akan terlihat oleh 
+admin storage/gudang farmasi.
 
 ![rincian-batch](https://user-images.githubusercontent.com/11875540/100593504-0d9dfc80-332b-11eb-8fa2-a7810b1df7f7.png)
-![tambah-batch](https://user-images.githubusercontent.com/11875540/100593508-0ecf2980-332b-11eb-8797-bef361c013f4.png)
-![barang-baru](https://user-images.githubusercontent.com/11875540/100593511-0f67c000-332b-11eb-9d37-e0cb9e589ffb.png)
-![farmasi](https://user-images.githubusercontent.com/11875540/100593513-10005680-332b-11eb-99e5-cb5b08ef3caa.png)
-
+Keterangan: Gambar diatas menunjukkan modal informasi rincian batch ketika salah satu daftar batch diklik oleh 
+user. Melalui modal ini juga user apotik ataupun perawat/dokter ruangan dapat melihat ketersediaan stok batch dan 
+melakukan permintaan sejumlah barang atas batch tersebut, dilengkapi dengan riwayat mutasi barang batch ini.
 ___
 ### Amprah
 Adalah menu yang dapat digunakan bersama oleh petugas farmasi, apotik, dan seluruh instalasi medis lainnya untuk melakukan permintaan/penyerahan atau mutasi barang. Peminta dapat memilih barang dan batch yang diinginkan, mengetikkan jumlah yang diminta, yang akan direspon oleh gudang farmasi untuk penyerahannya.
