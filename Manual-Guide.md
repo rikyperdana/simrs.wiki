@@ -7,6 +7,12 @@ Pengorganisasian materi dokumen ini mengacu pada ragam modul yang terdapat pada 
 
 Selamat mencoba.
 
+## 1.1. Daftar Isi
+Coming soon
+
+## 1.2. Latar Belakang
+Coming soon
+
 # 2. Instalasi
 Sistem ini dibangun dengan menggunakan spesifikasi sebagai berikut:
 
@@ -111,7 +117,8 @@ Tahapan import data master awal:
 
 ### 2.3. Cara Menjalankan
 #### 2.3.1. Versi Development
-1. `nodemon server.js`
+1. `cd namaFolderSimrsnya`
+2. `nodemon server.js`
 #### 2.3.2. Versi Production
 1. Pada .env berikan `production=true` (jika belum ada)
 2. `npm run bundle` (setiap kali pindah ke mode production)
@@ -119,6 +126,7 @@ Tahapan import data master awal:
 
 ![login-page](https://user-images.githubusercontent.com/11875540/100593606-23abbd00-332b-11eb-80e1-b1760ce561a4.png)
 Keterangan: Gambar diatas adalah bentuk halaman login yang dapat diakses seluruh user untuk masuk ke dalam sistem. User dan password seorang pengguna hanya dapat dibuat oleh persetujuan admin. Bila lupa atau salah password, dapat meminta bantuan admin manajemen untuk melakukan reset ulang. Harap tidak memberikan informasi username maupun password kepada orang lain.
+
 ![dashboard](https://user-images.githubusercontent.com/11875540/100593422-f8c16900-332a-11eb-9531-f861746b7b12.png)
 Keterangan: Gambar diatas adalah halaman dashboard yang menjadi antar muka utama yang akan selalu didapati oleh seorang user setelah berhasil login. Seorang user hanya akan dapat mengakses menu yang ia berhak akses. Terdapat tombol 'Sync' yang dapat digunakan untuk melakukan sinkronisasi data dengan server secara manual, maupun otomatis setiap beberapa menit sekali tanpa perlu diklik.
 
@@ -690,17 +698,17 @@ Bila ada pertanyaan yang masih belum terwakili oleh contoh kasus diatas, silahka
 ___
 
 # 6. Pengujian Sistem
-Ini adalah daftar cara pengujian sistem untuk memastikan seluruh fungsi berjalan dengan benar dan menemukan bug. Laporan dari pengujian ini bisa ditulis langsung pada menu 'Issues'. Jika laporan ditulis dalam dokumen terpisah maka harap cantumkan nama pelapor, tanggal laporan, dan daftar bugs yang ditemukan (yang berjalan normal tidak perlu). Perlu diingat, pengujian sistem seperti ini hanya boleh dilakukan pada server testing. Melakukannya pada server production akan berakibat fatal terhadap data yang ada.
+Ini adalah daftar cara pengujian sistem untuk memastikan seluruh fungsi berjalan dengan benar dan menemukan bug. Laporan dari pengujian ini bisa ditulis langsung pada menu 'Issues' di halaman Github ini. Jika laporan ditulis dalam dokumen terpisah maka harap cantumkan nama pelapor, tanggal laporan, dan daftar bugs yang ditemukan (yang berjalan normal tidak perlu). Perlu diingat, pengujian sistem seperti ini hanya boleh dilakukan pada server testing. Melakukannya pada server production akan berakibat fatal terhadap data yang ada.
 
 ## 6.1. Login & Menu
 - Coba login dengan username/password yang salah : Pastikan tampil notifikasi 'Password salah' dan user tetap di halaman login
 - Jika login berhasil, coba refresh halaman: Pastikan status login tetap terjaga dan tidak hilang
 - Jika login sebagai pendaftaran: Pastikan hanya bisa akses menu Pendaftaran, tidak ada yg lain
-- Jika login sebagai kasir: Pastikan bisa masuk menu kasir dan manajemen>referensi
-- Jika login sebagai dokter/perawat: Pastikan bisa masuk menu IGD, Rawat Jalan, Rawat Inap, Gudang, dan Manajemen>Referensi
+- Jika login sebagai kasir: Pastikan bisa masuk menu kasir dan Manajemen > Referensi
+- Jika login sebagai dokter/perawat: Pastikan bisa masuk menu IGD, Rawat Jalan, Rawat Inap, Gudang, dan Manajemen > Referensi
 - Jika login sebagai apoteker: Pastikan bisa masuk menu Apotik dan Gudang
 - Jika login sebagai gudang farmasi: Pastikan hanya bisa masuk menu Gudang
-- Jika login sebagai manajemen: Pastikan hanya bisa masuk menu Manajemen & Referensi
+- Jika login sebagai manajemen: Pastikan hanya bisa masuk menu Manajemen > Referensi
 - Klik username pada baris menu atas, masuk halaman profil: Coba update informasi akun dan pastikan berhasil
 
 ## 6.2. Pendaftaran
@@ -750,7 +758,7 @@ pilih 'Inap', simpan : Pastikan nama pasien tersebut tercantum pada daftar admis
 
 ## 6.6. Kasir
 - Coba test terima pembayaran untuk skenario Rawat Jalan, IGD, dan Rawat Inap
-- Coba test terima pembayaran yang menghandung tagihan tindakan dan/atau obat
+- Coba test terima pembayaran yang mengandung tagihan tindakan dan/atau obat
 - Jika fitur openBeta aktif, coba test terima pembayaran yang mengandung tagihan labor & radiologi
 - Coba skenario penambahan 'Biaya lainnya' dan cek rincian biaya setelah penambahan
 - Login sebagai Admin Kasir, coba gunakan menu laporan untuk lihat hasil pdfnya
@@ -760,7 +768,7 @@ pilih 'Inap', simpan : Pastikan nama pasien tersebut tercantum pada daftar admis
 : Pastikan obat yang tercantum pada pdf salinan resep sama dengan yang tertampil pada modal
 - Coba test 'Batal serah' untuk menghilangkan request dari daftar
 - Buka menu 'Storage', pilih salah satu barang, pilih salah satu batch, test input angka amprah
-: Pastikan jumlah permintaan muncul pada modal rincian batch dan pada menu 'Storage'>'Amprah'
+: Pastikan jumlah permintaan muncul pada modal rincian batch dan pada menu Storage > Amprah
 - Sebagai admin kasir coba cetak laporan pengeluaran Apotik
 : Cek apakah ada informasi pada pdf yang ganjil atau tidak lengkap
 - Sebagai admin kasir coba cetak laporan penjualan bebas
@@ -810,7 +818,7 @@ ___
 # 7. Struktur Data
 Ini adalah contoh dokumen dari setiap collection yang digunakan dalam aplikasi SIMRS.dev ini:
 
-# 7.1. Patients
+## 7.1. Patients
 ```
 {
   _id: '2d2qu5r7e0qp52kdcjfbp',
