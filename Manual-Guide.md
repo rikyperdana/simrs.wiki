@@ -562,18 +562,56 @@ oleh dokter pada SOAP digitalnya.
 ___
 ## ICD 10 & 9-CM
 Adalah menu yang dapat digunakan oleh petugas kodifikasi/casemix untuk melakukan kodifikasi atas diagnosa maupun tindakan yang telah diisikan oleh dokter pada SOAP digital. Hasil SOAP yang sudah diisikan oleh petugas dapat dicetak oleh admin pendaftaran yang dapat membuka halaman rekam medis pasien tertentu.
-![form-kodifikasi-icd](https://user-images.githubusercontent.com/11875540/100767576-833dc180-342c-11eb-8a20-f10205c4b5f5.png)
+
 ![icd10-antrian](https://user-images.githubusercontent.com/11875540/100767579-83d65800-342c-11eb-9860-d8677303511b.png)
+Keterangan: Gambar diatas menunjukkan halaman yang dapat diakses oleh user pendaftaran/icd. Pada halaman ini 
+terlihat sebuah daftar antrian diagnosa yang perlu dikodifikasi oleh petugas kodifikasi. Setiap baris mewakili 1 
+kali layanan rawat jalan, IGD, atau 1 kali observasi di rawat inap.
+
+![form-kodifikasi](https://user-images.githubusercontent.com/11875540/100767576-833dc180-342c-11eb-8a20-f10205c4b5f5.png)
+Tahapan pengisian kodifikasi ICD10/9CM:
+1. User pendaftaran/icd login dan masuk ke sub-menu Pendaftaran > Kodifikasi
+2. Pada bagian kanan terlihat kolom ICD10 dan ICD9CM yang setiap barisnya menandakan bahwa terdapat diagnosa atau 
+tindakan yang perlu dikodifikasi.
+3. Klik pada salah satu tombol 'Belum' untuk membuka form kodifikasi seperti yang terlihat pada gambar diatas.
+4. Isikan kodifikasi diagnosa pada masing-masing baris, dan bila telah yakin maka klik 'Simpan'
+5. User akan dikembalikan ke halaman daftar antrian kodifikasi. Bila pada baris yang telah diklik sebelumnya masih 
+ada yang kurang, sistem akan tetap menampilkan barisnya untuk dilengkapi atau dilakukan perubahan data, tapi bila 
+telah terisi penuh maka baris tersebut akan hilang dan user dapat melanjutkan pengisian kodifikasi untuk baris 
+lainnya.
+
 
 ___
 ## Gizi
 Adalah menu yang dapat digunakan oleh instalasi gizi untuk menerima informasi kebutuhan nutrisi pasien yang sedang dirawat di instalasi rawat inap rumah sakit. Pada menu ini petugas instalasi gizi tidak perlu menginputkan informasi apapun, karena sistem akan secara otomatis menunjukkan pasien mana yang sedang menginap dan pada bed mana.
-![rincian-gizi](https://user-images.githubusercontent.com/11875540/100767566-80db6780-342c-11eb-9d7f-243f5cbf485a.png)
+
 ![antrian-gizi](https://user-images.githubusercontent.com/11875540/100767573-82a52b00-342c-11eb-97cd-1e259c493577.png)
+Keterangan: Modul Gizi adalah modul pendukung instalasi rawat inap yang dapat dimanfaatkan khusus oleh user bidang 
+gizi. Pada gambar diatas terlihat tabel yang berisi daftar pasien yang sedang menginap yang dapat diklik oleh user 
+untuk melihat rinciannya.
+
+![rincian-gizi](https://user-images.githubusercontent.com/11875540/100767566-80db6780-342c-11eb-9d7f-243f5cbf485a.png)
+Keterangan: Gambar diatas menunjukkan modal informasi rincian pasien yang sedang diinapkan, terutama catatan asupan 
+gizi oleh dokter yang mengobservasi untuk dikonsumsi pasien tersebut.
+
+## Profil User
+Adalah menu yang dapat diakses oleh setiap pengguna untuk melihat dan mengelola informasi user yang sedang login.
+
+![user-profile](https://user-images.githubusercontent.com/11875540/100593572-1b538200-332b-11eb-98eb-ccf7a4547547.png)
+Keterangan: Ini adalah halaman yang akan dilihat oleh user setelah klik pada username di sudut kanan atas layar. 
+Dalam halaman ini terdapat informasi dasar identitas user seperti nama lengkap, username, password, bidang, dan 
+peranan. Pada sebelah kanan halaman disediakan berbagai tombol yang kegunaannya sebagai berikut:
+1. Update Akun. Untuk memunculkan modal edit kredensial pribadi user seperti yang akan diterangkan pada 
+tahapan dibawah.
+2. Kritik/Saran. Untuk langsung membuka halaman Whatsapp developer yang mengerjakan sistem ini.
+3. Tutorial. Untuk langsung membuka halaman YouTube berisi Playlist tutorial sistem ini.
+4. Unlock. Untuk memunculkan modal isian kunci keamanan sistem, dapatkan dari developer.
+5. Ganti Tema. Untuk memunculkan modal pilihan tema/gaya tampilan sistem.
+
+![user-self-update](https://user-images.githubusercontent.com/11875540/100593569-1abaeb80-332b-11eb-854b-1a1307a76095.png)
+Keterangan: Seorang user dapat memperbaharui identitas dan kredensialnya masing-masing secara terbatas, antara lain 
+nama lengkap, username, dan password. Sementara untuk pilihan bidang dan peranan harus melalui persetujuan admin 
+manajemen. Diharapkan kepada masing-masing user untuk senantiasa menjaga kerahasiaan password maupun username, dan 
+bila dimungkinkan lakukan penggantian password secara berkala sesuai kebutuhan user.
 
 ___
-
-
-## Screenshots
-![user-self-update](https://user-images.githubusercontent.com/11875540/100593569-1abaeb80-332b-11eb-854b-1a1307a76095.png)
-![user-profile](https://user-images.githubusercontent.com/11875540/100593572-1b538200-332b-11eb-98eb-ccf7a4547547.png)
