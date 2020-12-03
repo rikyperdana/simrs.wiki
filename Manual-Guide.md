@@ -688,3 +688,363 @@ A: Boleh. Tim developer yang terdiri dari beberapa orang dosen memang mengharapk
 Bila ada pertanyaan yang masih belum terwakili oleh contoh kasus diatas, silahkan sampaikan kepada developer untuk ditambahkan ke dalam halaman ini. Terimakasih.
 
 ___
+
+# 6. Pengujian Sistem
+Ini adalah daftar cara pengujian sistem untuk memastikan seluruh fungsi berjalan dengan benar dan menemukan bug. Laporan dari pengujian ini bisa ditulis langsung pada menu 'Issues'. Jika laporan ditulis dalam dokumen terpisah maka harap cantumkan nama pelapor, tanggal laporan, dan daftar bugs yang ditemukan (yang berjalan normal tidak perlu). Perlu diingat, pengujian sistem seperti ini hanya boleh dilakukan pada server testing. Melakukannya pada server production akan berakibat fatal terhadap data yang ada.
+
+## 6.1. Login & Menu
+- Coba login dengan username/password yang salah : Pastikan tampil notifikasi 'Password salah' dan user tetap di halaman login
+- Jika login berhasil, coba refresh halaman: Pastikan status login tetap terjaga dan tidak hilang
+- Jika login sebagai pendaftaran: Pastikan hanya bisa akses menu Pendaftaran, tidak ada yg lain
+- Jika login sebagai kasir: Pastikan bisa masuk menu kasir dan manajemen>referensi
+- Jika login sebagai dokter/perawat: Pastikan bisa masuk menu IGD, Rawat Jalan, Rawat Inap, Gudang, dan Manajemen>Referensi
+- Jika login sebagai apoteker: Pastikan bisa masuk menu Apotik dan Gudang
+- Jika login sebagai gudang farmasi: Pastikan hanya bisa masuk menu Gudang
+- Jika login sebagai manajemen: Pastikan hanya bisa masuk menu Manajemen & Referensi
+- Klik username pada baris menu atas, masuk halaman profil: Coba update informasi akun dan pastikan berhasil
+
+## 6.2. Pendaftaran
+- Coba daftarkan 1 pasien baru: Pastikan halaman Rekam Medis menampilkan informasi yang benar
+- Coba cari salah satu pasien dengan menggunakan nama atau No. MR: Pastikan hasil pencarian tidak ada yang janggal
+- Pada halaman Rekam medis, coba daftarkan ia berobat ke salah satu poliklinik dengan cara bayar Umum
+: Pastikan namanya tampil pada halaman menu kasir (silahkan ganti login ke kasir)
+- Pada halaman Rekam medis, coba daftarkan ia berobat ke salah satu poliklinik dengan cara bayar BPJS
+: Pastikan namanya langsung tampil pada halaman Rawat jalan pada poliklinik yang bersangkutan (silahkan ganti login ke perawat/dokter)
+- Coba update informasi identitas salah satu pasien: Pastikan informasi yang tersimpan sesuai yang diisikan
+- Coba klik print General Consent dan Cetak Kartu: Pastikan pdf bisa didownload dan tampil dengan baik
+- Pada halaman Rekam medis, coba daftarkan ia berobat ke IGD/Emergency
+: Pastikan namanya tercantum pada menu IGD (silahkan ganti login ke perawat/dokter)
+- Login sebagai admin pendaftaran, cari dan buka salah satu pasien, coba hapus salah satu riwayat rawat
+: Pastikan riwayat yang dihapus tersebut tidak muncul kembali
+
+## 6.3. IGD
+- Melalui akun pendaftaran coba daftarkan 1 seorang pasien lama ke IGD
+: Pastikan nama pasien tersebut muncul pada daftar dalam menu IGD
+- Login sebagai perawat dan isikan SOAP Perawat pada pasien yang dilayani
+- Login sebagai dokter dan isikan SOAP Dokter pada pasien yang dilayani
+: Pastikan nama perawat dan/atau dokter yang mengisikan SOAP pada baris riwayat tersebut
+- Login sebagai Kasir dan pastikan seluruh item berbiaya yang digunakan selama layanan IGD tertampil pada rincian tagihan
+- Login sebagai Admin IGD dan coba hapus salah satu riwayat rawat IGD (contoh skenario pasien batal dilayani IGD)
+
+## 6.4. Rawat Jalan
+- Melalui akun pendaftaran coba daftarkan seorang pasien lama ke salah satu Poliklinik
+: Pastikan nama pasien tersebut muncul dalam daftar antrian poli bersangkutan
+- Jika uji coba menggunakan skenario pembayaran Umum:
+: Pastikan nama pasien tersebut tercantum pada daftar antrian bayar menu Kasir
+- Login sebagai perawat untuk poliklinik tersebut, coba masukkan informasi SOAP Perawat secara lengkap
+: Pastikan seluruh informasi yang diisikan perawat tercantum pada modal Rincian Rawat
+- Login sebagai dokter untuk poliklinik tersebut, coba masukkan informasi SOAP Dokter secara lengkap
+: Pastikan seluruh informasi yang diisikan dokter tercantum pada modal Rincian Rawat
+- Tes cetak SOAP dan pastikan isi pdfnya mengandung seluruh informasi yang diinputkan/diharapkan
+- Login sebagai Admin Rawat Jalan, buka salah satu pasien, coba hapus 1 riwayat rawat jalan
+
+## 6.5. Rawat Inap
+- Login sebagai dokter poliklinik manapun, coba buka 1 pasien yang sedang aktif, isikan SOAP Dokter, pada field 'Keluar'
+pilih 'Inap', simpan : Pastikan nama pasien tersebut tercantum pada daftar admisi menu Rawat Inap
+- Login sebagai perawat/dokter, buka menu Rawat Inap, dari daftar admisi, tunjukan pasien kepada salah satu kamar, simpan
+: Pastikan nama pasien tersebut hilang dari daftar admisi dan berpindah ke daftar pasien yang sedang diinapkan berikut kode kamarnya
+- Double-klik pada salah satu riwayat rawat, double-klik pada salah satu riwayat rawat, coba tambahkan observasi
+- Double-klik pada salah satu item observasi untuk melihat rincian observasi tersebut
+: Pastikan seluruh informasi yang diisikan/diharapkan, tersedia pada Rincian Observasi tersebut
+- Coba double-klik 'Pulangkan pasien' untuk menutup akses input observasi baru ke riwayat rawat tersebut
+
+## 6.6. Kasir
+- Coba test terima pembayaran untuk skenario Rawat Jalan, IGD, dan Rawat Inap
+- Coba test terima pembayaran yang menghandung tagihan tindakan dan/atau obat
+- Jika fitur openBeta aktif, coba test terima pembayaran yang mengandung tagihan labor & radiologi
+- Coba skenario penambahan 'Biaya lainnya' dan cek rincian biaya setelah penambahan
+- Login sebagai Admin Kasir, coba gunakan menu laporan untuk lihat hasil pdfnya
+
+## 6.7. Apotik
+- Klik salah satu baris, coba test cetak 'Salinan Resep', dan test 'Serahkan'
+: Pastikan obat yang tercantum pada pdf salinan resep sama dengan yang tertampil pada modal
+- Coba test 'Batal serah' untuk menghilangkan request dari daftar
+- Buka menu 'Storage', pilih salah satu barang, pilih salah satu batch, test input angka amprah
+: Pastikan jumlah permintaan muncul pada modal rincian batch dan pada menu 'Storage'>'Amprah'
+- Sebagai admin kasir coba cetak laporan pengeluaran Apotik
+: Cek apakah ada informasi pada pdf yang ganjil atau tidak lengkap
+- Sebagai admin kasir coba cetak laporan penjualan bebas
+: Cek apakah ada informasi pada pdf yang ganjil atau tidak lengkap
+
+## 6.8. Gudang
+- Coba test cari salah satu barang, dan update informasinya
+: Pastikan informasi yang muncul pada halaman rincian barang sesuai dengan informasi yang diperbaharui
+- Coba test tambahkan jenis barang
+: Pastikan barang tersebut muncul pada daftar barang
+- Buka menu amprah, klik pada salah satu baris permintaan barang, input sejumlah angka
+: Pastikan baris permintaan tersebut hilang dan sudah muncul pada riwayat penyerahan barang
+
+## 6.9. Manajemen
+- Coba test buat akun baru dengan peranan dan bidang yang berbeda-beda
+: Pastikan akun tersebut muncul dalam daftar user sistem
+- Coba test update informasi salah satu akun (ganti nama, username, password, bidang, peranan, dll)
+: Pastikan akun tersebut menyimpan informasi yang telah diperbaharui
+
+## 6.10. Laboratorium
+Menu laboratorium hanya bisa diakses oleh tenaga medis (perawat/dokter)
+- Dari halaman SOAP Dokter, masukkan permintaan jenis laboratorium dari baris dropdown, dan submit
+: Pastikan item laboratorium yang diminta muncul pada menu 'Radiologi'.
+Coba skenario pada 3 jenis layanan (Rawat Jalan, IGD, Rawat Inap)
+- Pada salah satu item request laboratorium, konfirmasi permintaan dan submit
+: Pastikan pada baris yang diupdate muncul informasi 'Diproses' yang bernilai tanggal
+- Pada salah satu item request laboratorium berstatus 'Diproses', isikan form hasil, dan submit
+: Pastikan item request laboratorium tersebut tidak muncul lagi pada menu laboratorium
+
+## 6.11. Radiologi
+Menu radiologi hanya bisa diakses oleh tenaga medis (perawat/dokter)
+- Dari halaman SOAP Dokter, masukkan permintaan jenis radiologi dari baris dropdown, dan submit
+: Pastikan item radiologi yang diminta muncul pada menu 'Radiologi'.
+Coba skenario pada 3 jenis layanan (Rawat Jalan, IGD, Rawat Inap)
+- Pada salah satu item request radiologi, konfirmasi permintaan dan submit
+: Pastikan pada baris yang diupdate muncul informasi 'Diproses' yang bernilai tanggal
+- Pada salah satu item request radiologi berstatus 'Diproses', isikan form hasil, dan submit
+: Pastikan item request radiologi tersebut tidak muncul lagi pada menu radiologi
+
+## 6.12. Gizi
+Menu gizi hanya bisa diakses oleh petugas instalasi gizi
+- Dari form SOAP Dokter untuk observasi pasien rawat inap, masukkan informasi nutrisi/gizi
+: Pastikan informasi nutrisi/gizi yang diminta muncul pada menu gizi
+
+___
+
+# 7. Struktur Data
+Ini adalah contoh dokumen dari setiap collection yang digunakan dalam aplikasi SIMRS.dev ini:
+
+# 7.1. Patients
+```
+{
+  _id: '2d2qu5r7e0qp52kdcjfbp',
+  updated: 1590416308426
+  identitas: {
+    no_mr: 123456
+    no_antrian: 'A1',
+    alias: 1, 
+    nama_lengkap: 'Riky Perdana',
+    ktp: 1471071611890001,
+    bpjs: 123456789987651,
+    tanggal_lahir: 627152400000,
+    tempat_lahir: 'Pekanbaru',
+    kelamin: 1,
+    agama: 1,
+    nikah: 1,
+    pendidikan: 1,
+    darah: 1,
+    pekerjaan: 1,
+    tempat_tinggal: 'Jln. Tamansari No. 1A',
+    kontak: 8117696000,
+    keluarga: {
+      ayah: 'Benjamin Syuaib',
+      ibu: 'Titik Puspa',
+      pasangan: 'Pevita Pearce'
+    },
+    petugas: '0njzol9ih4ms42t9tvq4w',
+    tanggal_input: 1597229732739
+  },
+  rawatJalan: [
+    {
+      idrawat: '9x8s3j6p8y898vibnm3c6q',
+      tanggal: 1597229732742,
+      no_antrian: 'P1',
+      cara_bayar: 1,
+      no_sep: 1,
+      klinik: 1,
+      rujukan: 2,
+      sumber_rujukan: 'RSUD Arifin Achmad',
+      penanggungjawab: 'Sendiri',
+      soapPerawat: {
+        anamnesa: 'batuk kering tidak berdahak',
+        fisik: {
+          tekanan_darah: {
+            systolic: 120,
+            diastolic: 80
+          },
+          nadi: 90,
+          suhu: 36.5,
+          pernapasan: 0,
+          tinggi: 170,
+          berat: 68,
+          lila: 0
+        },
+        tracer: 'R/12',
+        perawat: 'dy7mh8wlnkbnbfro8kl40n'
+      },
+      soapDokter: {
+        anamnesa: 'tenggorokan pasien gatal',
+        diagnosa: [
+          {
+            text: 'infeksi tenggorokan',
+            code: 'F11'
+          },
+        ],
+        tindakan: [
+          {
+            idtindakan: 'mldv8bva5rsfln38tour3i',
+            jadwal: 0,
+            code: ''
+          }
+        ],
+        bhp: [
+          {
+            idbarang: '',
+            jumlah: 0
+          }
+        ],
+        obat: [
+          {
+            idbarang: '',
+            jumlah: 0,
+            puyer: '',
+            aturan: {
+              kali: 0,
+              dosis: ''
+            }
+          }
+        ],
+        planning: '',
+        rujuk: 1,
+        keluar: 1,
+        tracer: '',
+        spm: 0,
+        dokter: '',
+        tanggal: 0
+      },
+      pembatalan: [
+        'obat'
+      ]
+    }
+  ],
+  emergency: [],
+  rawatInap: []
+}
+```
+
+## 7.2. Goods
+Note: Coming soon
+___
+
+# 8. Struktur Kode
+Folder project aplikasi ini menggunakan struktur yang sederhana, dengan rincian sebagai berikut:
+- File [`server.js`](https://github.com/rikyperdana/simrs/blob/master/server.js), yang mengandung instruksi bagi server
+- Folder `development` yang mengandung seluruh kode javascript sisi client
+- Folder `production` yang mengandung hasil bundle seluruh javascript sisi client
+- File `.env` yang mengandung kredensial khusus yang hanya dapat diakses oleh sisi server
+- File `package.json` yang mengandung daftar dependensi yang dibutuhkan oleh sisi server
+
+Folder `development` terdiri dari beberapa file sebagai berikut:
+- [`app.js`](https://github.com/rikyperdana/simrs/blob/master/development/app.js), seluruh kode yang berkaitan dengan halaman login, dashboard, dan fungsi sinkronisasi client ke server
+- [`autoForm.js`](https://github.com/rikyperdana/simrs/blob/master/development/autoForm.js), home-made library untuk membantu membuat form
+- [`cashier.js`](https://github.com/rikyperdana/simrs/blob/master/development/cashier.js), seluruh kode yang berkaitan dengan pembayaran di kasir (rawat jalan, igd, rawat inap)
+- [`doms.js`](https://github.com/rikyperdana/simrs/blob/master/development/doms.js), kumpulan fungsi pembuat vDom yang dapat digunakan lintas file
+- [`functions.js`](https://github.com/rikyperdana/simrs/blob/master/development/functions.js), kumpulan variabel dan fungsi yang rutin digunakan pada seluruh file yang lain
+- `gizi.js`, coming soon
+- [`icd.js`](https://github.com/rikyperdana/simrs/blob/master/development/icd.js), halaman yang berfungsi untuk petugas rekam medis melakukan kodifikasi pada diagnosa dan tindakan dokter
+- [`igd.js`](https://github.com/rikyperdana/simrs/blob/master/development/igd.js), seluruh kode yang berkaitan dengan menu IGD
+- `index.html`, adalah file html tunggal untuk menginisiasi virtual dom
+- [`inpatient.js`](https://github.com/rikyperdana/simrs/blob/master/development/inpatient.js), seluruh kode yang berkaitan dengan menu rawat inap, admisi, dan susunan bed
+- [`laboratory.js`](https://github.com/rikyperdana/simrs/blob/master/development/laboratory.js), seluruh kode yang berkaitn dengan menu laboratorium
+- `laundry.js`, coming soon
+- [`management.js`](https://github.com/rikyperdana/simrs/blob/master/development/management.js), seluruh kode yang berkaitan dengan menu dan sub-menu manajemen (user, referensi, import)
+- [`outpatient.js`](https://github.com/rikyperdana/simrs/blob/master/development/outpatient.js), seluruh kode yang berkaitan dengan menu rawat jalan (seluruh poliklinik)
+- [`patient.js`](https://github.com/rikyperdana/simrs/blob/master/development/patient.js), untuk halaman rekam medis seorang pasien, berikut dengan form SOAP perawat dan dokter
+- [`pdf.js`](https://github.com/rikyperdana/simrs/blob/master/development/pdf.js), seluruh kode yang berkaitan dengan keluaran pdf (laporan, kartu pasien, consent, soap, billing, dll)
+- [`pharmacy.js`](https://github.com/rikyperdana/simrs/blob/master/development/pharmacy.js), seluruh kode yang berkaitan dengan apotik
+- [`profile.js`](https://github.com/rikyperdana/simrs/blob/master/development/profile.js), untuk halaman profil masing-masing user yang login
+- [`queue.js`](https://github.com/rikyperdana/simrs/blob/master/development/queue.js), untuk halaman antrian pendaftaran pasien dan antrian masing-masing poliklinik
+- [`radiology.js`](https://github.com/rikyperdana/simrs/blob/master/development/radiology.js), seluruh kode yang berkaitan dengan menu radiologi
+- [`registration.js`](https://github.com/rikyperdana/simrs/blob/master/development/registration.js), seluruh kode yang berkaitan dengan menu pendaftaran
+- [`reports.js`](https://github.com/rikyperdana/simrs/blob/master/development/reports.js), kumpulan fungsi report generator untuk seluruh menu
+- [`schemas.js`](https://github.com/rikyperdana/simrs/blob/master/development/schemas.js), kumpulan schema yang digunakan untuk membuat berbagai form
+- [`selects.js`](https://github.com/rikyperdana/simrs/blob/master/development/selects.js), kumpulan daftar pilihan dropdown untuk berbagai form
+- [`storage.js`](https://github.com/rikyperdana/simrs/blob/master/development/storage.js), seluruh kode yang berkaitan dengan manajemen stok barang dan pengamprahan
+- [`surgery.js`](https://github.com/rikyperdana/simrs/blob/master/development/surgery.js), kode untuk halaman jadwal antrian operasi pendukung rawat inap
+- [`transfer.js`](https://github.com/rikyperdana/simrs/blob/master/development/transfer.js), kode untuk halaman amprah/mutasi barang
+
+___
+
+# 9. Galeri Tema
+## Default
+![Screenshot from 2020-09-24 10-49-15](https://user-images.githubusercontent.com/11875540/94099349-f804e600-fe54-11ea-8c51-eae205720b12.png)
+
+## Cerulean
+![Screenshot from 2020-09-24 10-49-24](https://user-images.githubusercontent.com/11875540/94099367-018e4e00-fe55-11ea-88c0-ea3433d03e34.png)
+
+## Cosmo
+![Screenshot from 2020-09-24 10-49-37](https://user-images.githubusercontent.com/11875540/94099373-03581180-fe55-11ea-84c5-47060aa23baa.png)
+
+## Cyborg
+![Screenshot from 2020-09-24 10-49-46](https://user-images.githubusercontent.com/11875540/94099405-166ae180-fe55-11ea-8f0d-0c4c9e71584f.png)
+
+## Darkly
+![Screenshot from 2020-09-24 10-49-57](https://user-images.githubusercontent.com/11875540/94099410-18cd3b80-fe55-11ea-99f6-bd8ae25e4a29.png)
+
+## Flatly
+![Screenshot from 2020-09-24 10-50-28](https://user-images.githubusercontent.com/11875540/94099413-19fe6880-fe55-11ea-8d36-f3366d34805c.png)
+
+## Journal
+![Screenshot from 2020-09-24 10-50-46](https://user-images.githubusercontent.com/11875540/94099416-1b2f9580-fe55-11ea-95c5-612e7fc33ac1.png)
+
+## Litera
+![Screenshot from 2020-09-24 10-51-02](https://user-images.githubusercontent.com/11875540/94099420-1cf95900-fe55-11ea-8010-4504d565a240.png)
+
+## Lumen
+![Screenshot from 2020-09-24 10-51-14](https://user-images.githubusercontent.com/11875540/94099421-1e2a8600-fe55-11ea-9468-f59843bc3f7f.png)
+
+## Lux
+![Screenshot from 2020-09-24 10-51-26](https://user-images.githubusercontent.com/11875540/94099423-1ff44980-fe55-11ea-9cd2-84edbae16818.png)
+
+## Materia
+![Screenshot from 2020-09-24 10-51-39](https://user-images.githubusercontent.com/11875540/94099426-21257680-fe55-11ea-951f-998cd6a4570d.png)
+
+## Minty
+![Screenshot from 2020-09-24 10-51-54](https://user-images.githubusercontent.com/11875540/94099431-22ef3a00-fe55-11ea-8720-d26fcf6bdbd6.png)
+
+## Nuclear
+![Screenshot from 2020-09-24 10-52-10](https://user-images.githubusercontent.com/11875540/94099434-24206700-fe55-11ea-9702-8cd80e896b8b.png)
+
+## Pulse
+![Screenshot from 2020-09-24 10-52-24](https://user-images.githubusercontent.com/11875540/94099437-25519400-fe55-11ea-80b2-be93100b27c6.png)
+
+## Sandstone
+![Screenshot from 2020-09-24 10-52-46](https://user-images.githubusercontent.com/11875540/94099445-271b5780-fe55-11ea-8da1-1dd8cb35bdb6.png)
+
+## Simplex
+![Screenshot from 2020-09-24 10-53-04](https://user-images.githubusercontent.com/11875540/94099451-28e51b00-fe55-11ea-8f78-c8aa59b0910b.png)
+
+## Slate
+![Screenshot from 2020-09-24 10-53-24](https://user-images.githubusercontent.com/11875540/94099452-2aaede80-fe55-11ea-8a7b-768e51bba23e.png)
+
+## Solar
+![Screenshot from 2020-09-24 10-55-05](https://user-images.githubusercontent.com/11875540/94099455-2be00b80-fe55-11ea-953f-74e6baf0a946.png)
+
+## Spacelab
+![Screenshot from 2020-09-24 10-55-17](https://user-images.githubusercontent.com/11875540/94099458-2d113880-fe55-11ea-8d86-72850b3ef8dc.png)
+
+## Superhero
+![Screenshot from 2020-09-24 11-06-30](https://user-images.githubusercontent.com/11875540/94099836-14ede900-fe56-11ea-8423-2365542cf5cb.png)
+
+## United
+![Screenshot from 2020-09-24 10-55-44](https://user-images.githubusercontent.com/11875540/94099467-34d0dd00-fe55-11ea-8ec2-f3c3d6c04030.png)
+
+## Yeti
+![Screenshot from 2020-09-24 10-56-02](https://user-images.githubusercontent.com/11875540/94099475-37cbcd80-fe55-11ea-90b0-a82da7c45834.png)
+
+___
+
+# 10. RedisDB
+Sejak Nov 2020, aplikasi ini sudah diperbaharui untuk mendukung RedisDB sebagai alternatif bagi MongoDB.
+
+## 10.1. Pra-Instalasi:
+1. Paham tentang konsep dan cara kerja RedisDB
+2. Install RedisDB pada OS [Linux](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-redis-on-ubuntu-18-04) atau [Windows](https://github.com/dmajkic/redis/downloads)
+4. Buka terminal atau command prompt dan perintahkan `redis-cli`
+5. Masukkan contoh data baru dengan perintah `rpush contoh satu`
+6. Pastikan data sudah masuk dengan perintah `lrange contoh 0 -1`
+
+## 10.2. Menjalankan SIMRS.dev dengan RedisDB:
+1. Buka terminal / commandprompt pada folder project dan perintahkan `node redisServer.js`
+
+## 10.3. Komentar tentang SIMRS.dev + RedisDB:
+RedisDB adalah jenis database yang relatif baru dan sama sekali berbeda dengan SQL bahkan MongoDB, walau demikian ia tetap termasuk dalam golongan No-SQL. RedisDB menjadikan RAM sebagai penyimpanan utama database sehingga lebih cepat karena lebih dekat dengan prosesor, dan untuk persistensi data RedisDB melakukan backup setiap 2 detik ke harddisk. Dalam kasus SIMRS.dev ini developer telah menguji bahwa RedisDB dapat berjalan dengan baik untuk mendukung operasionalisasi data pasien, barang, dan lainnya.
+
+# 11. Penutup
+
