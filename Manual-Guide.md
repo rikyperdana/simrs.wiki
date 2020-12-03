@@ -87,9 +87,10 @@ Keterangan:
 
 ####  2.2.2. Bagian App (jika dari NodeJS)
 ![installnode](https://user-images.githubusercontent.com/11875540/100572153-68bdf800-3307-11eb-8bb9-05006b9fa7a9.png)
-1. `git clone https://github.com/rikyperdana/simrs`
-2. `npm install`
-3. `node server.js`
+1. `git clone https://github.com/rikyperdana/simrs simrsKita`
+2. `cd simrsKita`
+3. `npm install`
+4. `node server.js`
 
 #### 2.2.3.  Bagian MongoDB
 ![atlas](https://user-images.githubusercontent.com/11875540/100572389-eaae2100-3307-11eb-841b-50382789fba2.png)
