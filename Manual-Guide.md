@@ -46,17 +46,9 @@ Pertimbangan dalam memilih untuk mengembangkan SIMRS dengan menggunakan paradigm
 
 ![mithril](https://user-images.githubusercontent.com/11875540/100571644-34960780-3306-11eb-87ad-33193ca7e61d.png)
 Pertimbangan dalam memilih MithrilJS sebagai frontend framework / kerangka kerja antarmuka adalah sebagai berikut:
-- Dalam lingkungan development JS, terdapat berbagai metode dalam rendering tampilan yang dapat dikategorikan 
-menjadi 'manipulasi dom' dan 'virtual dom'. Metode virtual dom dianggap lebih cepat dan efisien dibandingkan metode 
-manipulasi dom, dan telah sering dibuktikan melalui berbagai komparasi. Contoh framework manipulasi dom adalah 
-Blaze, Spacebar, hingga Angular, sementara dari kategori terdapat React, Vue, hingga MithrilJS.
-- Bila manipulasi dom menerapkan prinsip 'separation of concern', maka virtual dom menerapkan prinsip 'unity of 
-concern' antara logika bisnis dan tampilan. Maka dalam pengembangan sistem ini developer senantiasa mengikuti 
-prinsip tersebut sehingga tidak ada pemisahan antara logika dan tampilan dan membuat keseluruhan kode menjadi 
-ringkas.
-- Berbeda dengan ReactJS dan VueJS yang lebih dulu populer, MithrilJS tidak memiliki sintaks khusus untuk 
-penggunannya. Karena MithrilJS hanya sebuah fungsi yang dapat menerima beberapa argumen untuk menghasilkan objek 
-tampilan. Fleksibilitas ini memungkinkan developer untuk logika-tampilan dari yang sederhana hingga kompleks.
+- Dalam lingkungan development JS, terdapat berbagai metode dalam rendering tampilan yang dapat dikategorikan menjadi 'manipulasi dom' dan 'virtual dom'. Metode virtual dom dianggap lebih cepat dan efisien dibandingkan metode manipulasi dom, dan telah sering dibuktikan melalui berbagai komparasi. Contoh framework manipulasi dom adalah Blaze, Spacebar, hingga Angular, sementara dari kategori terdapat React, Vue, hingga MithrilJS.
+- Bila manipulasi dom menerapkan prinsip 'separation of concern', maka virtual dom menerapkan prinsip 'unity of concern' antara logika bisnis dan tampilan. Maka dalam pengembangan sistem ini developer senantiasa mengikuti prinsip tersebut sehingga tidak ada pemisahan antara logika dan tampilan dan membuat keseluruhan kode menjadi ringkas.
+- Berbeda dengan ReactJS dan VueJS yang lebih dulu populer, MithrilJS tidak memiliki sintaks khusus untuk penggunannya. Karena MithrilJS hanya sebuah fungsi yang dapat menerima beberapa argumen untuk menghasilkan objek tampilan. Fleksibilitas ini memungkinkan developer untuk logika-tampilan dari yang sederhana hingga kompleks.
 
 ![bulma](https://user-images.githubusercontent.com/11875540/100571703-55f6f380-3306-11eb-84fc-83c2071986f4.png)
 Pertimbangan dalam memilih BulmaCSS sebagai styling framework adalah sebagai berikut:
@@ -64,8 +56,7 @@ Pertimbangan dalam memilih BulmaCSS sebagai styling framework adalah sebagai ber
 - BulmaCSS memiliki set kelas yang jelas, ringkas, dan cenderung lebih mudah untuk dipahami dan diterapkan.
 - BulmaCSS tidak memiliki file javascript pendukung bawaan yang dapat berkonflik dengan framework JS lainnya.
 - BulmaCSS mengizinkan aplikasi untuk terlihat adaptif/responsif terhadap ukuran layar perangkat yang mengakses. 
-Sehingga user dapat menggunakan sistem ini pada berbagai perangkat dengan ukuran layar yang berbeda dengan 
-fungsionalitas yang tetap sama (cth: Desktop version dan Mobile version)
+Sehingga user dapat menggunakan sistem ini pada berbagai perangkat dengan ukuran layar yang berbeda dengan fungsionalitas yang tetap sama (cth: Desktop version dan Mobile version).
 
 ### 2.1. Persiapan Pra-install
 1. Paham tentang [MongoDB](https://docs.mongodb.com/) dan [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) atau [RedisDB](https://redis.io/)
@@ -86,14 +77,10 @@ fungsionalitas yang tetap sama (cth: Desktop version dan Mobile version)
 Tahapan :
 1. Clone project ini dari halaman [Glitch](https://glitch.com/~simrs), rename nama project bila diperlukan
 Keterangan:
-1. Glitch adalah platform online terbuka yang mendukung seluruh developer di dunia untuk mengembangkan dan 
-mempublikasikan karyanya secara online melalui domain acak dan container gratis yang disediakan. Glitch mendukung 
-berbagai pilihan bahasa pemrograman, namun yang paling diutamakan adalah JS karena kemudahannya untuk dipelajari 
-banyak developer pemula.
+1. Glitch adalah platform online terbuka yang mendukung seluruh developer di dunia untuk mengembangkan dan mempublikasikan karyanya secara online melalui domain acak dan container gratis yang disediakan. Glitch mendukung berbagai pilihan bahasa pemrograman, namun yang paling diutamakan adalah JS karena kemudahannya untuk dipelajari banyak developer pemula.
 
 ####  2.2.2. Bagian App (jika dari NodeJS)
-![install 
-node](https://user-images.githubusercontent.com/11875540/100572153-68bdf800-3307-11eb-8bb9-05006b9fa7a9.png)
+![installnode](https://user-images.githubusercontent.com/11875540/100572153-68bdf800-3307-11eb-8bb9-05006b9fa7a9.png)
 1. `git clone https://github.com/rikyperdana/simrs`
 2. `npm install`
 3. `node server.js`
@@ -112,9 +99,7 @@ node](https://user-images.githubusercontent.com/11875540/100572153-68bdf800-3307
 MONGO="isikan dengan connection string, dan ganti <username> dan <password>"
 dbname="nama databasenya"
 ```
-Bila tidak ingin menggunakan Atlas, silahkan ganti nilai variabel `MONGO="alamat lokal"`
-dengan alamat server database local Anda. Bila ingin menggunakan RedisDB sebagai alternatif MongoDB,
-silahkan ikuti panduan khusus pada halaman [SIMRS.dev dengan RedisDB](https://github.com/rikyperdana/simrs/wiki/RedisDB)
+Bila tidak ingin menggunakan Atlas, silahkan ganti nilai variabel `MONGO="alamat lokal"` dengan alamat server database local Anda. Bila ingin menggunakan RedisDB sebagai alternatif MongoDB, silahkan ikuti panduan khusus pada halaman [SIMRS.dev dengan RedisDB](https://github.com/rikyperdana/simrs/wiki/RedisDB).
 
 #### 2.2.4. Bagian Manajemen
 ![login](https://user-images.githubusercontent.com/11875540/100572497-34970700-3308-11eb-934a-0fc8c0dc193d.png)
@@ -133,22 +118,15 @@ Tahapan import data master awal:
 3. `node server.js`
 
 ![login-page](https://user-images.githubusercontent.com/11875540/100593606-23abbd00-332b-11eb-80e1-b1760ce561a4.png)
-Keterangan: Gambar diatas adalah bentuk halaman login yang dapat diakses seluruh user untuk masuk ke dalam sistem. 
-User dan password seorang pengguna hanya dapat dibuat oleh persetujuan admin. Bila lupa atau salah password, dapat 
-meminta bantuan admin manajemen untuk melakukan reset ulang. Harap tidak memberikan informasi username maupun 
-password kepada orang lain.
+Keterangan: Gambar diatas adalah bentuk halaman login yang dapat diakses seluruh user untuk masuk ke dalam sistem. User dan password seorang pengguna hanya dapat dibuat oleh persetujuan admin. Bila lupa atau salah password, dapat meminta bantuan admin manajemen untuk melakukan reset ulang. Harap tidak memberikan informasi username maupun password kepada orang lain.
 ![dashboard](https://user-images.githubusercontent.com/11875540/100593422-f8c16900-332a-11eb-9531-f861746b7b12.png)
-Keterangan: Gambar diatas adalah halaman dashboard yang menjadi antar muka utama yang akan selalu didapati oleh 
-seorang user setelah berhasil login. Seorang user hanya akan dapat mengakses menu yang ia berhak akses. Terdapat 
-tombol 'Sync' yang dapat digunakan untuk melakukan sinkronisasi data dengan server secara manual, maupun otomatis 
-setiap beberapa menit sekali tanpa perlu diklik.
+Keterangan: Gambar diatas adalah halaman dashboard yang menjadi antar muka utama yang akan selalu didapati oleh seorang user setelah berhasil login. Seorang user hanya akan dapat mengakses menu yang ia berhak akses. Terdapat tombol 'Sync' yang dapat digunakan untuk melakukan sinkronisasi data dengan server secara manual, maupun otomatis setiap beberapa menit sekali tanpa perlu diklik.
 
 # 3. Tutorial Modul
 
 ## 3.1. Manajemen
 ![menu-manajemen](https://user-images.githubusercontent.com/11875540/100593486-0b3ba280-332b-11eb-9e0b-9723ff17fedf.png)
-Keterangan: Pada gambar diatas terlihat bahwa menu manajemen memiliki beberapa sub-menu yang masing-masing memiliki 
-fungsi khusus untuk pengelolan sistem manajemen informasi rumah sakit ini.
+Keterangan: Pada gambar diatas terlihat bahwa menu manajemen memiliki beberapa sub-menu yang masing-masing memiliki fungsi khusus untuk pengelolan sistem manajemen informasi rumah sakit ini.
 
 ### 3.1.1. Pengguna
 Adalah menu yang dapat digunakan oleh admin untuk mendaftarkan users yang akan nantinya akan menggunakan sistem. Klik tambah akun dan isikan informasi seperti nama lengkap, username, dan peranannya. Berikutnya sistem akan mengenali user berdasarkan username yang digunakan untuk login dan memberikan hak akses sesuai dengan peranan yang ditetapkan oleh admin.
@@ -245,8 +223,7 @@ Tahapan pendaftaran pasien baru:
 1. Login sebagai admin/petugas pendaftaran
 2. Buka menu Pendaftaran
 3. Cari pasien dengan menggunakan nama atau nomor rekam medis (bila pasien membawa kartunya)
-4. Bila sudah dipastikan bahwa pasien tersebut memang belum tercantum dalam database, maka klik tombol 'Tambah 
-Pasien'
+4. Bila sudah dipastikan bahwa pasien tersebut memang belum tercantum dalam database, maka klik tombol 'Tambah Pasien'
 5. Petugas mengisikan form identitas pasien, dan bila telah yakin klik tombol 'Simpan'
 6. Kepada petugas akan ditampilkan halaman rekam medis pasien baru tersebut
 7. Klik salah satu layanan rawat (rawat jalan / igd) dan klik tombol 'Kunjungi ...'
@@ -260,6 +237,8 @@ Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untu
 Tahapan pendaftaran pasien IGD: (telah dijelaskan pada sub-bagian pendaftaran diatas)
 
 ![igd-antrian](https://user-images.githubusercontent.com/11875540/100593453-02e36780-332b-11eb-98f8-940686bc3cd0.png)
+Keterangan: Gambar diatas adalah halaman yang akan dilihat oleh perawat/dokter ketika mengakses menu IGD. Pada tabel tersebut tampil nama-nama pasien yang telah terdaftar untuk mendapatkan pelayanan IGD dan sedang ditangani.
+
 ![remed-igd](https://user-images.githubusercontent.com/11875540/100593584-1f7f9f80-332b-11eb-8dda-53eb5ccd578d.png)
 Tahapan penanganan pasien IGD pada sistem:
 1. Login sebagai perawat/dokter
@@ -277,49 +256,30 @@ ___
 ## 3.4. Rawat Jalan
 Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang didaftarkan pada masing-masing poliklinik yang merupakan kelompok/bidang dari tenaga medis tersebut. Tersedia daftar antrian poliklinik, halaman rekam medis, daftar riwayat layanan, form SOAP perawat & dokter, dan tombol cetak pdf SOAP. Kepada level Admin disediakan menu untuk mencetak laporan kunjungan poliklinik tersebut.
 
-Tahapan penanganan pasien melalui sistem untuk rawat jalan kurang lebih sama dengan IGD, berikut ini akan 
-ditunjukkan cuplikan layar berikut penjelasannya:
+Tahapan penanganan pasien melalui sistem untuk rawat jalan kurang lebih sama dengan IGD, berikut ini akan ditunjukkan cuplikan layar berikut penjelasannya:
 ![rincian-rajal-daftar](https://user-images.githubusercontent.com/11875540/100593553-17276480-332b-11eb-9020-26813a3dbc69.png)
-1. Ketika perawat/dokter login dan membuka menu Rawat Jalan maka akan ditampilkan halaman seperti pada gambar 
-diatas yang menunjukkan daftar pasien yang sedang mengantri untuk dilayani oleh poliklinik tersebut. Urutan 
-ditampilkan sesuai dengan waktu registrasi. Klik salah satu baris nama untuk mulai membuka rekam medis digital 
-pasien.
+1. Ketika perawat/dokter login dan membuka menu Rawat Jalan maka akan ditampilkan halaman seperti pada gambar diatas yang menunjukkan daftar pasien yang sedang mengantri untuk dilayani oleh poliklinik tersebut. Urutan ditampilkan sesuai dengan waktu registrasi. Klik salah satu baris nama untuk mulai membuka rekam medis digital pasien.
+
 ![remed-rajal](https://user-images.githubusercontent.com/11875540/100593589-20b0cc80-332b-11eb-8be5-af5e77c7f7cd.png)
-1. Ini adalah layar yang akan ditampilkan pada saat perawat klik pada salah satu baris item riwayat. Dibawah tabel 
-informasi pasca-pendaftaran terdapat tombol 'Form SOAP', dan 'Cetak SOAP'. Form SOAP akan mengantarkan user 
-tersebut kepada halaman form yang sesuai dengan peruntukannya (form perawat bagi perawat, form dokter bagi dokter). 
-Tombol 'Cetak SOAP' akan mengeluarkan sebuah file PDF yang telah terformat dan berisi rincian medis riwayat 
-kunjungan tersebut.
+2. Ini adalah layar yang akan ditampilkan pada saat perawat klik pada salah satu baris item riwayat. Dibawah tabel informasi pasca-pendaftaran terdapat tombol 'Form SOAP', dan 'Cetak SOAP'. Form SOAP akan mengantarkan user tersebut kepada halaman form yang sesuai dengan peruntukannya (form perawat bagi perawat, form dokter bagi dokter). Tombol 'Cetak SOAP' akan mengeluarkan sebuah file PDF yang telah terformat dan berisi rincian medis riwayat kunjungan tersebut.
+
 ![form-perawat](https://user-images.githubusercontent.com/11875540/100593550-168ece00-332b-11eb-9aeb-ce8a107134d3.png)
-2. Ini adalah contoh halaman form SOAP perawat yang dapat diisi oleh perawat sesuai pantauan perawat terhadap 
-pasien. Kolom yang ditandai bintang merah berarti wajib diisi sementara selebihnya opsional (walau tetap lebih 
-baik bila diisi).
+3. Ini adalah contoh halaman form SOAP perawat yang dapat diisi oleh perawat sesuai pantauan perawat terhadap pasien. Kolom yang ditandai bintang merah berarti wajib diisi sementara selebihnya opsional (walau tetap lebih baik bila diisi).
+
 ![rincian-rajal-perawat](https://user-images.githubusercontent.com/11875540/100593540-155da100-332b-11eb-957f-4e8fd3f2f89f.png)
-3. Ini adalah contoh modal rincian rawat jalan yang telah diisikan oleh perawat dan siap untuk ditindaklanjuti oleh 
-dokter
+4. Ini adalah contoh modal rincian rawat jalan yang telah diisikan oleh perawat dan siap untuk ditindaklanjuti oleh dokter
+
 ![form-dokter-1](https://user-images.githubusercontent.com/11875540/100593538-14c50a80-332b-11eb-826d-c38abc8e9403.png)
-4. Ketika tombol 'SOAP Dokter' diklik, maka akan ditampilkan halaman seperti gambar diatas. Kepada dokter diberikan 
-ragam kolom yang lebih banyak untuk menunjang berbagai jenis informasi medis yang ingin disimpan oleh dokter dan 
-menjadi bahan instruksi bagi instalasi lainnya untuk proses lanjutan.
+5. Ketika tombol 'SOAP Dokter' diklik, maka akan ditampilkan halaman seperti gambar diatas. Kepada dokter diberikan ragam kolom yang lebih banyak untuk menunjang berbagai jenis informasi medis yang ingin disimpan oleh dokter dan menjadi bahan instruksi bagi instalasi lainnya untuk proses lanjutan.
+
 ![form-dokter-2](https://user-images.githubusercontent.com/11875540/100593533-142c7400-332b-11eb-96cf-13379aba1885.png)
-5. Kepada dokter disediakan sub-form yang hierarkis seperti Diagnosa, Tindakan, Obat, BHP (barang medis habis 
-pakai), Radiologi, Laboratorium. Dimana masing-masing kelompok tersebut berupa himpunan, yang artinya jumlah kolom 
-bisa ditambah maupun dikurangi sesuai dengan kebutuhan dokter akan kapasitas informasinya. Setiap kolom diagnosa 
-merupakan kolom teks yang dapat diisi dengan kata atau kalimat diagnosis oleh dokter. Setiap kolom tindakan 
-merupakan kolom pilihan dimana daftar tindakan yang bisa dipilih adalah yang tersedia pada daftar tarif yang telah 
-diimport oleh admin dan merupakan wewenang klinis dari dokter yang mengisikan.
+6. Kepada dokter disediakan sub-form yang hierarkis seperti Diagnosa, Tindakan, Obat, BHP (barang medis habis pakai), Radiologi, Laboratorium. Dimana masing-masing kelompok tersebut berupa himpunan, yang artinya jumlah kolom bisa ditambah maupun dikurangi sesuai dengan kebutuhan dokter akan kapasitas informasinya. Setiap kolom diagnosa merupakan kolom teks yang dapat diisi dengan kata atau kalimat diagnosis oleh dokter. Setiap kolom tindakan merupakan kolom pilihan dimana daftar tindakan yang bisa dipilih adalah yang tersedia pada daftar tarif yang telah diimport oleh admin dan merupakan wewenang klinis dari dokter yang mengisikan.
+
 ![form-dokter-3](https://user-images.githubusercontent.com/11875540/100593528-1393dd80-332b-11eb-9c37-ef069b6ffc56.png)
-6. Serupa dengan form sebelumnya, kolom radiologi dan laboratorium juga merupakan himpunan yang jumlahnya bisa 
-disesuaikan dengan keinginan dokter. Daftar pilihan item labor dan radiologi mengacu pada daftar tarif yang 
-diimport oleh admin manajemen pada awal instalasi sistem. Khusus untuk sub-form radiologi tersedia kolom catatan 
-untuk menyimpan dan mengirimkan informasi tambahan kepada petugas radiologi yang akan menangani pasien.
+7. Serupa dengan form sebelumnya, kolom radiologi dan laboratorium juga merupakan himpunan yang jumlahnya bisa disesuaikan dengan keinginan dokter. Daftar pilihan item labor dan radiologi mengacu pada daftar tarif yang diimport oleh admin manajemen pada awal instalasi sistem. Khusus untuk sub-form radiologi tersedia kolom catatan untuk menyimpan dan mengirimkan informasi tambahan kepada petugas radiologi yang akan menangani pasien.
+
 ![form-dokter-4](https://user-images.githubusercontent.com/11875540/100593525-12fb4700-332b-11eb-8069-7e9e74477562.png)
-7. Pada bagian terbawah form terdapat beberapa kolom seperti Planning, pilihan Keluar, pilihan Konsultasikan ke 
-poliklinik lain, dan File Tracer. Kolom planning dapat digunakan dokter untuk mencatatkan rencana kedepan bagi 
-pasien tersebut. Kolom keluar adalah untuk memutuskan tindak lanjut bagi pasien apakah akan diizinkan pulang, 
-diarahkkan ke poliklinik lain, atau akan diadmisi ke rawat inap. Kolom File Tracer dapat digunakan untuk 
-mereferensikan rekam medis digital ini dengan berkas fisik yang telah diberi nomor khusus sesuai format Rumah Sakit 
-sendiri.
+8. Pada bagian terbawah form terdapat beberapa kolom seperti Planning, pilihan Keluar, pilihan Konsultasikan ke poliklinik lain, dan File Tracer. Kolom planning dapat digunakan dokter untuk mencatatkan rencana kedepan bagi pasien tersebut. Kolom keluar adalah untuk memutuskan tindak lanjut bagi pasien apakah akan diizinkan pulang, diarahkkan ke poliklinik lain, atau akan diadmisi ke rawat inap. Kolom File Tracer dapat digunakan untuk mereferensikan rekam medis digital ini dengan berkas fisik yang telah diberi nomor khusus sesuai format Rumah Sakit sendiri.
 
 ![rekap-soap](https://user-images.githubusercontent.com/11875540/100593578-1e4e7280-332b-11eb-8b38-68c32d5931ae.png)
 Keterangan: Gambar diatas menunjukkan tampilan halaman ketika tombol 'Rekap SOAP' pada halaman rekam medis diklik. 
@@ -328,30 +288,23 @@ diantaranya dari rawat jalan, IGD, dan rawat inap.
 
 ___
 ## 3.5. Rawat Inap
-Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang butuh 
-diadmisi ke rawat inap dan yang telah ditempatkan pada bed. Pada rincian rawat inap, tersedia baris observasi yang 
-bisa ditambah dan diisi dengan SOAP perawat/dokter, berikut dengan tombol untuk memulangkan pasien. Pemetaan ketersediaan bed rawat inap dapat diubah pada file `public/inpatient.js` dalam variabel `beds`. Dengan struktur: `{kelas: {tarif, kamar: {nama_kamar: jumlah_bed}}}`
-
+Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang butuh diadmisi ke rawat inap dan yang telah ditempatkan pada bed. Pada rincian rawat inap, tersedia baris observasi yang bisa ditambah dan diisi dengan SOAP perawat/dokter, berikut dengan tombol untuk memulangkan pasien. Pemetaan ketersediaan bed rawat inap dapat diubah pada file `public/inpatient.js` dalam variabel `beds`. Dengan struktur: `{kelas: {tarif, kamar: {nama_kamar: jumlah_bed}}}`
 
 Tahapan penanganan pasien Rawat Inap melalui sistem:
 ![admisi-inap](https://user-images.githubusercontent.com/11875540/100593444-ffe87700-332a-11eb-8da4-6aac6b1acb80.png)
-1. Saat dokter mengisikan SOAP dan memilih 'Inapkan' pada kolom 'Keluar', maka secara otomatis nama pasien tersebut 
-akan langsung tampil dalam daftar antrian admisi rawat inap.
+1. Saat dokter mengisikan SOAP dan memilih 'Inapkan' pada kolom 'Keluar', maka secara otomatis nama pasien tersebut akan langsung tampil dalam daftar antrian admisi rawat inap.
+
 ![respon-admisi](https://user-images.githubusercontent.com/11875540/100593433-fced8680-332a-11eb-901b-527ef3a378f2.png)
-2. Perawat/Dokter dapat klik pada salah satu baris admisi untuk mulai memilihkan kelas, kamar, dan bed yang akan 
-ditinggali pasien.
+2. Perawat/Dokter dapat klik pada salah satu baris admisi untuk mulai memilihkan kelas, kamar, dan bed yang akan ditinggali pasien.
+
 ![remed-ranap](https://user-images.githubusercontent.com/11875540/100593579-1ee70900-332b-11eb-96b8-e55124c0e185.png)
-3. Saat respon admisi disimpan, maka nama pasien tersebut akan hilang dari daftar antrian admisi dan akan pindah ke 
-tabel daftar pasien menginap pada bagian bawah layar. Untuk mulai menangani pasien tersebut perawat/dokter klik 
-pada salah satu baris dan akan diantarkan ke halaman rekam medis digital pasien khususnya pada tab rawat inap.
+3. Saat respon admisi disimpan, maka nama pasien tersebut akan hilang dari daftar antrian admisi dan akan pindah ke tabel daftar pasien menginap pada bagian bawah layar. Untuk mulai menangani pasien tersebut perawat/dokter klik pada salah satu baris dan akan diantarkan ke halaman rekam medis digital pasien khususnya pada tab rawat inap.
+
 ![ranap-observasi](https://user-images.githubusercontent.com/11875540/100733515-e154af80-3400-11eb-8994-bd0a3d163546.png)
-4. Pada saat perawat/dokter klik salah satu baris riwayat inap, maka akan ditampilkan modal rincian observasi 
-seperti pada gambar diatas. Perawat/Dokter dapat klik pada salah satu baris tersebut untuk melihat rinciannya, dan 
-bila ingin menambahkan observasi baru maka klik tombol 'Tambah Observasi'
+4. Pada saat perawat/dokter klik salah satu baris riwayat inap, maka akan ditampilkan modal rincian observasi seperti pada gambar diatas. Perawat/Dokter dapat klik pada salah satu baris tersebut untuk melihat rinciannya, dan bila ingin menambahkan observasi baru maka klik tombol 'Tambah Observasi'
+
 ![riwayatobservasi](https://user-images.githubusercontent.com/11875540/100767580-846eee80-342c-11eb-8cca-047e8c73a679.png)
-5. Bila dalam kurun waktu tertentu pasien sudah sehat dan dapat dipulangkan sesuai dengan keputusan dokter 
-penanggungjawab, maka perawat/dokter dapat klik tombol 'Pulangkan Pasien'. Dengan ini pelayanan inap tersebut 
-dinyatakan selesai dan informasi observasi tidak dapat ditambahkan lagi.
+5. Bila dalam kurun waktu tertentu pasien sudah sehat dan dapat dipulangkan sesuai dengan keputusan dokter penanggungjawab, maka perawat/dokter dapat klik tombol 'Pulangkan Pasien'. Dengan ini pelayanan inap tersebut dinyatakan selesai dan informasi observasi tidak dapat ditambahkan lagi.
 
 ___
 ## 3.6. Kasir
@@ -361,98 +314,62 @@ Adalah menu yang dapat digunakan oleh user Kasir untuk menerima daftar tagihan y
 Tahapan penanganan antrian kasir/loket pembayaran:
 1. Login sebagai petugas/admin kasir
 2. Klik menu Kasir
-3. Kepada petugas akan ditampilkan daftar nama pasien yang sedang mengantri untuk melakukan pembayaran yang 
-mana urutan nama pada daftar sesuai dengan tanggal dan jam tagihan diterbitkan oleh sistem
+3. Kepada petugas akan ditampilkan daftar nama pasien yang sedang mengantri untuk melakukan pembayaran yang mana urutan nama pada daftar sesuai dengan tanggal dan jam tagihan diterbitkan oleh sistem
 4. Klik pada salah satu baris nama pasien yang akan diterima pembayarannya
 
 ![bayar-daftar](https://user-images.githubusercontent.com/11875540/100593559-1989be80-332b-11eb-990e-5ba4af368f07.png)
 Tahapan menangani pembayaran pendaftaran pasien: (lanjutan tahapan sebelumnya)
-1. Perhatikan dengan baik rincian tagihan pendaftaran layanan pasien, pastikan nama-nama tagihan benar sesuai 
-dengan poliklinik yang dipilih oleh pasien
+1. Perhatikan dengan baik rincian tagihan pendaftaran layanan pasien, pastikan nama-nama tagihan benar sesuai dengan poliklinik yang dipilih oleh pasien
 2. Bila telah dipastikan maka sebutkan nilai nominal tagihan kepada pasien
 3. Bila dana telah diterima dari pasien berikut kembaliannya, klik tombol 'Sudah Bayar'
 
 ![bayar-konsul](https://user-images.githubusercontent.com/11875540/100593557-18f12800-332b-11eb-9706-0eb028c1433a.png)
 Tahapan menangani pembayaran konsultasi pasien: (lanjutan tahapan sebelumnya)
-1. Perhatikan dengan baik rincian tagihan konsultasi pasien yang dapat berasal dari rawat jalan, IGD, maupun rawat 
-inap
-2. Bila ada biaya tambahan yang belum termasuk otomatis oleh sistem silahkan klik tombol 'Tambahan Biaya' mengikuti 
-tutorial tahapan dibawah ini
-3. Bila seluruh rincian tagihan berikut dengan biaya tambahannya telah dipastikan, sebutkan nominal pembayaran 
-kepada pasien
+1. Perhatikan dengan baik rincian tagihan konsultasi pasien yang dapat berasal dari rawat jalan, IGD, maupun rawat inap
+2. Bila ada biaya tambahan yang belum termasuk otomatis oleh sistem silahkan klik tombol 'Tambahan Biaya' mengikuti tutorial tahapan dibawah ini
+3. Bila seluruh rincian tagihan berikut dengan biaya tambahannya telah dipastikan, sebutkan nominal pembayaran kepada pasien
 4. Setelah menerima dana dari pasien berikut kembaliannya, klik tombol 'Sudah Bayar'
 
 ![overcharges](https://user-images.githubusercontent.com/11875540/100593556-18589180-332b-11eb-8e9c-a29cba701b70.png)
 Tahapan menambahkan biaya tambahan lainnya: (lanjutan tahapan sebelumnya)
-1. Klik tombol 'Tambahan Biaya' untuk memunculkan form biaya tambahan
-2. Isi form dengan nama tagihan berikut nominalnya. Kolom biaya hanya diisi murni dengan angka. Contoh 125000, 
-bukan Rp 125.000,- ataupun 125.000. Untuk pemberian diskon silahkan beri tanda minus (-) sebelum angka diskonnya. 
-Contoh -35000
-3. Bila daftar biaya tambahan telah dipastikan, silahkan klik 'Simpan'. Petugas akan dikembalikan ke halaman kasir 
-dan akan melihat bahwa tagihan telah memiliki tambahan biaya.
-4. Daftar biaya tambahan tersebut masih dapat diganti dengan klik tombol 'Ganti tambahan biaya'
+1. Klik tombol 'Tambahan Biaya' untuk memunculkan form biaya tambahan.
+2. Isi form dengan nama tagihan berikut nominalnya. Kolom biaya hanya diisi murni dengan angka. Contoh 125000, bukan Rp 125.000,- ataupun 125.000. Untuk pemberian diskon silahkan beri tanda minus (-) sebelum angka diskonnya. Contoh -35000.
+3. Bila daftar biaya tambahan telah dipastikan, silahkan klik 'Simpan'. Petugas akan dikembalikan ke halaman kasir dan akan melihat bahwa tagihan telah memiliki tambahan biaya.
+4. Daftar biaya tambahan tersebut masih dapat diganti dengan klik tombol 'Ganti tambahan biaya'.
 
 ___
 ## 3.7. Storage / Gudang Farmasi
 Adalah menu yang dapat digunakan oleh user gudang, apoteker, dan tenaga medis dengan level akses yang berbeda-beda. Seorang user gudang dapat memperbaharui data barang, menambahkan jenis barang baru, menambah beberapa batch atas barang tersebut, melakukan retur stok, melakukan stok opname atau jenis barang tertentu, dan merespon request amprah dari apotik dan instalasi lainnya. User apotik dan tenaga medis instalasi dapat mengakses menu ini untuk meninjau ketersediaan stok, menambah request amprah atas batch tertentu, dan melihat riwayatnya.
 ![farmasi](https://user-images.githubusercontent.com/11875540/100593513-10005680-332b-11eb-99e5-cb5b08ef3caa.png)
-Keterangan: Gambar diatas menunjukkan halaman yang muncul ketika user masuk ke halaman Storage/Gudang Farmasi. Menu 
-ini dapat diakses oleh user farmasi, apotik, perawat/dokter, dengan level-akses yang berbeda-beda. Tersedia sebuah 
-tabel yang berisi daftar obat berikut angka akumulasi jumlah gabungan stok barang tersebut yang tersedia di gudang 
-farmasi dan apotik. Khusus untuk jumlah stok yang dibawah ambang batas minimum akan ditandai dengan warna merah. 
-Kolom karantina menandakan bahwa sebagian batch atas barang tersebut telah dipindahkan ke karantina. Tersedia kolom 
-pencarian pada bagian atas layar untuk mempermudah pencarian obat berdasarkan nama atau kandungannya. Tersedia juga 
-pilihan penyaringan berdasarkan kriteria tertentu untuk memperpendek panjang daftar barang. Pada bagian bawah 
-halaman tersedia menu partisi halaman (pagination) dengan menggunakan angka untuk membuat panjang halaman tetap 
-ringkas.
+Keterangan: Gambar diatas menunjukkan halaman yang muncul ketika user masuk ke halaman Storage/Gudang Farmasi. Menu ini dapat diakses oleh user farmasi, apotik, perawat/dokter, dengan level-akses yang berbeda-beda. Tersedia sebuah tabel yang berisi daftar obat berikut angka akumulasi jumlah gabungan stok barang tersebut yang tersedia di gudang farmasi dan apotik. Khusus untuk jumlah stok yang dibawah ambang batas minimum akan ditandai dengan warna merah. Kolom karantina menandakan bahwa sebagian batch atas barang tersebut telah dipindahkan ke karantina. Tersedia kolom pencarian pada bagian atas layar untuk mempermudah pencarian obat berdasarkan nama atau kandungannya. Tersedia juga pilihan penyaringan berdasarkan kriteria tertentu untuk memperpendek panjang daftar barang. Pada bagian bawah halaman tersedia menu partisi halaman (pagination) dengan menggunakan angka untuk membuat panjang halaman tetap ringkas.
 
 ![barang-baru](https://user-images.githubusercontent.com/11875540/100593511-0f67c000-332b-11eb-9d37-e0cb9e589ffb.png)
 Tahapan penambahan barang baru:
-1. Sebelum memutuskan untuk menambahkan barang baru hendaknya seorang user gudang farmasi mencari terlebih dahulu 
-pada keseluruhan daftar bahwa barang tersebut memang belum pernah ada di dalam database. Redudansi data barang akan 
-berakibat fatal.
-2. Pada bagian bawah halaman tersedia tombol 'Tambah Barang' yang bila diklik akan mengantarkan user ke halaman 
-form Tambah Jenis Barang Baru seperti yang terlihat pada gambar diatas.
-3. Kolom yang ditandai bintang merah berarti wajib diisi, sementara selebihnya opsional meski lebih baik turut 
-diisi. Pemberia nama barang sebaiknya menggunakan nama generik obat/bhp barang tersebut berikut dengan dosis 
-miligram atau mililiternya, tanpa disertai merek, nama perusahaan atau lainnya. Sebagai contoh, 'Amlodipin 5mg' dan 
-'Amlodipin 10mg' adalah jenis obat yang berbeda. Penting bagi petugas farmasi untuk konsensus dalam format 
-penulisan nama obat, apakah akan menggunakan Camel Case (Asam Mefenamat), Capitalized (ASAM MEFENAMAT), atau 
-Lowercase (asam mefenamat) untuk menjaga konsistensi data.
+1. Sebelum memutuskan untuk menambahkan barang baru hendaknya seorang user gudang farmasi mencari terlebih dahulu pada keseluruhan daftar bahwa barang tersebut memang belum pernah ada di dalam database. Redudansi data barang akan berakibat fatal.
+2. Pada bagian bawah halaman tersedia tombol 'Tambah Barang' yang bila diklik akan mengantarkan user ke halaman form Tambah Jenis Barang Baru seperti yang terlihat pada gambar diatas.
+3. Kolom yang ditandai bintang merah berarti wajib diisi, sementara selebihnya opsional meski lebih baik turut diisi. Pemberia nama barang sebaiknya menggunakan nama generik obat/bhp barang tersebut berikut dengan dosis miligram atau mililiternya, tanpa disertai merek, nama perusahaan atau lainnya. Sebagai contoh, 'Amlodipin 5mg' dan 'Amlodipin 10mg' adalah jenis obat yang berbeda. Penting bagi petugas farmasi untuk konsensus dalam format penulisan nama obat, apakah akan menggunakan Camel Case (Asam Mefenamat), Capitalized (ASAM MEFENAMAT), atau Lowercase (asam mefenamat) untuk menjaga konsistensi data.
 4. Bila telah yakin dengan seluruh informasi yang diberikan, maka klik 'Simpan'.
-5. User akan diantarkan ke halaman rincian barang tersebut yang mengandung informasi sebagaimana yang telah 
-diinputkan sebelumnya.
+5. User akan diantarkan ke halaman rincian barang tersebut yang mengandung informasi sebagaimana yang telah diinputkan sebelumnya.
 
 ![tambah-batch](https://user-images.githubusercontent.com/11875540/100593508-0ecf2980-332b-11eb-8797-bef361c013f4.png)
 Tahapan penambahan batch baru:
 1. User farmasi login dan masuk ke halaman Storage/Gudang Farmasi
 2. User cari dan klik pada salah satu nama barang yang akan ditambahkan batchnya
-3. Kepada user akan ditampilkan halaman rincian barang berikut dengan daftar batch yang tersedia atas nama barang 
-tersebut
+3. Kepada user akan ditampilkan halaman rincian barang berikut dengan daftar batch yang tersedia atas nama barang tersebut
 4. User klik tombol 'Tambah Batch' untuk menampilkan form seperti yang terlihat pada gambar diatas.
-5. User mengisikan informasi secara lengkap dimana yang ditandai bintang merah adalah wajib sementara selebihnya 
-opsional meski lebih baik tetap diisi. Untuk diperhatikan, angka yang harus dimasukkan ke dalam kolom 'Stok Gudang' 
-adalah unit terkecil dari barang tersebut seperti butir, tablet, atau piece, bukan 2 kotak atau 1 kardus.
+5. User mengisikan informasi secara lengkap dimana yang ditandai bintang merah adalah wajib sementara selebihnya opsional meski lebih baik tetap diisi. Untuk diperhatikan, angka yang harus dimasukkan ke dalam kolom 'Stok Gudang' adalah unit terkecil dari barang tersebut seperti butir, tablet, atau piece, bukan 2 kotak atau 1 kardus.
 6. Bila telah yakin dengan seluruh data yang diisikan, maka silahkan klik tombol 'Simpan'.
-Catatan: Setelah data batch diinputkan maka jumlah barang tersebut tidak bisa diubah oleh siapapun kecuali logika 
-sistem sendiri seperti mutasi barang atau penyerahan obat. Bila terjadi kesalahan dalam pengisian silahkan minta 
-bantuan admin untuk menghapus data batch yang salah tersebut, dimana tombol hapus batch hanya akan terlihat oleh 
-admin storage/gudang farmasi.
+Catatan: Setelah data batch diinputkan maka jumlah barang tersebut tidak bisa diubah oleh siapapun kecuali logika sistem sendiri seperti mutasi barang atau penyerahan obat. Bila terjadi kesalahan dalam pengisian silahkan minta bantuan admin untuk menghapus data batch yang salah tersebut, dimana tombol hapus batch hanya akan terlihat oleh admin storage/gudang farmasi.
 
 ![rincian-batch](https://user-images.githubusercontent.com/11875540/100593504-0d9dfc80-332b-11eb-8fa2-a7810b1df7f7.png)
-Keterangan: Gambar diatas menunjukkan modal informasi rincian batch ketika salah satu daftar batch diklik oleh 
-user. Melalui modal ini juga user apotik ataupun perawat/dokter ruangan dapat melihat ketersediaan stok batch dan 
-melakukan permintaan sejumlah barang atas batch tersebut, dilengkapi dengan riwayat mutasi barang batch ini.
+Keterangan: Gambar diatas menunjukkan modal informasi rincian batch ketika salah satu daftar batch diklik oleh user. Melalui modal ini juga user apotik ataupun perawat/dokter ruangan dapat melihat ketersediaan stok batch dan melakukan permintaan sejumlah barang atas batch tersebut, dilengkapi dengan riwayat mutasi barang batch ini.
 
 ___
 ### 3.7.1. Amprah
 Adalah menu yang dapat digunakan bersama oleh petugas farmasi, apotik, dan seluruh instalasi medis lainnya untuk melakukan permintaan/penyerahan atau mutasi barang. Peminta dapat memilih barang dan batch yang diinginkan, mengetikkan jumlah yang diminta, yang akan direspon oleh gudang farmasi untuk penyerahannya.
 
 ![riwayat-amprah](https://user-images.githubusercontent.com/11875540/100593496-0c6ccf80-332b-11eb-9ae5-5c65482544c4.png)
-Keterangan: Gambar diatas menunjukkan menu Amprah yang menampilkan 2 tabel yaitu Daftar Antrian Amprah dan Daftar 
-Riwayat Amprah. Tabel yang diatas menunjukkan antrian permintaan amprah/mutasi barang dari ruangan lainnya ke 
-gudang farmasi. Tabel yang dibawah menunjukkan daftar permintaan amprah/mutasi barang yang telah direspon oleh 
-pihak gudang farmasi dan selesai diserahkan.
+Keterangan: Gambar diatas menunjukkan menu Amprah yang menampilkan 2 tabel yaitu Daftar Antrian Amprah dan Daftar Riwayat Amprah. Tabel yang diatas menunjukkan antrian permintaan amprah/mutasi barang dari ruangan lainnya ke gudang farmasi. Tabel yang dibawah menunjukkan daftar permintaan amprah/mutasi barang yang telah direspon oleh pihak gudang farmasi dan selesai diserahkan.
 
 ![form-amprahbatch](https://user-images.githubusercontent.com/11875540/100593500-0d056600-332b-11eb-871e-a824110cb0b9.png)
 Tahapan amprah/mutasi barang dari ruangan peminta ke farmasi:
@@ -461,10 +378,8 @@ Tahapan amprah/mutasi barang dari ruangan peminta ke farmasi:
 3. Klik pada salah satu nama barang untuk membuka halaman rincian barang
 4. Pada halaman rincian barang, perhatikan daftar batch barang yang tersedia
 5. Klik pada salah satu batch untuk melihat rincian batch tersebut
-6. Bila telah yakin untuk meminta sejumlah barang dari batch tersebut, isikan angka jumlah yang diminta, dan klik 
-tombol 'Simpan'
-7. Otomatis informasi jumlah permintaan, asal ruangan, dan peminta akan direkam oleh sistem dan tercatat pada modal 
-rincian batch serta muncul pada tabel Daftar Antrian Amprah pada sub-menu Amprah
+6. Bila telah yakin untuk meminta sejumlah barang dari batch tersebut, isikan angka jumlah yang diminta, dan klik tombol 'Simpan'
+7. Otomatis informasi jumlah permintaan, asal ruangan, dan peminta akan direkam oleh sistem dan tercatat pada modal rincian batch serta muncul pada tabel Daftar Antrian Amprah pada sub-menu Amprah
 8. User menunggu user bidang farmasi untuk merespon permintaan barang melalui sistem
 
 ![respon-amprah](https://user-images.githubusercontent.com/11875540/100593490-0b3ba280-332b-11eb-8f31-9a4cde804e0a.png)
@@ -473,119 +388,84 @@ Tahapan respon amprah oleh gudang farmasi:
 2. Pada tabel Daftar Antrian Amprah akan terlihat riwayat permintaan yang dapat segera direspon user farmasi
 3. Klik pada salah satu item permintaan yang akan direspon
 4. Pada modal rincian permintaan akan diinformasikan nama barang yang diminta, kode batch-nya, berikut jumlahnya
-5. Petugas farmasi mengisikan sejumlah angka yang akan diserahkan kepada ruangan yang meminta. Jumlah angka yang 
-diserahkan harus lebih kecil dari jumlah stok gudang farmasi yang tersedia dan boleh lebih kecil dari jumlah yang 
-diminta.
+5. Petugas farmasi mengisikan sejumlah angka yang akan diserahkan kepada ruangan yang meminta. Jumlah angka yang diserahkan harus lebih kecil dari jumlah stok gudang farmasi yang tersedia dan boleh lebih kecil dari jumlah yang diminta.
 6. Petugas farmasi menyerahkan fisik barang yang diminta tersebut kepada ruangan yang meminta
 7. Bila penyerahan batch barang tersebut telah dipastikan selesai, maka klik tombol 'Simpan'
-8. Dengan ini sistem akan secara otomatis mengurangi jumlah stok di gudang farmasi. Bila yang meminta adalah dari 
-apotik, maka jumlah stok batch barang tersebut akan otomatis ditambahkan. Sementara bila yang meminta adalah 
-ruangan selain apotik maka sistem tidak mencatatkannya.
+8. Dengan ini sistem akan secara otomatis mengurangi jumlah stok di gudang farmasi. Bila yang meminta adalah dari apotik, maka jumlah stok batch barang tersebut akan otomatis ditambahkan. Sementara bila yang meminta adalah ruangan selain apotik maka sistem tidak mencatatkannya.
 
 ___
 ## 3.8. Apotik
 Adalah menu yang dapat digunakan oleh user apotik untuk mengeksekusi instruksi penyerahan obat dari resep dokter ke pasien dengan cara yang terotomatisasi oleh sistem. User apotik dapat memantau stok dan me-request mutasi barang dari gudang farmasi ke apotik melalui menu Storage dan Amprah. Apoteker juga dapat melakukan penjualan bebas atas pilihan obat yang tersedia melalui menu penjualan obat.
 
 ![apotik](https://user-images.githubusercontent.com/11875540/100593522-1262b080-332b-11eb-8d07-6af33c91295f.png)
-Keterangan: Gambar diatas menunjukkan daftar antrian resep digital yang telah diterbitkan oleh dokter kepada pasien 
-yang telah dilayani. Daftar tersusun berdasarkan tanggal secara kronologis mulai dari yang terlama hingga yang 
-terbaru.
+Keterangan: Gambar diatas menunjukkan daftar antrian resep digital yang telah diterbitkan oleh dokter kepada pasien yang telah dilayani. Daftar tersusun berdasarkan tanggal secara kronologis mulai dari yang terlama hingga yang terbaru.
 
 ![serah-obat](https://user-images.githubusercontent.com/11875540/100593516-1098ed00-332b-11eb-9d2d-8b81972d2800.png)
 Tahapan penyerahan obat oleh petugas apotik kepada pasien:
 1. Petugas apotik membuka menu Apotik
 2. Klik pada salah satu nama pasien yang akan dilayani penyerahan obatnya
-3. Perhatikan pada tabel bagian tengah terdapat nama obat berikut kode batch dan jumlah yang harus diserahkan. 
-Setiap baris merupakan perhitungan otomatis oleh sistem berdasarkan siklus FEFO (First Expired First Out).
-4. Tersedia tombol 'Cetak salinan resep' untuk mengeluarkan file pdf yang bisa dicetak dan berisi salinan untuk 
-apoteker dan salinan resep untuk pasien.
+3. Perhatikan pada tabel bagian tengah terdapat nama obat berikut kode batch dan jumlah yang harus diserahkan. Setiap baris merupakan perhitungan otomatis oleh sistem berdasarkan siklus FEFO (First Expired First Out).
+4. Tersedia tombol 'Cetak salinan resep' untuk mengeluarkan file pdf yang bisa dicetak dan berisi salinan untuk apoteker dan salinan resep untuk pasien.
 5. Bila obat besera salinan resep sudah diserahkan dan diterima oleh pasien, klik tombol 'Serahkan'.
-Catatan: Bila pasien mengkonfirmasi untuk menolak pemberian obat oleh apotik, atau tidak hadir ke apotik setelah 
-beberapa kali panggilan maka dapat gunakan tombol 'Batal Serah' untuk membatalkan penyerahan obat dan 
-menghilangkannya dari daftar antrian.
+Catatan: Bila pasien mengkonfirmasi untuk menolak pemberian obat oleh apotik, atau tidak hadir ke apotik setelah beberapa kali panggilan maka dapat gunakan tombol 'Batal Serah' untuk membatalkan penyerahan obat dan menghilangkannya dari daftar antrian.
 
 ![apotik-sales](https://user-images.githubusercontent.com/11875540/100593520-11ca1a00-332b-11eb-8d4d-409356bbb08b.png)
 Tahapan penjualan obat apotik secara bebas:
-1. Apoteker dapat menjual obat secara bebas kepada pembeli diluar pasien dengan klik tombol 'Penjualan Bebas' pada 
-bagian bawah halaman
+1. Apoteker dapat menjual obat secara bebas kepada pembeli diluar pasien dengan klik tombol 'Penjualan Bebas' pada bagian bawah halaman
 2. Pada form tersedia kolom obat dan BHP (barang medis habis pakai) untuk dijual yang jumlah kolomnya dapat ditambah atau dikurangi sesuai kebutuhan
-3. Pada sub-form obat user dapat memilih obat yang akan dibeli oleh pasien, atau mempersingkat pencariannya dengan 
-menggunakan kolom pencarian disebelah kirinya. Pada sub-form BHP user hanya dimintai nama barang berikut jumlahnya.
-4. Bila daftar barang belanja tersebut telah dipastikan silahkan klik tombol 'Submit' dan sistem akan secara 
-otomatis memilihkan dari batch mana setiap obat atau bhp tersebut akan dikeluarkan.
+3. Pada sub-form obat user dapat memilih obat yang akan dibeli oleh pasien, atau mempersingkat pencariannya dengan menggunakan kolom pencarian disebelah kirinya. Pada sub-form BHP user hanya dimintai nama barang berikut jumlahnya.
+4. Bila daftar barang belanja tersebut telah dipastikan silahkan klik tombol 'Submit' dan sistem akan secara otomatis memilihkan dari batch mana setiap obat atau bhp tersebut akan dikeluarkan.
 5. Ambilkan barang SESUAI dengan yang tertera pada sistem.
 6. Setelah dana diterima dari pembeli dan barang sudah diserahkan, silahkan klik tombol 'Serahkan'
 
 ___
 ## 3.9. Radiologi
 Adalah menu yang dapat digunakan oleh petugas radiologi untuk menerima permintaan uji radiologi bagi pasien tertentu. Proses respon terdiri dari 2 tahap, dimana yang pertama adalah untuk menyatakan bahwa pasien sudah diproses oleh instalasi radiologi, dan tahap kedua dimana proses uji selesai dan hasil diagnosa radiologist diisikan pada form untuk dicetakkan dan dilampirkan otomatis secara digital ke SOAP dokter yang meminta tersebut.
+
 Tahapan penanganan pasien radiologi:
 ![radiologiantrian](https://user-images.githubusercontent.com/11875540/100593472-0840b200-332b-11eb-9e30-871e1cd94e12.png)
-1. User radiologi buka menu Radiologi dan akan ditampilkan halaman seperti pada gambar diatas. Daftar berurut 
-secara kronologis berdasarkan waktu permintaan dokter, namun user radiologi dapat klik pada baris mana saja untuk 
-mulai menangani pasien melalui sistem.
+1. User radiologi buka menu Radiologi dan akan ditampilkan halaman seperti pada gambar diatas. Daftar berurut secara kronologis berdasarkan waktu permintaan dokter, namun user radiologi dapat klik pada baris mana saja untuk mulai menangani pasien melalui sistem.
 
 ![radiologi-confir](https://user-images.githubusercontent.com/11875540/100593469-07a81b80-332b-11eb-85fe-4e04b0cadd94.png)
-2. Akan muncul modal rincian permintaan radiologi yang berisi kolom pilihan apakah instalasi radiologi sudah siap 
-untuk menerima dan menangani pasien tersebut. Disertai catatan tambahan dari dokter bila tersdia.
+2. Akan muncul modal rincian permintaan radiologi yang berisi kolom pilihan apakah instalasi radiologi sudah siap untuk menerima dan menangani pasien tersebut. Disertai catatan tambahan dari dokter bila tersdia.
 
 ![radiologi-proses](https://user-images.githubusercontent.com/11875540/100593466-070f8500-332b-11eb-83d1-04656b239400.png)
-3. Setelah satu/beberapa pasien dikonfirmasi maka baris item pada daftar akan berubah ditandai dengan sudah 
-dikonfirmasi dan dimulainya tindakan radiologi bagi pasien tersebut.
+3. Setelah satu/beberapa pasien dikonfirmasi maka baris item pada daftar akan berubah ditandai dengan sudah dikonfirmasi dan dimulainya tindakan radiologi bagi pasien tersebut.
 
 ![radiologi-diagno](https://user-images.githubusercontent.com/11875540/100593465-0676ee80-332b-11eb-98ec-eb6b2a07591a.png)
-4. Setelah pasien selesai mendapatkan tindakan radiologi, maka user radiologi klik pada salah satu baris nama 
-pasien yang telah dikonfirmasi sebelumnya dan akan ditampilkan form diagnosa radiologi seperti pada gambar diatas. 
-User radiologi dapat mengisikan teks hasil diagnosa pasien tersebut yang kemudian ketika disimpan akan mengeluarkan 
-file pdf salinan hasil radiologi. Sekaligus hasil radiologi sudah tersimpan dalam rekam medis digital, yang bisa 
-dilihat dan dipantau oleh dokter yang menangani berikutnya.
+4. Setelah pasien selesai mendapatkan tindakan radiologi, maka user radiologi klik pada salah satu baris nama pasien yang telah dikonfirmasi sebelumnya dan akan ditampilkan form diagnosa radiologi seperti pada gambar diatas. User radiologi dapat mengisikan teks hasil diagnosa pasien tersebut yang kemudian ketika disimpan akan mengeluarkan file pdf salinan hasil radiologi. Sekaligus hasil radiologi sudah tersimpan dalam rekam medis digital, yang bisa dilihat dan dipantau oleh dokter yang menangani berikutnya.
 
 ___
 ## 3.10. Laboratorium
 Adalah menu yang dapat digunakan oleh petugas radiologi untuk menerima permintaan uji labor bagi pasien tertentu. Proses respon terdiri dari 2 tahapan, dimana yang pertama adalah untuk menyatakan bahwa pasien sudah diproses oleh instalasi laboratorium, dan tahap kedua dimana proses uji selesai dan hasil diagnosa laborist diisikan pada form untuk dicetakkan dan dilampirkan secara otomatis ke SOAP dokter yang meminta tersebut.
 Tahapan penanganan pasien melalui sistem:
+
 ![labor-antrian](https://user-images.githubusercontent.com/11875540/100593461-05de5800-332b-11eb-9b4d-6df15586a727.png)
-1. User laboratorium login dan masuk ke halaman Laboratorium. Pada gambar diatas terlihat daftar antrian pasien 
-yang sedang menunggu untuk diambil sampelnya. Daftar diurut berdasarkan tanggal request dokter untuk pasien 
-tersebut.
+1. User laboratorium login dan masuk ke halaman Laboratorium. Pada gambar diatas terlihat daftar antrian pasien yang sedang menunggu untuk diambil sampelnya. Daftar diurut berdasarkan tanggal request dokter untuk pasien tersebut.
+
 ![labor-respon](https://user-images.githubusercontent.com/11875540/100593458-0545c180-332b-11eb-8e65-542adbeaaed3.png)
-2. Klik pada salah satu baris nama pasien yang akan segera dilayani untuk membuka form konfirmasi pengambilan 
-sampel. Pilih 'Proses' dan klik tombol 'Simpan' bila pasien mengkonfirmasi untuk melanjutkan dan instalasi 
-laboratorium siap sedia untuk melayani. Pilih 'Tolak' bila pasien mengkonfirmasi untuk membatalkan, atau pasien 
-tidak hadir setelah dipanggil beberapa kali, atau alasan tertentu lainnya yang tidak memungkinkan pengambilan 
-sampel.
+2. Klik pada salah satu baris nama pasien yang akan segera dilayani untuk membuka form konfirmasi pengambilan sampel. Pilih 'Proses' dan klik tombol 'Simpan' bila pasien mengkonfirmasi untuk melanjutkan dan instalasi laboratorium siap sedia untuk melayani. Pilih 'Tolak' bila pasien mengkonfirmasi untuk membatalkan, atau pasien tidak hadir setelah dipanggil beberapa kali, atau alasan tertentu lainnya yang tidak memungkinkan pengambilan sampel.
+
 ![labor-proses](https://user-images.githubusercontent.com/11875540/100593456-04ad2b00-332b-11eb-9dd4-eb5fb546def3.png)
-3. Pada gambar diatas terlihat bahwa baris permintaan labor yang telah dikonfirmasi akan memiliki tanggal dan jam 
-'Diproses'. Dengan ini maka petugas laboratorium siap untuk pengambilan sampel dari pasien dan melakukan uji 
-klinisnya.
+3. Pada gambar diatas terlihat bahwa baris permintaan labor yang telah dikonfirmasi akan memiliki tanggal dan jam 'Diproses'. Dengan ini maka petugas laboratorium siap untuk pengambilan sampel dari pasien dan melakukan uji klinisnya.
+
 ![labor-diagnosa](https://user-images.githubusercontent.com/11875540/100593454-04149480-332b-11eb-9a1c-657d64457c88.png)
-4. Bila hasil diagnosa radiologi sudah tersedia, maka klik pada baris yang telah diproses tersebut dan sistem akan 
-menampilkan sebuah form diagnosa laboratorium yang berupa daftar item uji laboratorium dan kolom kosong untuk 
-pengisian hasilnya. Bila keseluruhan form sudah terisi, maka bisa klik tombol 'Simpan', dan sistem akan secara 
-otomatis memberikan file PDF yang berisi laporan diagnosa laboratorium atas pasien tersebut untuk dicetak ataupun 
-diarsipkan secara digital. Sekaligus rekam medis elektronik pasien tersebut telah diperbaharui dan dapat dilihat 
-oleh dokter pada SOAP digitalnya.
+4. Bila hasil diagnosa radiologi sudah tersedia, maka klik pada baris yang telah diproses tersebut dan sistem akan menampilkan sebuah form diagnosa laboratorium yang berupa daftar item uji laboratorium dan kolom kosong untuk pengisian hasilnya. Bila keseluruhan form sudah terisi, maka bisa klik tombol 'Simpan', dan sistem akan secara otomatis memberikan file PDF yang berisi laporan diagnosa laboratorium atas pasien tersebut untuk dicetak ataupun diarsipkan secara digital. Sekaligus rekam medis elektronik pasien tersebut telah diperbaharui dan dapat dilihat oleh dokter pada SOAP digitalnya.
 
 ___
 ## 3.11. ICD 10 & 9-CM
 Adalah menu yang dapat digunakan oleh petugas kodifikasi/casemix untuk melakukan kodifikasi atas diagnosa maupun tindakan yang telah diisikan oleh dokter pada SOAP digital. Hasil SOAP yang sudah diisikan oleh petugas dapat dicetak oleh admin pendaftaran yang dapat membuka halaman rekam medis pasien tertentu.
 
 ![icd10-antrian](https://user-images.githubusercontent.com/11875540/100767579-83d65800-342c-11eb-9860-d8677303511b.png)
-Keterangan: Gambar diatas menunjukkan halaman yang dapat diakses oleh user pendaftaran/icd. Pada halaman ini 
-terlihat sebuah daftar antrian diagnosa yang perlu dikodifikasi oleh petugas kodifikasi. Setiap baris mewakili 1 
-kali layanan rawat jalan, IGD, atau 1 kali observasi di rawat inap.
+Keterangan: Gambar diatas menunjukkan halaman yang dapat diakses oleh user pendaftaran/icd. Pada halaman ini terlihat sebuah daftar antrian diagnosa yang perlu dikodifikasi oleh petugas kodifikasi. Setiap baris mewakili 1 kali layanan rawat jalan, IGD, atau 1 kali observasi di rawat inap.
 
 ![form-kodifikasi](https://user-images.githubusercontent.com/11875540/100767576-833dc180-342c-11eb-8a20-f10205c4b5f5.png)
 Tahapan pengisian kodifikasi ICD10/9CM:
 1. User pendaftaran/icd login dan masuk ke sub-menu Pendaftaran > Kodifikasi
-2. Pada bagian kanan terlihat kolom ICD10 dan ICD9CM yang setiap barisnya menandakan bahwa terdapat diagnosa atau 
-tindakan yang perlu dikodifikasi.
+2. Pada bagian kanan terlihat kolom ICD10 dan ICD9CM yang setiap barisnya menandakan bahwa terdapat diagnosa atau tindakan yang perlu dikodifikasi.
 3. Klik pada salah satu tombol 'Belum' untuk membuka form kodifikasi seperti yang terlihat pada gambar diatas.
 4. Isikan kodifikasi diagnosa pada masing-masing baris, dan bila telah yakin maka klik 'Simpan'
-5. User akan dikembalikan ke halaman daftar antrian kodifikasi. Bila pada baris yang telah diklik sebelumnya masih 
-ada yang kurang, sistem akan tetap menampilkan barisnya untuk dilengkapi atau dilakukan perubahan data, tapi bila 
-telah terisi penuh maka baris tersebut akan hilang dan user dapat melanjutkan pengisian kodifikasi untuk baris 
-lainnya.
+5. User akan dikembalikan ke halaman daftar antrian kodifikasi. Bila pada baris yang telah diklik sebelumnya masih ada yang kurang, sistem akan tetap menampilkan barisnya untuk dilengkapi atau dilakukan perubahan data, tapi bila telah terisi penuh maka baris tersebut akan hilang dan user dapat melanjutkan pengisian kodifikasi untuk baris lainnya.
 
 
 ___
@@ -593,32 +473,218 @@ ___
 Adalah menu yang dapat digunakan oleh instalasi gizi untuk menerima informasi kebutuhan nutrisi pasien yang sedang dirawat di instalasi rawat inap rumah sakit. Pada menu ini petugas instalasi gizi tidak perlu menginputkan informasi apapun, karena sistem akan secara otomatis menunjukkan pasien mana yang sedang menginap dan pada bed mana.
 
 ![antrian-gizi](https://user-images.githubusercontent.com/11875540/100767573-82a52b00-342c-11eb-97cd-1e259c493577.png)
-Keterangan: Modul Gizi adalah modul pendukung instalasi rawat inap yang dapat dimanfaatkan khusus oleh user bidang 
-gizi. Pada gambar diatas terlihat tabel yang berisi daftar pasien yang sedang menginap yang dapat diklik oleh user 
-untuk melihat rinciannya.
+Keterangan: Modul Gizi adalah modul pendukung instalasi rawat inap yang dapat dimanfaatkan khusus oleh user bidang gizi. Pada gambar diatas terlihat tabel yang berisi daftar pasien yang sedang menginap yang dapat diklik oleh user untuk melihat rinciannya.
 
 ![rincian-gizi](https://user-images.githubusercontent.com/11875540/100767566-80db6780-342c-11eb-9d7f-243f5cbf485a.png)
-Keterangan: Gambar diatas menunjukkan modal informasi rincian pasien yang sedang diinapkan, terutama catatan asupan 
-gizi oleh dokter yang mengobservasi untuk dikonsumsi pasien tersebut.
+Keterangan: Gambar diatas menunjukkan modal informasi rincian pasien yang sedang diinapkan, terutama catatan asupan gizi oleh dokter yang mengobservasi untuk dikonsumsi pasien tersebut.
 
 ## 3.13. Profil User
 Adalah menu yang dapat diakses oleh setiap pengguna untuk melihat dan mengelola informasi user yang sedang login.
 
 ![user-profile](https://user-images.githubusercontent.com/11875540/100593572-1b538200-332b-11eb-98eb-ccf7a4547547.png)
-Keterangan: Ini adalah halaman yang akan dilihat oleh user setelah klik pada username di sudut kanan atas layar. 
-Dalam halaman ini terdapat informasi dasar identitas user seperti nama lengkap, username, password, bidang, dan 
-peranan. Pada sebelah kanan halaman disediakan berbagai tombol yang kegunaannya sebagai berikut:
-1. Update Akun. Untuk memunculkan modal edit kredensial pribadi user seperti yang akan diterangkan pada 
-tahapan dibawah.
+Keterangan: Ini adalah halaman yang akan dilihat oleh user setelah klik pada username di sudut kanan atas layar. Dalam halaman ini terdapat informasi dasar identitas user seperti nama lengkap, username, password, bidang, dan peranan. Pada sebelah kanan halaman disediakan berbagai tombol yang kegunaannya sebagai berikut:
+1. Update Akun. Untuk memunculkan modal edit kredensial pribadi user seperti yang akan diterangkan pada tahapan dibawah.
 2. Kritik/Saran. Untuk langsung membuka halaman Whatsapp developer yang mengerjakan sistem ini.
 3. Tutorial. Untuk langsung membuka halaman YouTube berisi Playlist tutorial sistem ini.
 4. Unlock. Untuk memunculkan modal isian kunci keamanan sistem, dapatkan dari developer.
 5. Ganti Tema. Untuk memunculkan modal pilihan tema/gaya tampilan sistem.
 
 ![user-self-update](https://user-images.githubusercontent.com/11875540/100593569-1abaeb80-332b-11eb-854b-1a1307a76095.png)
-Keterangan: Seorang user dapat memperbaharui identitas dan kredensialnya masing-masing secara terbatas, antara lain 
-nama lengkap, username, dan password. Sementara untuk pilihan bidang dan peranan harus melalui persetujuan admin 
-manajemen. Diharapkan kepada masing-masing user untuk senantiasa menjaga kerahasiaan password maupun username, dan 
-bila dimungkinkan lakukan penggantian password secara berkala sesuai kebutuhan user.
+Keterangan: Seorang user dapat memperbaharui identitas dan kredensialnya masing-masing secara terbatas, antara lain nama lengkap, username, dan password. Sementara untuk pilihan bidang dan peranan harus melalui persetujuan admin manajemen. Diharapkan kepada masing-masing user untuk senantiasa menjaga kerahasiaan password maupun username, dan bila dimungkinkan lakukan penggantian password secara berkala sesuai kebutuhan user.
+
+___
+
+# 4. Import Data Master
+Sistem ini memiliki fitur untuk mengizinkan admin manajemen mengimport data master ke dalam DB. Berikut ini adalah file contoh untuk masing-masing tabel master yang diizinkan untuk diunggah ke tombol 'Import':
+
+- [Referensi](https://docs.google.com/spreadsheets/d/1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ/edit?usp=sharing).
+Ini adalah file import data master yang pertama kali dan yang paling utama untuk diunggah sebelum menggunakan sistem
+- [Pasien](https://docs.google.com/spreadsheets/d/1ePdF_rg5pZoBnjjdfI9tJIJustg6XTKsCZLIS0mCM7g/edit?usp=sharing).
+Mohon ikuti aturan pengisian data sesuai dengan yg terdapat pada file [`selects.js`](https://github.com/rikyperdana/simrs/blob/master/development/selects.js). Format pengisian tanggal harus YYYY-MM-DD. Untuk nilai yang tidak tersedia maka biarkan kosong, jangan diganti simbol '-'/strip. Pada kolom nomor MR harus murni angka, bukan '001234'.
+- [Barang](https://docs.google.com/spreadsheets/d/1LhlOx0rms6AZ6Iy7DdHplNoiG-eTks_CIPMjnR0aKPs/edit?usp=sharing). **Peringatan** setiap baris mewakili 1 batch, bukan barang. Tidak semua kolom wajib diisi. Untuk kolom yang khusus diisi angka, harus mengikuti referensi seperti pada file [`selects.js`](https://github.com/rikyperdana/simrs/blob/master/development/selects.js). Untuk beberapa batch berbeda yang jenis obatnya sama, maka **pastikan** isian kolom 'nama_barang' juga disamakan.
+
+Peringatan:
+1. Mengunggah file import data master tidak sesuai aturan akan merusak database sendiri dan akan mengganggu logika program kedepannya.
+2. Bila dibutuhkan, silahkan minta bantuan developer untuk meninjau kelayakan data untuk diimport.
+3. Import data adalah tanggungjawab dari admin manajemen yang menggunakan sistem. Kesalahan import data berpotensi mengosongkan kembali seluruh isi database untuk perbaikan.
+4. Hanya unggah file .csv yg sudah yakin benar pemformatan datanya.
+5. Pada file contoh import diatas sudah disediakan kolom komentar yang menandakan sebuah kolom wajib atau opsional.
+6. Baca kembali keseluruhan teks diatas, kesalahan isian data import **pasti** berakibat fatal
+
+___
+
+# 5. Pertanyaan & Solusi
+Berikut ini adalah daftar pertanyaan yang sering atau akan sering ditanyakan pada masa implementasi SIMRS.dev di Rumah Sakit.
+Mohon baca secara utuh untuk pemahaman menyeluruh tentang cara kerja sistem ini.
+
+## 5.1. Tentang Pendaftaran
+Q: Kenapa tidak muncul tombol 'Pasien Baru' di menu Pendaftaran?
+
+A: Tombol tambah pasien baru hanya akan muncul setelah petugas pendaftaran melakukan pencarian pasien berdasarkan nama atau No. MR terlebih dahulu. Sistem ini sengaja dirancang demikian untuk membantu mencegah/memperkecil kemungkinan kekeliruan penginputan rekam medis baru untuk pasien yang pernah berobat sebelumnya.
+***
+Q: Bagaimana jika seorang pasien meminta batal pelayanan poliklinik yang telah dipilih?
+
+A: Seorang admin pendaftaran mencari nama pasien tersebut di menu pendaftaran, buka tab rawat jalan, dan klik tombol hapus. Dengan demikian sistem akan menghapus catatan kunjungan yang ditunjuk. Bila pasien tersebut telah membayar registrasi kunjungan poliklinik maka catatan tagihan pembayarannya untuk kunjungan tersebut turut terhapus dan pengembalian dana dapat dilakukan diluar sistem.
+***
+
+## 5.2. Tentang Kasir
+Q: Pada tagihan pembayaran kasir mengapa muncul angka 0 pada harga obat?
+
+A: Sistem hanya bisa menetapkan harga obat yang harus dibayar setelah apoteker mengkonfirmasi penyerahan obat untuk pasien tersebut. Maka pasien mengkonfirmasi kepada apoteker apakah akan lanjut menerima obat atau tidak. Bila dikonfirmasi maka harga akan kembali muncul pada rincian tagihan biaya pada halaman kasir. Sedangkan bila pembayaran dilanjutkan sementara angka harga obat masih 0 maka secara otomatis penyerahan obat dianggap sistem sudah ditolak pasien.
+***
+Q: Ada beberapa biaya yang tidak secara otomatis ditagihkan oleh sistem. Bagaimana menambahkannya?
+
+A: Pada modal Rincian Biaya tersedia tombol 'Tambahan Biaya' yang ketika diklik petugas kasir bisa mencantumkan item tagihan berikut biayanya. Setelah disimpan, sistem akan menjumlahkan perhitungan tagihan yang otomatis dan item tagihan tambahan sebelumnya.
+***
+Q: Bagimana bila rumah sakit ingin memberikan diskon khusus untuk tagihan pasien tertentu?
+
+A: Perhatikan solusi diatas tentang 'Tambahan Biaya'. Pada form isian item tambahan biaya tersebut berikan nama diskonnya, dan nilai diskon yang diberikan dan ditandai dengan tanda minus. Contoh: 'Diskon Pegawai', -50000
+***
+Q: Setelah selesai pelayanan oleh dokter dan mendapat tindakan, pasien pulang tanpa membayar. Bagaimana?
+
+A: Seharusnya hal ini dapat dihindari dengan melakukan pemanduan pasien ke kasir untuk penyelesaian tagihan. Pada halaman kasir akan terus muncul hingga pembayaran dilunasi, tapi bila tidak memungkinkan juga maka riwayat tagihan tersebut dapat dihapus dari sistem sebagaimana seorang admin pendaftaran menghapus riwayat rawat.
+***
+Q: Di Rumah Sakit kami seluruh pembayaran pasien rawat jalan diakumulasikan di akhir, sementara di sistem ini pembayaran ada 2 tahapan (registrasi dan konsultasi), bagaimana cara menyesuaikannya?
+
+A: Sistem ini dirancang demikian karena mengikuti praktik umum prosedur kebanyakan rumah sakit, tujuannya adalah agar pasien komitmen untuk lanjut ke poliklinik setelah mendaftar. Walau demikian sistem ini fleksibel untuk dapat mengikuti prosedur 'akumulasi pembayaran di akhir' baik untuk situasi temporer maupun permanen, dengan cara: Pasien yang telah selesai mendaftar rawat jalan untuk salah satu poliklinik bisa langsung mengantri di poliklinik untuk dipanggil, maka pihak kasir 'mengakui' pembayaran pendaftaran pasien tersebut melalui sistem dengan cara klik 'sudah bayar' (meski dana belum diterima), agar nama pasien tersebut dapat muncul pada daftar antrian rawat jalan (yang bisa dipantau oleh perawat dan dokter); Bilamana seandainya seorang pasien sudah mendaftar rawat jalan, pembayaran diakui kasir (meski dana belum diterima), pasien mengantri di poliklinik - lalu pasien mendadak pulang tanpa konfirmasi, maka admin pendaftaran bisa menghapus riwayat kunjungan pasien tersebut melalui sistem.
+***
+## 5.3. Tentang Rekam Medis
+Q: Pada menu rekam medis, Rincian Kunjungan pasien tidak dapat dibuka/diisi SOAPnya. Kenapa?
+
+A: Bila pasien tersebut memilih cara bayar umum maka pastikan pasien tersebut telah melunasi biaya pendaftaran poliklinik di menu kasir.
+***
+Q: Pada daftar antrian poliklinik, apakah urutan pelayanan harus sesuai dengan yang tertera di layar?
+
+A: Daftar pasien yang tertera pada halaman antrian poliklinik hanya untuk menunjukkan siapa saja yang sedang mengantri untuk dilayani oleh poliklinik tersebut. Urutan pemanggilan dapat disesuaikan dengan justifikasi perawat yang memantau situasi pasien yang mengantri, berdasarkan triase, atau kebijakan lainnya yang ditetapkan oleh rumah sakit.
+***
+Q: Bagaimana peranan berkas rekam medis dalam sistem ini?
+
+A: Sistem ini berupaya seoptimal mungkin untuk memanfaatkan teknologi informasi untuk menyimpan, mengelola, dan menyajikan informasi rekam medis secara digital untuk mempermudah pekerjaan seluruh user di rumah sakit. Walau demikian tidak berarti berkas rekam medis fisik kehilangan peranannya dalam sistem. Terdapat beberapa hal terkait rekam medis fisik yang belum didukung atau tidak direncanakan untuk diambil alih secara digital oleh sistem, seperti pengkajian khusus spesialistik, berkas perencanaan anestesi dan bedah, dan dokumen medis spesifik lainnya yang tidak urgen untuk didigitalisir. Maka untuk mendukung berkas rekam medik fisik tersebut sistem ini menyediakan kolom isian 'File Tracer' pada form SOAP digital baik bagi perawat maupun dokter untuk mempermudah pencarian berkas berdasarkan kode rak pada halaman rekam medis digitalnya.
+***
+Q: Apakah petugas medis masih harus menuliskan isi berkas rekam medis secara manual bila sudah ada yang versi digital dalam sistem?
+
+A: Sistem ini menyediakan fitur untuk cetak berkas SOAP yang mengandung seluruh informasi yang diinput oleh tenaga medis ke dalam sistem. Untuk informasi lainnya yang tidak/belum tercakup di dalam sistem, silahkan tulis berkasnya secara manual dan melampirkan kode berkas sesuai dengan yang tertera di SOAP digital.
+***
+Q: Dokter ingin seorang pasien untuk konsultasi ke poliklinik lain yang ia tunjuk, bagaimana prosedurnya?
+
+A: Pada form SOAP dokter, berikan pilihan poliklinik tertentu yang akan dituju pasien tersebut pada field 'Konsultasikan ke'. Nama pasien tersebut akan segera muncul pada antrian poliklinik yang ditunjuk tersebut. Bila cara bayar yang dipilih oleh pasien tersebut adalah BPJS atau asuransi lainnya, maka dapat langsung mengantri pada poli yang ditunjuk, sementara bila cara bayar umum maka pasien tersebut harus melunasi terlebih dahulu tagihan pendaftaran poliklinik di kasir, baru lanjut mengantri di poliklinik tujuan.
+***
+
+## 5.4. Tentang Resep & Farmasi
+Q: Bagaimana bila seorang dokter ingin memberikan obat yang diresepkan untuk pasien inap yang bersumber dari apotik?
+
+A: Pada saat dokter menambahkan observasi dan mengisikan SOAP digitalnya, dokter dapat menginputkan data resep yang nantinya akan dikeluarkan oleh apotik, setelah informasi SOAP disimpan salah satu perawat dapat mengambil obat tersebut di apotik mewakili pasien. Sementara bila pasien mengonsumsi obat yang memang tersedia di instalasi rawat inap, maka butuh catatan fisik untuk ditagihkan kepada pasien tersebut setelah keluar dari rawat inap untuk diinputkan sebagai biaya tambahan oleh petugas kasir.
+***
+Q: Obat yang ingin diresepkan oleh dokter untuk seorang pasien tidak tersedia pada pilihan obat dalam form SOAP?
+
+A: Dokter diberikan izin akses ke menu Storage untuk melihat pilihan obat yang tersedia di apotik dan gudang. Bisa jadi jenis obat tersebut memang belum ada di rumah sakit, atau bila jenis barangnya ada maka kemungkinan disebabkan oleh beberapa hal berikut: 1. dari seluruh batch yang tersedia atas jenis obat tersebut semuanya sudah masuk masa expired date, 2. dari catatan batch yang tersedia stok apotiknya kosong, 3. dari seluruh batch yang tersedia semuanya sudah diretur, 4. kombinasi dari beberapa kemungkinan diatas. Dokter dapat mengingatkan kebutuhan ragam obatnya kepada apoteker, setelah apoteker menyelesaikan amprah jenis barang tersebut ke gudang farmasi maka pilihan obat yang diinginkan tersebut akan kembali tersedia pada form SOAP digital bagi dokter.
+***
+Q:  Bisakah dokter memilih merek obat tertentu dalam resep yang akan dikeluarkan oleh apoteker?
+
+A: Sayang sekali tidak bisa. Sistem ini dirancang untuk mengautomasi pekerjaan apoteker dalam pengeluaran obat. Sistem hanya mempertimbangkan jumlah stok dan tanggal kadaluarsa dari seluruh batch yang ada di dalam jenis obat tertentu. Sistem ini agnostik terhadap merek.
+***
+Q: Dokter ingin meresepkan jenis obat tertentu yang memang tidak tersedia dalam sistem, bagaimana?
+
+A: Silahkan tuliskan resep secara manual di atas kertas atau blanko resep untuk ditebus sendiri oleh pasien di apotek luar.
+***
+Q: Bagaimana jika dokter ingin mengubah isi resep bila sudah terlanjur tersimpan oleh sistem?
+
+A: Sayang sekali tidak bisa. Sebelum menyimpan isi form SOAP, sistem akan bertanya dulu kepada dokter apakah yakin untuk menyimpan form tersebut. Dengan mengonfirmasinya maka sistem telah menganggap dokter komitmen dengan informasi yang diisikan. Lagipula ada kemungkinan obat yang diresepkan sudah terlanjur dikeluarkan oleh apotik dan dikonsumsi oleh pasien saat dokter baru ingin mengubahnya.
+***
+Q: Bagaimana kalau obat yang diresepkan dokter dalam sistem tidak dapat dikeluarkan oleh apotek karena stok di apotek akan obat yang diminta kosong?
+
+A: Hal ini seharusnya tidak terjadi, karena kepada dokter sistem hanya menyediakan pilihan obat yang sudah pasti tersedia stoknya di apotik sesuai catatan sistem. Bila hal ini terjadi maka ada ketidakselarasan antara catatan stok dengan kondisi stok sesungguhnya.
+***
+Q: Bagaimana kalau apoteker ingin menyarankan kepada dokter untuk mengubah isi resep karena tidak bisa mengeluarkan stok obat yang diminta?
+
+A: Silahkan baca kembali kedua jawaban diatas.
+***
+Q: Rumah Sakit kami melakukan pengadaan obat dengan menggunakan dua (atau lebih) sumber anggaran yang berbeda. Bisakah kami atau komputer menentukan obat dari sumber anggaran mana yang akan keluar?
+
+A: Sistem ini agnostik terhadap sumber anggaran barang, seluruh batch yang ada di dalam 1 jenis barang akan seslalu diperlakukan setara oleh sistem.
+***
+Q: Petugas farmasi ingin mengembalikan sebagaian isi sebuah batch kepada PBF karena alasan tertentu, bagaimana?
+
+A: Menekan tombol 'Retur Batch' pada menu rincian batch akan memutasikan seluruh isi batch tersebut ke status retur. Tidak ada/belum ada opsi untuk memindahkannya secara parsial.
+***
+Q: Kami dari instalasi-instalasi selain apotek yang mengamprah berang ke gudang farmasi apakah mendapatkan catatan stok juga seperti apotek?
+
+A: Sistem hanya mendukung pencatatan stok untuk gudang farmasi dan apotek. Seluruh instalasi lain yang mengamprah ke gudang farmasi akan dianggap sebagai obat/barang habis dipakai oleh sistem. Hal ini demi mempermudah pengeluaran stok di instalasi karena tidak harus melalui izin sistem.
+***
+Q: Pada saat pelayanan di poliklinik, kami (perawat & dokter) menggunakan obat/bhp yang memang sudah tersedia di dalam poliklinik/IGD, bagaimana cara penagihannya kepada pasien?
+
+A: Sebagaimana yang telah diterangkan dalam jawaban sebelumnya, stok obat selain dari gudang farmasi dan apotik tidak dikelola oleh sistem untuk mempermudah pengeluaran dan penggunaannya. Maka bila ingin ditagihkan ke kasir atau untuk lampiran pengklaiman asuransi sebaiknya ada catatan tertulis akan obat/bhp instalasi yang terpakai.
+***
+Q: Bagaimana cara menginputkan obat resep yang harus dibuat menjadi puyer?
+
+A: Dokter dapat memilih obat apa saja yang akan diracik menjadi puyer oleh apoteker dengan menentukan obat mana dan jumlah berapa. Kolom puyer pada form obat adalah sebagai kode unik puyer yang akan dicampurkan/dibagi. Sebagai contoh: seorang dokter ingin meresepkan 10 bungkus puyer yang bahannya terdiri dari 6 butir Parasetamol 500mg dan 5 butir Asmacare 200mg (sekedar contoh). Maka diinputkan ke dalam form masing-masing obat dan jumlahnya, dan isikan pada masing-masing kolom puyer keterangan seperti 'Puyer A: 10 puyer'. Lakukan hal yang sama untuk puyer yang berbeda dengan mengganti kode unik puyernya. Dalam hal ini dokter harus menentukan sendiri jumlah item masing-masing obat yang akan dikeluarkan oleh apotik untuk mencukupi kandungan obat dalam puyer tersebut. Catatan: jumlah obat tidak bisa pecahan/desimal, silahkan lakukan pembulatan keatas untuk memastikan ketercukupan bahan puyer. Bila masih kurang rinci untuk keterangan yang lebih kompleks (ex: mf pulv dtd), silahkan buat catatan tertulis untuk apoteker.
+***
+Q: Memang kenapa kalau apoteker menyerahkan obat resep ke pasien tidak sesuai dengan instruksi sistem?
+
+A: Niscaya pencatatan stok di dalam sistem akan terganggu dan akan mempercepat siklus stok opname.
+***
+Q: Bagaimana cara petugas farmasi mengubah angka stok suatu batch?
+
+A: Mutasi nilai stok hanya bisa dilakukan oleh logika sistem (melalui amprahan / pengeluaran obat apotik). Bila keberadaan sebuah batch tidak diinginkan di dalam sistem, silahkan admin farmasi untuk menghapus batch tersebut (sistem akan melupakan batch tersebut pernah ada).
+***
+Q: Apoteker ingin menjual obat secara langsung ke pengunjung rumah sakit, bagaimana caranya?
+
+A: Pada halaman Apotik terdapat tombol 'Penjualan Bebas'. Dalam form tersebut apoteker dapat mengisikan daftar obat dan jumlahnya sesuai dengan permintaan pengunjung. Bila dikonfirmasi, sistem akan menunjukkan berapa biaya yang ditagihkan ke pengunjung berikut dengan daftar sumber batch tempat obat tersebut diambil. Pengunjung tersebut dapat membayar terlebih dahulu di kasir atau langsung di apotik (sesuai kebijakan rumah sakit). Setelah pengunjung membayar dan menunjukkan bukti bayarnya, apoteker klik-ganda pada tombol 'Serahkan' pada modal konfirmasi. Sistem akan merekam riwayat penjualan tersebut untuk pelaporan kedepannya (obat apa, jumlah berapa, keluar dari batch mana, tanggal berapa, dan nama apoteker yang mengeluarkan).
+***
+
+## 5.5. Tentang IGD dan Rawat Inap
+Q: Bagaimana cara melayani pasien yang masuk ke IGD melalui sistem?
+
+A: Nama pasien tersebut hanya akan muncul di daftar pasien IGD setelah petugas pendaftaran meregistrasikannya ke layanan IGD. Skenario pertama, perawat atau keluarga yang mewakili pasien meregistrasikan identitas pasien di loket pendaftaran. Skenario kedua (bila pasien tersebut datang sendiri), sementara SOAP dapat ditulis secara manual pada blanko SOAP dan setelah selesai dari IGD pasien pendaftarkan dirinya ke loket pendaftaran untuk melaporkan bahwa sudah mendapatkan pelayanan IGD. Bila pasien ingin dibekali obat, dokter menginputkan daftar obatnya ke dalam form SOAP digital. Bila ada obat/bhp yang terpakai selama masa pelayanan maka silahkan buat catatan tertulis untuk disampaikan ke petugas kasir.
+***
+Q: Pasien yang sedang menginap ingin pindah bed atau pindah kelas, bagaimana?
+
+A: Sejauh ini sistem belum menyediakan fungsi perpindahan bed. Mungkin akan dipertimbangkan untuk pengembangan kedepannya.
+***
+
+## 5.6. Tentang User
+Q: Sistem mencatat bahwa saya (merespon amprah/menyerahkan obat/menjual obat/menerima uang di kasir), tapi saya yakin tidak melakukannya, bagaimana?
+
+A: Jika user tersebut memang jujur, bisa jadi akunnya telah digunakan oleh orang lain tanpa disadari. Penting bagi user untuk senantiasa melindungi akunnya dengan logout saat tidak digunakan dan menjaga kerahasiaan password. Silahkan ganti password secara berkala secara mandiri di menu profil atau meminta bantuan admin manajemen untuk melakukannya.
+***
+Q: Dokter tidak mampu atau tidak bersedia untuk menginput data SOAP secara digital, bagaimana?
+
+A: Hal ini dapat dipahami/dimaklumi. Dokter dapat mengizinkan perawat untuk mengisikan SOAP elektronik mewakili dokter. Namun isi dari SOAP elektronik tersebut tetap tanggungjawab DPJP.
+
+***
+Q: Salah seorang pegawai kami sudah tidak bekerja lagi di Rumah Sakit ini, bagaimana untuk mencegah ia login ke dalam sistem ini lagi?
+
+A: Pada halaman manajemen user, cari nama user tersebut, update akunnya dengan mengganti status keaktifan menjadi 'non-aktif'
+***
+Q: Di rumah sakit kami beberapa orang perawat/pegawai harus menjalani beberapa peranan yang berbeda sekaligus (contoh: apoteker rangkap kasir), bagaimana?
+
+A: Sistem ini normalnya tidak mengizinkan seorang user menjalani beberapa peranan sekaligus. Solusi alternatifnya adalah membuatkan akun tambahan untuk perawat/pegawai tersebut dengan username, bidang, dan peranan yang berbeda. Bilamana karyawan tersebut sudah tidak berperan ganda lagi, segera non-aktifkan user tambahan yang pernah dibuatkan tersebut.
+***
+
+## 5.7. Tentang Sistem
+Q: Kami ingin mengganti susunan bed pada rawat inap, bagaimana?
+
+A: Minta kepada programmer Rumah Sakit atau developer untuk mengganti isi variabel `beds` pada jile `development/inpatient.js`. Kemudian pada terminal lakukan `npm run bundle` untuk menyiapkan aplikasi versi produksi.
+***
+Q: Kami ingin menambah/mengurangi ragam poliklinik, atau memperbaharui tarifnya, bagaimana?
+
+A: Minta kepada programmer Rumah Sakit atau developer untuk mengubah isi property `klinik` dan `tarif_klinik` file `development/selects.js`. Kemudian pada terminal lakukan `npm run bundle` untuk menyiapkan aplikasi versi produksi. Catatan: angka pada baris `tarif_klinik` mewakili tarif pada klinik yang tepat berada diatasnya.
+***
+Q: Kami hanya ingin mengunakan modul pendaftaran dan kasir saja, yang lain tidak usah. Apakah bisa?
+
+A: Berarti sistem ini tidak cocok untuk rumah sakit Anda, karena sistem ini dirancang untuk terintegrasi penuh melintasi seluruh modul.
+***
+
+## 5.8. Tentang Lisensi
+Q: Kenapa muncul garis coret pada semua teks di keluaran pdf?
+
+A: Software ini dirancang Open Source untuk tujuan materi pendidikan di perguruan tinggi, sementara untuk Rumah Sakit yang ingin menggunakannya untuk tujuan komersil maka diharapkan untuk mengambil edisi [Enterprise](https://github.com/rikyperdana/simrs/wiki/Enterprise-edition).
+***
+Q: Saya mahasiswa yang sedang penelitian tentang sistem informasi rumah sakit. Bolehkah saya mengutip dari source code ini?
+
+A: Boleh. Tim developer yang terdiri dari beberapa orang dosen memang mengharapkan software ini dapat menjadi bahan pembelajaran bagi mahasiswa/i yang ingin belajar. Semoga bermanfaat untuk kalian ya.
+***
+
+Bila ada pertanyaan yang masih belum terwakili oleh contoh kasus diatas, silahkan sampaikan kepada developer untuk ditambahkan ke dalam halaman ini. Terimakasih.
 
 ___
