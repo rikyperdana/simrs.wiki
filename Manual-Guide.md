@@ -1,13 +1,13 @@
 # Petunjuk Teknis Pengoperasian SIMRS.dev
 
-# Pengantar
+# 1. Pengantar
 Dokumen petunjuk teknis ini adalah materi tekstual yang dapat memandu programmer/admin rumah sakit untuk melakukan instalasi, pengoperasian, serta perawatan dari sistem ini. Seluruh materi yang terdapat dalam dokumen ini setara dengan yang terdapat pada konten video yang tersedia pada halaman YouTube yang dapat diakses dari halaman GitHub aplikasi ini.
 
 Pengorganisasian materi dokumen ini mengacu pada ragam modul yang terdapat pada sistem ini, antara lain Manajemen, Gudang Farmasi (Storage), Pendaftaran, Rawat Jalan, Kasir, Apotik, ICD10/9CM, IGD (Instalasi Gawat Darurat), Rawat Inap, Laboratorium, Radiologi, hingga Maintenance sistem. Petunjuk akan disertai dengan gambar yang akan menunjukkan pada halaman apa sebuah fitur dapat diakses, dan bagaimana urutan pengerjaannya. Keterangan lanjutan akan diberikan untuk melengkapi pengetahuan admin tentang fungsi dan fitur dari sebuah menu.
 
 Selamat mencoba.
 
-# Instalasi
+# 2. Instalasi
 Sistem ini dibangun dengan menggunakan spesifikasi sebagai berikut:
 
 |Teknologi|Keterangan|
@@ -67,7 +67,7 @@ Pertimbangan dalam memilih BulmaCSS sebagai styling framework adalah sebagai ber
 Sehingga user dapat menggunakan sistem ini pada berbagai perangkat dengan ukuran layar yang berbeda dengan 
 fungsionalitas yang tetap sama (cth: Desktop version dan Mobile version)
 
-## Persiapan Pra-install
+### 2.1. Persiapan Pra-install
 1. Paham tentang [MongoDB](https://docs.mongodb.com/) dan [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) atau [RedisDB](https://redis.io/)
 2. Paham tentang paradigma
 [Functional](https://eloquentjavascript.net/1st_edition/chapter6.html)
@@ -79,26 +79,26 @@ fungsionalitas yang tetap sama (cth: Desktop version dan Mobile version)
 4. Bila ingin menggunakan Glitch: Buat akun [Glitch](https://glitch.com/) dan [MongoDB Atlas](https://www.mongodb.com/cloud/atlas)
 5. Bila ingin instalasi lokal (PC/Laptop): Install [Node JS](https://nodejs.org/en/download/) dan [Mongo DB](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/) atau [RedisDB](https://redis.io/)
 
-## Cara Install
+### 2.2. Cara Install
 
-### Bagian App (jika dari Glitch)
+#### 2.2.1 Bagian App (jika dari Glitch)
 ![glitch](https://user-images.githubusercontent.com/11875540/100569825-c8b1a000-3301-11eb-8e3a-d0c6e7b6a766.png)
-#### Tahapan :
+Tahapan :
 1. Clone project ini dari halaman [Glitch](https://glitch.com/~simrs), rename nama project bila diperlukan
-#### Keterangan:
+Keterangan:
 1. Glitch adalah platform online terbuka yang mendukung seluruh developer di dunia untuk mengembangkan dan 
 mempublikasikan karyanya secara online melalui domain acak dan container gratis yang disediakan. Glitch mendukung 
 berbagai pilihan bahasa pemrograman, namun yang paling diutamakan adalah JS karena kemudahannya untuk dipelajari 
 banyak developer pemula.
 
-### Bagian App (jika dari NodeJS)
+####  2.2.2. Bagian App (jika dari NodeJS)
 ![install 
 node](https://user-images.githubusercontent.com/11875540/100572153-68bdf800-3307-11eb-8bb9-05006b9fa7a9.png)
 1. `git clone https://github.com/rikyperdana/simrs`
 2. `npm install`
 3. `node server.js`
 
-### Bagian MongoDB
+#### 2.2.3.  Bagian MongoDB
 ![atlas](https://user-images.githubusercontent.com/11875540/100572389-eaae2100-3307-11eb-841b-50382789fba2.png)
 1. Login MongoDB Atlas, create Free cluster, klik create cluster
 2. Pada halaman MongoDB Atlas, bagian Cluster, klik Connect
@@ -116,7 +116,7 @@ Bila tidak ingin menggunakan Atlas, silahkan ganti nilai variabel `MONGO="alamat
 dengan alamat server database local Anda. Bila ingin menggunakan RedisDB sebagai alternatif MongoDB,
 silahkan ikuti panduan khusus pada halaman [SIMRS.dev dengan RedisDB](https://github.com/rikyperdana/simrs/wiki/RedisDB)
 
-### Bagian Manajemen
+#### 2.2.4. Bagian Manajemen
 ![login](https://user-images.githubusercontent.com/11875540/100572497-34970700-3308-11eb-934a-0fc8c0dc193d.png)
 Tahapan import data master awal:
 1. Login dengan username 'admin' password 'admin'
@@ -124,10 +124,10 @@ Tahapan import data master awal:
 3. Unduh dan ganti isi [Daftar tarif tindakan](https://docs.google.com/spreadsheets/d/1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ/edit?usp=sharing), simpan sebagai .csv dan unggah melalui tombol Import
 4. Selamat mengikuti video tutorial pada playlist youtube berikut ini [Playlist Tutorial Pemakaian SIMRS.dev Open Source](https://www.youtube.com/playlist?list=PL4oE8OvUySlyxLt2G6zROOCvrjeeXxNMR)
 
-## Cara Menjalankan
-### Versi Development
+### 2.3. Cara Menjalankan
+#### 2.3.1. Versi Development
 1. `nodemon server.js`
-### Versi Production
+#### 2.3.2. Versi Production
 1. Pada .env berikan `production=true` (jika belum ada)
 2. `npm run bundle` (setiap kali pindah ke mode production)
 3. `node server.js`
@@ -143,14 +143,14 @@ seorang user setelah berhasil login. Seorang user hanya akan dapat mengakses men
 tombol 'Sync' yang dapat digunakan untuk melakukan sinkronisasi data dengan server secara manual, maupun otomatis 
 setiap beberapa menit sekali tanpa perlu diklik.
 
-# Tutorial Modul
+# 3. Tutorial Modul
 
-## Manajemen
+## 3.1. Manajemen
 ![menu-manajemen](https://user-images.githubusercontent.com/11875540/100593486-0b3ba280-332b-11eb-9e0b-9723ff17fedf.png)
 Keterangan: Pada gambar diatas terlihat bahwa menu manajemen memiliki beberapa sub-menu yang masing-masing memiliki 
 fungsi khusus untuk pengelolan sistem manajemen informasi rumah sakit ini.
 
-### Pengguna
+### 3.1.1. Pengguna
 Adalah menu yang dapat digunakan oleh admin untuk mendaftarkan users yang akan nantinya akan menggunakan sistem. Klik tambah akun dan isikan informasi seperti nama lengkap, username, dan peranannya. Berikutnya sistem akan mengenali user berdasarkan username yang digunakan untuk login dan memberikan hak akses sesuai dengan peranan yang ditetapkan oleh admin.
 
 ![manajemen-akun](https://user-images.githubusercontent.com/11875540/100593480-0a0a7580-332b-11eb-87f3-74fa2ae8ebba.png)
@@ -171,8 +171,9 @@ Tahapan update rincian user:
 5. Bila telah pasti, klik tombol 'Simpan'
 
 Catatan: Untuk menonaktifkan user, pada form update user ganti status menjadi 'Non-Aktif'
+
 ___
-### Referensi
+### 3.1.2. Referensi
 Adalah menu yang dapat digunakan oleh admin untuk mendaftarkan tarif tindakan, laboratorium, dan radiologi ke dalam sistem dengan menggunakan file .csv seperti pada file [contoh](https://drive.google.com/open?id=1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ). Silahkan hapus seluruh baris kecuali header pertama dan ganti isinya sesuai dengan tarif pada faskes Anda. Setelah import berhasil, silahkan refresh browser.
 
 ![manajemen-tarif](https://user-images.githubusercontent.com/11875540/100593475-0971df00-332b-11eb-83b6-4e1ed9f3afb8.png)
@@ -190,8 +191,9 @@ Tahapan menambahkan tarif baru:
 4. Klik tombol 'Tambah tarif'
 5. Isikan informasi tarif baru tersebut (PASTIKAN mengikuti format yang telah ada)
 6. Bila telah yakin, klik tombol 'Simpan'
+
 ___
-### Database
+### 3.1.3. Database
 Adalah menu yang dapat digunakan oleh admin manajemen untuk melakukan backup secara berkala sesuai kebutuhan dan restore database untuk mengembalikan database ke kondisi tertentu. Juga tersedia menu Import data untuk pasien, barang, referensi, dan user.
 
 ![manajemen-data](https://user-images.githubusercontent.com/11875540/100593473-08d94880-332b-11eb-9f41-92c50cf85d69.png)
@@ -219,7 +221,7 @@ Import Data Master
 Catatan: Menu ini hanya untuk digunakan pertama kali segera setelah aplikasi diinstal
 
 ___
-## Pendaftaran
+## 3.2. Pendaftaran
 Adalah menu yang dapat digunakan oleh user Pendaftaran untuk melakukan pembaharuan identitas pasien, registrasi pasien baru dan mendaftarkan pasien ke poliklinik tertentu, ataupun ke layanan IGD. Tersedia tombol untuk mencetak kartu pasien dan general consent. Kepada Admin Pendaftaran dibukakan akses untuk menghapus item riwayat layanan poliklinik dan IGD (untuk skenario pasien membatalkan layanan rawatnya).
 
 ![pencarian-kosong](https://user-images.githubusercontent.com/11875540/100593603-23132680-332b-11eb-9b1c-421d7d137903.png)
@@ -250,8 +252,9 @@ Pasien'
 7. Klik salah satu layanan rawat (rawat jalan / igd) dan klik tombol 'Kunjungi ...'
 8. Petugas mengisikan form kunjungan rawat jalan / igd
 9. Bila telah yakin maka klik 'Simpan'
+
 ___
-## Emergency Unit
+## 3.3. Emergency Unit
 Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk mengisikan informasi SOAP baik khusus perawat maupun khusus dokter. Kepada level Admin disediakan menu untuk mencetak laporan kunjungan IGD.
 ![igdvisit-berisi](https://user-images.githubusercontent.com/11875540/100593573-1c84af00-332b-11eb-8162-cb488686d203.png)
 Tahapan pendaftaran pasien IGD: (telah dijelaskan pada sub-bagian pendaftaran diatas)
@@ -269,8 +272,9 @@ Tahapan penanganan pasien IGD pada sistem:
 8. Bila telah yakin dengan informasi yang diisikan maka klik tombol 'Simpan'
 Catatan: Nama pasien akan hilang dari daftar antrian IGD setelah dokter mengisikan SOAP (walaupun perawat belum 
 ikut mengisi)
+
 ___
-## Rawat Jalan
+## 3.4. Rawat Jalan
 Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang didaftarkan pada masing-masing poliklinik yang merupakan kelompok/bidang dari tenaga medis tersebut. Tersedia daftar antrian poliklinik, halaman rekam medis, daftar riwayat layanan, form SOAP perawat & dokter, dan tombol cetak pdf SOAP. Kepada level Admin disediakan menu untuk mencetak laporan kunjungan poliklinik tersebut.
 
 Tahapan penanganan pasien melalui sistem untuk rawat jalan kurang lebih sama dengan IGD, berikut ini akan 
@@ -321,8 +325,9 @@ sendiri.
 Keterangan: Gambar diatas menunjukkan tampilan halaman ketika tombol 'Rekap SOAP' pada halaman rekam medis diklik. 
 Pada modal yang tampil disediakan daftar kronologis ringkasan riwayat kunjungan pasien selama ini, termasuk 
 diantaranya dari rawat jalan, IGD, dan rawat inap.
+
 ___
-## Rawat Inap
+## 3.5. Rawat Inap
 Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang butuh 
 diadmisi ke rawat inap dan yang telah ditempatkan pada bed. Pada rincian rawat inap, tersedia baris observasi yang 
 bisa ditambah dan diisi dengan SOAP perawat/dokter, berikut dengan tombol untuk memulangkan pasien. Pemetaan ketersediaan bed rawat inap dapat diubah pada file `public/inpatient.js` dalam variabel `beds`. Dengan struktur: `{kelas: {tarif, kamar: {nama_kamar: jumlah_bed}}}`
@@ -349,7 +354,7 @@ penanggungjawab, maka perawat/dokter dapat klik tombol 'Pulangkan Pasien'. Denga
 dinyatakan selesai dan informasi observasi tidak dapat ditambahkan lagi.
 
 ___
-## Kasir
+## 3.6. Kasir
 Adalah menu yang dapat digunakan oleh user Kasir untuk menerima daftar tagihan yang muncul dari poliklinik, IGD, dan Rawat Inap. Pada rincian biaya user Kasir juga dapat menambahkan biaya lainnya yang tidak tercakup didalam sistem secara otomatis. Kepada Admin disediakan menu untuk mencetak laporan penerimaan kas yang bersumber dari seluruh layanan yang disediakan.
 
 ![kasir](https://user-images.githubusercontent.com/11875540/100593563-1a225500-332b-11eb-8737-3e5586a51daf.png)
@@ -388,7 +393,7 @@ dan akan melihat bahwa tagihan telah memiliki tambahan biaya.
 4. Daftar biaya tambahan tersebut masih dapat diganti dengan klik tombol 'Ganti tambahan biaya'
 
 ___
-## Storage
+## 3.7. Storage / Gudang Farmasi
 Adalah menu yang dapat digunakan oleh user gudang, apoteker, dan tenaga medis dengan level akses yang berbeda-beda. Seorang user gudang dapat memperbaharui data barang, menambahkan jenis barang baru, menambah beberapa batch atas barang tersebut, melakukan retur stok, melakukan stok opname atau jenis barang tertentu, dan merespon request amprah dari apotik dan instalasi lainnya. User apotik dan tenaga medis instalasi dapat mengakses menu ini untuk meninjau ketersediaan stok, menambah request amprah atas batch tertentu, dan melihat riwayatnya.
 ![farmasi](https://user-images.githubusercontent.com/11875540/100593513-10005680-332b-11eb-99e5-cb5b08ef3caa.png)
 Keterangan: Gambar diatas menunjukkan halaman yang muncul ketika user masuk ke halaman Storage/Gudang Farmasi. Menu 
@@ -438,8 +443,9 @@ admin storage/gudang farmasi.
 Keterangan: Gambar diatas menunjukkan modal informasi rincian batch ketika salah satu daftar batch diklik oleh 
 user. Melalui modal ini juga user apotik ataupun perawat/dokter ruangan dapat melihat ketersediaan stok batch dan 
 melakukan permintaan sejumlah barang atas batch tersebut, dilengkapi dengan riwayat mutasi barang batch ini.
+
 ___
-### Amprah
+### 3.7.1. Amprah
 Adalah menu yang dapat digunakan bersama oleh petugas farmasi, apotik, dan seluruh instalasi medis lainnya untuk melakukan permintaan/penyerahan atau mutasi barang. Peminta dapat memilih barang dan batch yang diinginkan, mengetikkan jumlah yang diminta, yang akan direspon oleh gudang farmasi untuk penyerahannya.
 
 ![riwayat-amprah](https://user-images.githubusercontent.com/11875540/100593496-0c6ccf80-332b-11eb-9ae5-5c65482544c4.png)
@@ -477,7 +483,7 @@ apotik, maka jumlah stok batch barang tersebut akan otomatis ditambahkan. Sement
 ruangan selain apotik maka sistem tidak mencatatkannya.
 
 ___
-## Apotik
+## 3.8. Apotik
 Adalah menu yang dapat digunakan oleh user apotik untuk mengeksekusi instruksi penyerahan obat dari resep dokter ke pasien dengan cara yang terotomatisasi oleh sistem. User apotik dapat memantau stok dan me-request mutasi barang dari gudang farmasi ke apotik melalui menu Storage dan Amprah. Apoteker juga dapat melakukan penjualan bebas atas pilihan obat yang tersedia melalui menu penjualan obat.
 
 ![apotik](https://user-images.githubusercontent.com/11875540/100593522-1262b080-332b-11eb-8d07-6af33c91295f.png)
@@ -511,7 +517,7 @@ otomatis memilihkan dari batch mana setiap obat atau bhp tersebut akan dikeluark
 6. Setelah dana diterima dari pembeli dan barang sudah diserahkan, silahkan klik tombol 'Serahkan'
 
 ___
-## Radiologi
+## 3.9. Radiologi
 Adalah menu yang dapat digunakan oleh petugas radiologi untuk menerima permintaan uji radiologi bagi pasien tertentu. Proses respon terdiri dari 2 tahap, dimana yang pertama adalah untuk menyatakan bahwa pasien sudah diproses oleh instalasi radiologi, dan tahap kedua dimana proses uji selesai dan hasil diagnosa radiologist diisikan pada form untuk dicetakkan dan dilampirkan otomatis secara digital ke SOAP dokter yang meminta tersebut.
 Tahapan penanganan pasien radiologi:
 ![radiologiantrian](https://user-images.githubusercontent.com/11875540/100593472-0840b200-332b-11eb-9e30-871e1cd94e12.png)
@@ -533,8 +539,9 @@ pasien yang telah dikonfirmasi sebelumnya dan akan ditampilkan form diagnosa rad
 User radiologi dapat mengisikan teks hasil diagnosa pasien tersebut yang kemudian ketika disimpan akan mengeluarkan 
 file pdf salinan hasil radiologi. Sekaligus hasil radiologi sudah tersimpan dalam rekam medis digital, yang bisa 
 dilihat dan dipantau oleh dokter yang menangani berikutnya.
+
 ___
-## Laboratorium
+## 3.10. Laboratorium
 Adalah menu yang dapat digunakan oleh petugas radiologi untuk menerima permintaan uji labor bagi pasien tertentu. Proses respon terdiri dari 2 tahapan, dimana yang pertama adalah untuk menyatakan bahwa pasien sudah diproses oleh instalasi laboratorium, dan tahap kedua dimana proses uji selesai dan hasil diagnosa laborist diisikan pada form untuk dicetakkan dan dilampirkan secara otomatis ke SOAP dokter yang meminta tersebut.
 Tahapan penanganan pasien melalui sistem:
 ![labor-antrian](https://user-images.githubusercontent.com/11875540/100593461-05de5800-332b-11eb-9b4d-6df15586a727.png)
@@ -560,7 +567,7 @@ diarsipkan secara digital. Sekaligus rekam medis elektronik pasien tersebut tela
 oleh dokter pada SOAP digitalnya.
 
 ___
-## ICD 10 & 9-CM
+## 3.11. ICD 10 & 9-CM
 Adalah menu yang dapat digunakan oleh petugas kodifikasi/casemix untuk melakukan kodifikasi atas diagnosa maupun tindakan yang telah diisikan oleh dokter pada SOAP digital. Hasil SOAP yang sudah diisikan oleh petugas dapat dicetak oleh admin pendaftaran yang dapat membuka halaman rekam medis pasien tertentu.
 
 ![icd10-antrian](https://user-images.githubusercontent.com/11875540/100767579-83d65800-342c-11eb-9860-d8677303511b.png)
@@ -582,7 +589,7 @@ lainnya.
 
 
 ___
-## Gizi
+## 3.12. Gizi
 Adalah menu yang dapat digunakan oleh instalasi gizi untuk menerima informasi kebutuhan nutrisi pasien yang sedang dirawat di instalasi rawat inap rumah sakit. Pada menu ini petugas instalasi gizi tidak perlu menginputkan informasi apapun, karena sistem akan secara otomatis menunjukkan pasien mana yang sedang menginap dan pada bed mana.
 
 ![antrian-gizi](https://user-images.githubusercontent.com/11875540/100767573-82a52b00-342c-11eb-97cd-1e259c493577.png)
@@ -594,7 +601,7 @@ untuk melihat rinciannya.
 Keterangan: Gambar diatas menunjukkan modal informasi rincian pasien yang sedang diinapkan, terutama catatan asupan 
 gizi oleh dokter yang mengobservasi untuk dikonsumsi pasien tersebut.
 
-## Profil User
+## 3.13. Profil User
 Adalah menu yang dapat diakses oleh setiap pengguna untuk melihat dan mengelola informasi user yang sedang login.
 
 ![user-profile](https://user-images.githubusercontent.com/11875540/100593572-1b538200-332b-11eb-98eb-ccf7a4547547.png)
