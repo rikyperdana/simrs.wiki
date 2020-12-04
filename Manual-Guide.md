@@ -16,7 +16,7 @@ Selamat mencoba.
   - [1.1. Daftar Isi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
   - [1.2. Latar Belakang](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#12-latar-belakang)
   - [1.3. Tentang Penulis](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#13-tentang-penulis)
-- [2. Instalasi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#2-instalasi)
+- [2. Instalasi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#2-instalasi-sistem)
   - [2.1. Pilihan Teknologi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#21-pilihan-teknologi)
   - [2.2. Persiapan Pra-install](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#22-persiapan-pra-install)
   - [2.3. Cara Install](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#23-cara-install)
@@ -83,7 +83,7 @@ manajemen rumah sakit yang memiliki kemampuan automasi lintas instalasi yang pad
 meminimalisir beban kerja end-user dan human error.
 
 Software yang penulis kembangkan ini dipersembahkan secara Open Source bagi seluruh masyarakat manajemen 
-kesehatan di Indonesia, sekaligus sebagai bakti penulis bagi duni pendidikan khususnya bidang ilmu 
+kesehatan di Indonesia, sekaligus sebagai bakti penulis bagi dunia pendidikan khususnya bidang ilmu
 manajemen informasi rumah sakit.
 
 Semoga bermanfaat. Bismillah.
@@ -91,7 +91,7 @@ Semoga bermanfaat. Bismillah.
 ## 1.3. Tentang Penulis
 Coming soon
 
-# 2. Instalasi
+# 2. Instalasi Sistem
 
 ## 2.1. Pilihan Teknologi
 Sistem ini dibangun dengan menggunakan spesifikasi sebagai berikut:
@@ -146,6 +146,7 @@ Pertimbangan dalam memilih BulmaCSS sebagai styling framework adalah sebagai ber
 Sehingga user dapat menggunakan sistem ini pada berbagai perangkat dengan ukuran layar yang berbeda dengan fungsionalitas yang tetap sama (cth: Desktop version dan Mobile version).
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
+___
 ## 2.2. Persiapan Pra-install
 1. Paham tentang [MongoDB](https://docs.mongodb.com/) dan [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) atau [RedisDB](https://redis.io/)
 2. Paham tentang paradigma
@@ -214,7 +215,7 @@ Keterangan: Gambar diatas adalah bentuk halaman login yang dapat diakses seluruh
 Keterangan: Gambar diatas adalah halaman dashboard yang menjadi antar muka utama yang akan selalu didapati oleh seorang user setelah berhasil login. Seorang user hanya akan dapat mengakses menu yang ia berhak akses. Terdapat tombol 'Sync' yang dapat digunakan untuk melakukan sinkronisasi data dengan server secara manual, maupun otomatis setiap beberapa menit sekali tanpa perlu diklik.
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
-
+___
 ## 2.5. Import Data Master
 Sistem ini memiliki fitur untuk mengizinkan admin manajemen mengimport data master ke dalam DB. Berikut ini adalah file contoh untuk masing-masing tabel master yang diizinkan untuk diunggah ke tombol 'Import':
 
@@ -601,6 +602,7 @@ Keterangan: Modul Gizi adalah modul pendukung instalasi rawat inap yang dapat di
 Keterangan: Gambar diatas menunjukkan modal informasi rincian pasien yang sedang diinapkan, terutama catatan asupan gizi oleh dokter yang mengobservasi untuk dikonsumsi pasien tersebut.
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
+___
 ## 3.13. Profil User
 Adalah menu yang dapat diakses oleh setiap pengguna untuk melihat dan mengelola informasi user yang sedang login.
 
@@ -632,6 +634,7 @@ A: Seorang admin pendaftaran mencari nama pasien tersebut di menu pendaftaran, b
 ***
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
+___
 ## 4.2. Tentang Kasir
 Q: Pada tagihan pembayaran kasir mengapa muncul angka 0 pada harga obat?
 
@@ -652,9 +655,9 @@ A: Seharusnya hal ini dapat dihindari dengan melakukan pemanduan pasien ke kasir
 Q: Di Rumah Sakit kami seluruh pembayaran pasien rawat jalan diakumulasikan di akhir, sementara di sistem ini pembayaran ada 2 tahapan (registrasi dan konsultasi), bagaimana cara menyesuaikannya?
 
 A: Sistem ini dirancang demikian karena mengikuti praktik umum prosedur kebanyakan rumah sakit, tujuannya adalah agar pasien komitmen untuk lanjut ke poliklinik setelah mendaftar. Walau demikian sistem ini fleksibel untuk dapat mengikuti prosedur 'akumulasi pembayaran di akhir' baik untuk situasi temporer maupun permanen, dengan cara: Pasien yang telah selesai mendaftar rawat jalan untuk salah satu poliklinik bisa langsung mengantri di poliklinik untuk dipanggil, maka pihak kasir 'mengakui' pembayaran pendaftaran pasien tersebut melalui sistem dengan cara klik 'sudah bayar' (meski dana belum diterima), agar nama pasien tersebut dapat muncul pada daftar antrian rawat jalan (yang bisa dipantau oleh perawat dan dokter); Bilamana seandainya seorang pasien sudah mendaftar rawat jalan, pembayaran diakui kasir (meski dana belum diterima), pasien mengantri di poliklinik - lalu pasien mendadak pulang tanpa konfirmasi, maka admin pendaftaran bisa menghapus riwayat kunjungan pasien tersebut melalui sistem.
-***
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
+___
 ## 4.3. Tentang Rekam Medis
 Q: Pada menu rekam medis, Rincian Kunjungan pasien tidak dapat dibuka/diisi SOAPnya. Kenapa?
 
@@ -675,9 +678,9 @@ A: Sistem ini menyediakan fitur untuk cetak berkas SOAP yang mengandung seluruh 
 Q: Dokter ingin seorang pasien untuk konsultasi ke poliklinik lain yang ia tunjuk, bagaimana prosedurnya?
 
 A: Pada form SOAP dokter, berikan pilihan poliklinik tertentu yang akan dituju pasien tersebut pada field 'Konsultasikan ke'. Nama pasien tersebut akan segera muncul pada antrian poliklinik yang ditunjuk tersebut. Bila cara bayar yang dipilih oleh pasien tersebut adalah BPJS atau asuransi lainnya, maka dapat langsung mengantri pada poli yang ditunjuk, sementara bila cara bayar umum maka pasien tersebut harus melunasi terlebih dahulu tagihan pendaftaran poliklinik di kasir, baru lanjut mengantri di poliklinik tujuan.
-***
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
+___
 ## 4.4. Tentang Resep & Farmasi
 Q: Bagaimana bila seorang dokter ingin memberikan obat yang diresepkan untuk pasien inap yang bersumber dari apotik?
 
@@ -738,9 +741,9 @@ A: Mutasi nilai stok hanya bisa dilakukan oleh logika sistem (melalui amprahan /
 Q: Apoteker ingin menjual obat secara langsung ke pengunjung rumah sakit, bagaimana caranya?
 
 A: Pada halaman Apotik terdapat tombol 'Penjualan Bebas'. Dalam form tersebut apoteker dapat mengisikan daftar obat dan jumlahnya sesuai dengan permintaan pengunjung. Bila dikonfirmasi, sistem akan menunjukkan berapa biaya yang ditagihkan ke pengunjung berikut dengan daftar sumber batch tempat obat tersebut diambil. Pengunjung tersebut dapat membayar terlebih dahulu di kasir atau langsung di apotik (sesuai kebijakan rumah sakit). Setelah pengunjung membayar dan menunjukkan bukti bayarnya, apoteker klik-ganda pada tombol 'Serahkan' pada modal konfirmasi. Sistem akan merekam riwayat penjualan tersebut untuk pelaporan kedepannya (obat apa, jumlah berapa, keluar dari batch mana, tanggal berapa, dan nama apoteker yang mengeluarkan).
-***
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
+___
 ## 4.5. Tentang IGD dan Rawat Inap
 Q: Bagaimana cara melayani pasien yang masuk ke IGD melalui sistem?
 
@@ -768,9 +771,9 @@ A: Pada halaman manajemen user, cari nama user tersebut, update akunnya dengan m
 Q: Di rumah sakit kami beberapa orang perawat/pegawai harus menjalani beberapa peranan yang berbeda sekaligus (contoh: apoteker rangkap kasir), bagaimana?
 
 A: Sistem ini normalnya tidak mengizinkan seorang user menjalani beberapa peranan sekaligus. Solusi alternatifnya adalah membuatkan akun tambahan untuk perawat/pegawai tersebut dengan username, bidang, dan peranan yang berbeda. Bilamana karyawan tersebut sudah tidak berperan ganda lagi, segera non-aktifkan user tambahan yang pernah dibuatkan tersebut.
-***
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
+___
 ## 4.7. Tentang Sistem
 Q: Kami ingin mengganti susunan bed pada rawat inap, bagaimana?
 
@@ -1050,10 +1053,10 @@ Folder `development` terdiri dari beberapa file sebagai berikut:
 - [`cashier.js`](https://github.com/rikyperdana/simrs/blob/master/development/cashier.js), seluruh kode yang berkaitan dengan pembayaran di kasir (rawat jalan, igd, rawat inap)
 - [`doms.js`](https://github.com/rikyperdana/simrs/blob/master/development/doms.js), kumpulan fungsi pembuat vDom yang dapat digunakan lintas file
 - [`functions.js`](https://github.com/rikyperdana/simrs/blob/master/development/functions.js), kumpulan variabel dan fungsi yang rutin digunakan pada seluruh file yang lain
-- `gizi.js`, coming soon
+- [`gizi.js`](https://github.com/rikyperdana/simrs/blob/master/development/gizi.js), seluruh kode yang berkaitan dengan modul gizi
 - [`icd.js`](https://github.com/rikyperdana/simrs/blob/master/development/icd.js), halaman yang berfungsi untuk petugas rekam medis melakukan kodifikasi pada diagnosa dan tindakan dokter
 - [`igd.js`](https://github.com/rikyperdana/simrs/blob/master/development/igd.js), seluruh kode yang berkaitan dengan menu IGD
-- `index.html`, adalah file html tunggal untuk menginisiasi virtual dom
+- [`index.html`](https://github.com/rikyperdana/simrs/blob/master/development/index.html), adalah file html tunggal untuk menginisiasi virtual dom
 - [`inpatient.js`](https://github.com/rikyperdana/simrs/blob/master/development/inpatient.js), seluruh kode yang berkaitan dengan menu rawat inap, admisi, dan susunan bed
 - [`laboratory.js`](https://github.com/rikyperdana/simrs/blob/master/development/laboratory.js), seluruh kode yang berkaitn dengan menu laboratorium
 - `laundry.js`, coming soon
