@@ -12,7 +12,14 @@ Pengorganisasian materi dokumen ini mengacu pada ragam modul yang terdapat pada 
 Selamat mencoba.
 
 ## 1.1. Daftar Isi
-Coming soon
+[1. Pengantar](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#1-pengantar)
+[1.1. Daftar Isi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
+[1.2. Latar Belakang](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#12-latar-belakang)
+[1.3. Tentang 
+Penulis](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#13-tentang-penulis)
+
+
+
 
 ## 1.2. Latar Belakang
 Coming soon
@@ -120,7 +127,7 @@ dbname="nama databasenya"
 Bila tidak ingin menggunakan Atlas, silahkan ganti nilai variabel `MONGO="alamat lokal"` dengan alamat server database local Anda. Bila ingin menggunakan RedisDB sebagai alternatif MongoDB, silahkan ikuti panduan khusus pada halaman [SIMRS.dev dengan RedisDB](https://github.com/rikyperdana/simrs/wiki/RedisDB).
 
 ### 2.3.4. Bagian Manajemen
-![login](https://user-images.githubusercontent.com/11875540/100572497-34970700-3308-11eb-934a-0fc8c0dc193d.png)
+![admin-admin](https://user-images.githubusercontent.com/11875540/101150394-c6797980-3652-11eb-95c8-c476d56ebbb2.png)
 Tahapan import data master awal:
 1. Login dengan username 'admin' password 'admin'
 2. Segera buat akun admin baru dan non-aktifkan akun admin bawaan
@@ -1087,5 +1094,58 @@ Sejak Nov 2020, aplikasi ini sudah diperbaharui untuk mendukung RedisDB sebagai 
 RedisDB adalah jenis database yang relatif baru dan sama sekali berbeda dengan SQL bahkan MongoDB, walau demikian ia tetap termasuk dalam golongan No-SQL. RedisDB menjadikan RAM sebagai penyimpanan utama database sehingga lebih cepat karena lebih dekat dengan prosesor, dan untuk persistensi data RedisDB melakukan backup setiap 2 detik ke harddisk. Dalam kasus SIMRS.dev ini developer telah menguji bahwa RedisDB dapat berjalan dengan baik untuk mendukung operasionalisasi data pasien, barang, dan lainnya.
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
-# 11. Penutup
+___
 
+# 11. Integrasi BPJS
+![vclaim](https://user-images.githubusercontent.com/11875540/101150783-4c95c000-3653-11eb-900d-1459ca79db63.png)
+Ini adalah aplikasi pendukung SIMRS.dev yang khusus untuk tujuan bridging ke server BPJS. Sengaja dibuat terpisah agar perubahan pada satu aplikasi tidak mengubah yang lain. Sebelum menggunakan atau mengubah kode pada aplikasi ini, harap pahami terlebih dahulu cara kerja aplikasi SIMRS.dev
+
+![wsbpjs](https://user-images.githubusercontent.com/11875540/101150692-2e2fc480-3653-11eb-8275-1d1211807712.png)
+Keterangan: Gambar diatas menunjukkan tampilan aplikasi bridging manual yang dapat mengkomunikasikan data antara SIMRS.dev ini dengan Web Service dari BPJS Kesehatan seperti VClaim, FKRTL Online, dan lainnya. Khusus untuk update data pasien rawat inap sudah otomatis oleh sistem, tidak perlu manual
+
+## 11.1. Ragam Bridging
+- Antrian online FKRTL (`fkrtl.js`, `tindakan.js`, `kodepoli.js`)
+- Rawat Inap Terintegrasi (`kamar.js`, `public/app.js`)
+
+Aplikasi ini tidak berkomunikasi langsung dengan aplikasi SIMRS.dev, sehingga SIMRS.dev dapat digunakan secara independen tanpa aplikasi bridging ini. Aplikasi ini berinteraksi langsung dengan database yang digunakan oleh SIMRS.dev, namun tidak melakukan perubahan data apapun yang terdapat pada collection yang digunakan langsung oleh SIMRS.dev. Mengubah mayoritas logika pada SIMRS.dev dapat menyebabkan aplikasi ini tidak sesuai, maka pada masa pengembangan harap pertimbangkan logika keduanya.
+
+Susunan bed yang digunakan oleh aplikasi bridging ini mengikuti susunan bed yang ada pada SIMRS.dev. Maka bila melakukan perubahan susunan bed, harap salin secara utuh susunan bed tersebut ke `kamar.js` variabel `beds` untuk menggantikan susunan bed yang sudah ada. Di dalam file `kamar.js` sudah tersedia fungsi untuk update otomatis ketersediaan bed ke server bpjs setiap 3 jam sekali, juga disediakan interface update manual.
+
+Lakukan penyesuaian tarif tindakan di `tindakan.js` sesuai dengan tarif rumah sakit sendiri. Pastikan gunakan array yang sama dengan yg dipakai di SIMRS.dev-nya.
+
+## 11.2. Cara Instalasi
+```
+git clone https://github.com/rikyperdana/wsbpjs bpjsKami
+cd bpjsKami
+npm install
+```
+
+Isikan variabel berikut ke `.env`
+```
+port=3100 // port yg akan digunakan di localhost atau server
+mongo=  // alamat database yang digunakan oleh aplikasi SIMRS.dev
+dbname=  // nama database yang digunakan oleh aplikasi SIMRS.dev
+username=  // username untuk digunakan oleh user BPJS, bebas
+password=  // password untuk digunakan oleh user BPJS, bebas
+base_url_dev=  // isikan variabel ini dengan alamat server development yang disediakan BPJS
+secret_key=  // dapatkan dari BPJS setempat
+cons_id=  // dapatkan dari BPJS setempat
+kode_ppk=  // dapatkan dari BPJS setempat
+base_url_prod=  // isikan variabel ini dengan alamat server production yang disediakan BPJS
+stage=development  // ganti ke 'production' untuk pindah ke mode produksi
+```
+
+Untuk menjalankannya, perintahkan `node index.js` dan buka http://localhost:3100
+
+## 11.3. Cara mengisi daftar tindakan
+Ctrl-Shift-J pada aplikasi Simrs, masukkan perintah ini:
+```
+  db.references.toArray(array => console.log(
+    array.map(i => JSON.stringify(_.pick(i, ['_id', 'nama']))).join(',')
+  ))
+```
+Tekan Enter, dan klik tombol Copy di bawah.
+Salin secara utuh ke `var tindakan = [paste disini]` di file `tindakan.js`
+
+___
+# 12. Penutup
