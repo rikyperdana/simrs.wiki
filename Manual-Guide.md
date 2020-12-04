@@ -74,6 +74,7 @@ Pertimbangan dalam memilih BulmaCSS sebagai styling framework adalah sebagai ber
 - BulmaCSS mengizinkan aplikasi untuk terlihat adaptif/responsif terhadap ukuran layar perangkat yang mengakses. 
 Sehingga user dapat menggunakan sistem ini pada berbagai perangkat dengan ukuran layar yang berbeda dengan fungsionalitas yang tetap sama (cth: Desktop version dan Mobile version).
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ## 2.2. Persiapan Pra-install
 1. Paham tentang [MongoDB](https://docs.mongodb.com/) dan [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) atau [RedisDB](https://redis.io/)
 2. Paham tentang paradigma
@@ -86,7 +87,6 @@ Sehingga user dapat menggunakan sistem ini pada berbagai perangkat dengan ukuran
 4. Bila ingin menggunakan Glitch: Buat akun [Glitch](https://glitch.com/) dan [MongoDB Atlas](https://www.mongodb.com/cloud/atlas)
 5. Bila ingin instalasi lokal (PC/Laptop): Install [Node JS](https://nodejs.org/en/download/) dan [Mongo DB](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/) atau [RedisDB](https://redis.io/)
 
-[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ## 2.3. Cara Install
 
 ### 2.3.1 Bagian App (jika dari Glitch)
@@ -1070,6 +1070,7 @@ ___
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 # 10. RedisDB
+![redislab](https://user-images.githubusercontent.com/11875540/101122064-33294f80-3624-11eb-9728-95aba3d8a9ae.png)
 Sejak Nov 2020, aplikasi ini sudah diperbaharui untuk mendukung RedisDB sebagai alternatif bagi MongoDB.
 
 ## 10.1. Pra-Instalasi:
