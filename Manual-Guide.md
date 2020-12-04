@@ -86,6 +86,7 @@ Sehingga user dapat menggunakan sistem ini pada berbagai perangkat dengan ukuran
 4. Bila ingin menggunakan Glitch: Buat akun [Glitch](https://glitch.com/) dan [MongoDB Atlas](https://www.mongodb.com/cloud/atlas)
 5. Bila ingin instalasi lokal (PC/Laptop): Install [Node JS](https://nodejs.org/en/download/) dan [Mongo DB](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/) atau [RedisDB](https://redis.io/)
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ## 2.3. Cara Install
 
 ### 2.3.1 Bagian App (jika dari Glitch)
@@ -141,6 +142,7 @@ Keterangan: Gambar diatas adalah bentuk halaman login yang dapat diakses seluruh
 ![dashboard](https://user-images.githubusercontent.com/11875540/100593422-f8c16900-332a-11eb-9531-f861746b7b12.png)
 Keterangan: Gambar diatas adalah halaman dashboard yang menjadi antar muka utama yang akan selalu didapati oleh seorang user setelah berhasil login. Seorang user hanya akan dapat mengakses menu yang ia berhak akses. Terdapat tombol 'Sync' yang dapat digunakan untuk melakukan sinkronisasi data dengan server secara manual, maupun otomatis setiap beberapa menit sekali tanpa perlu diklik.
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 # 3. Tutorial Modul
 
 ## 3.1. Manajemen
@@ -217,6 +219,7 @@ Import Data Master
 5. Sistem akan memberitahukan bahwa import selesai
 Catatan: Menu ini hanya untuk digunakan pertama kali segera setelah aplikasi diinstal
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 3.2. Pendaftaran
 Adalah menu yang dapat digunakan oleh user Pendaftaran untuk melakukan pembaharuan identitas pasien, registrasi pasien baru dan mendaftarkan pasien ke poliklinik tertentu, ataupun ke layanan IGD. Tersedia tombol untuk mencetak kartu pasien dan general consent. Kepada Admin Pendaftaran dibukakan akses untuk menghapus item riwayat layanan poliklinik dan IGD (untuk skenario pasien membatalkan layanan rawatnya).
@@ -249,6 +252,7 @@ Tahapan pendaftaran pasien baru:
 8. Petugas mengisikan form kunjungan rawat jalan / igd
 9. Bila telah yakin maka klik 'Simpan'
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 3.3. Emergency Unit
 Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk mengisikan informasi SOAP baik khusus perawat maupun khusus dokter. Kepada level Admin disediakan menu untuk mencetak laporan kunjungan IGD.
@@ -271,6 +275,7 @@ Tahapan penanganan pasien IGD pada sistem:
 Catatan: Nama pasien akan hilang dari daftar antrian IGD setelah dokter mengisikan SOAP (walaupun perawat belum 
 ikut mengisi)
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 3.4. Rawat Jalan
 Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang didaftarkan pada masing-masing poliklinik yang merupakan kelompok/bidang dari tenaga medis tersebut. Tersedia daftar antrian poliklinik, halaman rekam medis, daftar riwayat layanan, form SOAP perawat & dokter, dan tombol cetak pdf SOAP. Kepada level Admin disediakan menu untuk mencetak laporan kunjungan poliklinik tersebut.
@@ -305,6 +310,7 @@ Keterangan: Gambar diatas menunjukkan tampilan halaman ketika tombol 'Rekap SOAP
 Pada modal yang tampil disediakan daftar kronologis ringkasan riwayat kunjungan pasien selama ini, termasuk 
 diantaranya dari rawat jalan, IGD, dan rawat inap.
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 3.5. Rawat Inap
 Adalah menu yang dapat digunakan oleh seluruh tenaga medis (perawat/dokter) untuk melayani pasien yang butuh diadmisi ke rawat inap dan yang telah ditempatkan pada bed. Pada rincian rawat inap, tersedia baris observasi yang bisa ditambah dan diisi dengan SOAP perawat/dokter, berikut dengan tombol untuk memulangkan pasien. Pemetaan ketersediaan bed rawat inap dapat diubah pada file `public/inpatient.js` dalam variabel `beds`. Dengan struktur: `{kelas: {tarif, kamar: {nama_kamar: jumlah_bed}}}`
@@ -325,6 +331,7 @@ Tahapan penanganan pasien Rawat Inap melalui sistem:
 ![riwayatobservasi](https://user-images.githubusercontent.com/11875540/100767580-846eee80-342c-11eb-8cca-047e8c73a679.png)
 5. Bila dalam kurun waktu tertentu pasien sudah sehat dan dapat dipulangkan sesuai dengan keputusan dokter penanggungjawab, maka perawat/dokter dapat klik tombol 'Pulangkan Pasien'. Dengan ini pelayanan inap tersebut dinyatakan selesai dan informasi observasi tidak dapat ditambahkan lagi.
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 3.6. Kasir
 Adalah menu yang dapat digunakan oleh user Kasir untuk menerima daftar tagihan yang muncul dari poliklinik, IGD, dan Rawat Inap. Pada rincian biaya user Kasir juga dapat menambahkan biaya lainnya yang tidak tercakup didalam sistem secara otomatis. Kepada Admin disediakan menu untuk mencetak laporan penerimaan kas yang bersumber dari seluruh layanan yang disediakan.
@@ -356,6 +363,7 @@ Tahapan menambahkan biaya tambahan lainnya: (lanjutan tahapan sebelumnya)
 3. Bila daftar biaya tambahan telah dipastikan, silahkan klik 'Simpan'. Petugas akan dikembalikan ke halaman kasir dan akan melihat bahwa tagihan telah memiliki tambahan biaya.
 4. Daftar biaya tambahan tersebut masih dapat diganti dengan klik tombol 'Ganti tambahan biaya'.
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 3.7. Storage / Gudang Farmasi
 Adalah menu yang dapat digunakan oleh user gudang, apoteker, dan tenaga medis dengan level akses yang berbeda-beda. Seorang user gudang dapat memperbaharui data barang, menambahkan jenis barang baru, menambah beberapa batch atas barang tersebut, melakukan retur stok, melakukan stok opname atau jenis barang tertentu, dan merespon request amprah dari apotik dan instalasi lainnya. User apotik dan tenaga medis instalasi dapat mengakses menu ini untuk meninjau ketersediaan stok, menambah request amprah atas batch tertentu, dan melihat riwayatnya.
@@ -412,6 +420,7 @@ Tahapan respon amprah oleh gudang farmasi:
 7. Bila penyerahan batch barang tersebut telah dipastikan selesai, maka klik tombol 'Simpan'
 8. Dengan ini sistem akan secara otomatis mengurangi jumlah stok di gudang farmasi. Bila yang meminta adalah dari apotik, maka jumlah stok batch barang tersebut akan otomatis ditambahkan. Sementara bila yang meminta adalah ruangan selain apotik maka sistem tidak mencatatkannya.
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 3.8. Apotik
 Adalah menu yang dapat digunakan oleh user apotik untuk mengeksekusi instruksi penyerahan obat dari resep dokter ke pasien dengan cara yang terotomatisasi oleh sistem. User apotik dapat memantau stok dan me-request mutasi barang dari gudang farmasi ke apotik melalui menu Storage dan Amprah. Apoteker juga dapat melakukan penjualan bebas atas pilihan obat yang tersedia melalui menu penjualan obat.
@@ -437,6 +446,7 @@ Tahapan penjualan obat apotik secara bebas:
 5. Ambilkan barang SESUAI dengan yang tertera pada sistem.
 6. Setelah dana diterima dari pembeli dan barang sudah diserahkan, silahkan klik tombol 'Serahkan'
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 3.9. Radiologi
 Adalah menu yang dapat digunakan oleh petugas radiologi untuk menerima permintaan uji radiologi bagi pasien tertentu. Proses respon terdiri dari 2 tahap, dimana yang pertama adalah untuk menyatakan bahwa pasien sudah diproses oleh instalasi radiologi, dan tahap kedua dimana proses uji selesai dan hasil diagnosa radiologist diisikan pada form untuk dicetakkan dan dilampirkan otomatis secara digital ke SOAP dokter yang meminta tersebut.
@@ -454,6 +464,7 @@ Tahapan penanganan pasien radiologi:
 ![radiologi-diagno](https://user-images.githubusercontent.com/11875540/100593465-0676ee80-332b-11eb-98ec-eb6b2a07591a.png)
 4. Setelah pasien selesai mendapatkan tindakan radiologi, maka user radiologi klik pada salah satu baris nama pasien yang telah dikonfirmasi sebelumnya dan akan ditampilkan form diagnosa radiologi seperti pada gambar diatas. User radiologi dapat mengisikan teks hasil diagnosa pasien tersebut yang kemudian ketika disimpan akan mengeluarkan file pdf salinan hasil radiologi. Sekaligus hasil radiologi sudah tersimpan dalam rekam medis digital, yang bisa dilihat dan dipantau oleh dokter yang menangani berikutnya.
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 3.10. Laboratorium
 Adalah menu yang dapat digunakan oleh petugas radiologi untuk menerima permintaan uji labor bagi pasien tertentu. Proses respon terdiri dari 2 tahapan, dimana yang pertama adalah untuk menyatakan bahwa pasien sudah diproses oleh instalasi laboratorium, dan tahap kedua dimana proses uji selesai dan hasil diagnosa laborist diisikan pada form untuk dicetakkan dan dilampirkan secara otomatis ke SOAP dokter yang meminta tersebut.
@@ -471,6 +482,7 @@ Tahapan penanganan pasien melalui sistem:
 ![labor-diagnosa](https://user-images.githubusercontent.com/11875540/100593454-04149480-332b-11eb-9a1c-657d64457c88.png)
 4. Bila hasil diagnosa radiologi sudah tersedia, maka klik pada baris yang telah diproses tersebut dan sistem akan menampilkan sebuah form diagnosa laboratorium yang berupa daftar item uji laboratorium dan kolom kosong untuk pengisian hasilnya. Bila keseluruhan form sudah terisi, maka bisa klik tombol 'Simpan', dan sistem akan secara otomatis memberikan file PDF yang berisi laporan diagnosa laboratorium atas pasien tersebut untuk dicetak ataupun diarsipkan secara digital. Sekaligus rekam medis elektronik pasien tersebut telah diperbaharui dan dapat dilihat oleh dokter pada SOAP digitalnya.
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 3.11. ICD 10 & 9-CM
 Adalah menu yang dapat digunakan oleh petugas kodifikasi/casemix untuk melakukan kodifikasi atas diagnosa maupun tindakan yang telah diisikan oleh dokter pada SOAP digital. Hasil SOAP yang sudah diisikan oleh petugas dapat dicetak oleh admin pendaftaran yang dapat membuka halaman rekam medis pasien tertentu.
@@ -486,7 +498,7 @@ Tahapan pengisian kodifikasi ICD10/9CM:
 4. Isikan kodifikasi diagnosa pada masing-masing baris, dan bila telah yakin maka klik 'Simpan'
 5. User akan dikembalikan ke halaman daftar antrian kodifikasi. Bila pada baris yang telah diklik sebelumnya masih ada yang kurang, sistem akan tetap menampilkan barisnya untuk dilengkapi atau dilakukan perubahan data, tapi bila telah terisi penuh maka baris tersebut akan hilang dan user dapat melanjutkan pengisian kodifikasi untuk baris lainnya.
 
-
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 3.12. Gizi
 Adalah menu yang dapat digunakan oleh instalasi gizi untuk menerima informasi kebutuhan nutrisi pasien yang sedang dirawat di instalasi rawat inap rumah sakit. Pada menu ini petugas instalasi gizi tidak perlu menginputkan informasi apapun, karena sistem akan secara otomatis menunjukkan pasien mana yang sedang menginap dan pada bed mana.
@@ -497,6 +509,7 @@ Keterangan: Modul Gizi adalah modul pendukung instalasi rawat inap yang dapat di
 ![rincian-gizi](https://user-images.githubusercontent.com/11875540/100767566-80db6780-342c-11eb-9d7f-243f5cbf485a.png)
 Keterangan: Gambar diatas menunjukkan modal informasi rincian pasien yang sedang diinapkan, terutama catatan asupan gizi oleh dokter yang mengobservasi untuk dikonsumsi pasien tersebut.
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ## 3.13. Profil User
 Adalah menu yang dapat diakses oleh setiap pengguna untuk melihat dan mengelola informasi user yang sedang login.
 
@@ -511,8 +524,8 @@ Keterangan: Ini adalah halaman yang akan dilihat oleh user setelah klik pada use
 ![user-self-update](https://user-images.githubusercontent.com/11875540/100593569-1abaeb80-332b-11eb-854b-1a1307a76095.png)
 Keterangan: Seorang user dapat memperbaharui identitas dan kredensialnya masing-masing secara terbatas, antara lain nama lengkap, username, dan password. Sementara untuk pilihan bidang dan peranan harus melalui persetujuan admin manajemen. Diharapkan kepada masing-masing user untuk senantiasa menjaga kerahasiaan password maupun username, dan bila dimungkinkan lakukan penggantian password secara berkala sesuai kebutuhan user.
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-
 # 4. Import Data Master
 Sistem ini memiliki fitur untuk mengizinkan admin manajemen mengimport data master ke dalam DB. Berikut ini adalah file contoh untuk masing-masing tabel master yang diizinkan untuk diunggah ke tombol 'Import':
 
@@ -530,8 +543,8 @@ Peringatan:
 5. Pada file contoh import diatas sudah disediakan kolom komentar yang menandakan sebuah kolom wajib atau opsional.
 6. Baca kembali keseluruhan teks diatas, kesalahan isian data import **pasti** berakibat fatal
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-
 # 5. Pertanyaan & Solusi
 Berikut ini adalah daftar pertanyaan yang sering atau akan sering ditanyakan pada masa implementasi SIMRS.dev di Rumah Sakit.
 Mohon baca secara utuh untuk pemahaman menyeluruh tentang cara kerja sistem ini.
@@ -546,6 +559,7 @@ Q: Bagaimana jika seorang pasien meminta batal pelayanan poliklinik yang telah d
 A: Seorang admin pendaftaran mencari nama pasien tersebut di menu pendaftaran, buka tab rawat jalan, dan klik tombol hapus. Dengan demikian sistem akan menghapus catatan kunjungan yang ditunjuk. Bila pasien tersebut telah membayar registrasi kunjungan poliklinik maka catatan tagihan pembayarannya untuk kunjungan tersebut turut terhapus dan pengembalian dana dapat dilakukan diluar sistem.
 ***
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ## 5.2. Tentang Kasir
 Q: Pada tagihan pembayaran kasir mengapa muncul angka 0 pada harga obat?
 
@@ -567,6 +581,8 @@ Q: Di Rumah Sakit kami seluruh pembayaran pasien rawat jalan diakumulasikan di a
 
 A: Sistem ini dirancang demikian karena mengikuti praktik umum prosedur kebanyakan rumah sakit, tujuannya adalah agar pasien komitmen untuk lanjut ke poliklinik setelah mendaftar. Walau demikian sistem ini fleksibel untuk dapat mengikuti prosedur 'akumulasi pembayaran di akhir' baik untuk situasi temporer maupun permanen, dengan cara: Pasien yang telah selesai mendaftar rawat jalan untuk salah satu poliklinik bisa langsung mengantri di poliklinik untuk dipanggil, maka pihak kasir 'mengakui' pembayaran pendaftaran pasien tersebut melalui sistem dengan cara klik 'sudah bayar' (meski dana belum diterima), agar nama pasien tersebut dapat muncul pada daftar antrian rawat jalan (yang bisa dipantau oleh perawat dan dokter); Bilamana seandainya seorang pasien sudah mendaftar rawat jalan, pembayaran diakui kasir (meski dana belum diterima), pasien mengantri di poliklinik - lalu pasien mendadak pulang tanpa konfirmasi, maka admin pendaftaran bisa menghapus riwayat kunjungan pasien tersebut melalui sistem.
 ***
+
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ## 5.3. Tentang Rekam Medis
 Q: Pada menu rekam medis, Rincian Kunjungan pasien tidak dapat dibuka/diisi SOAPnya. Kenapa?
 
@@ -589,6 +605,7 @@ Q: Dokter ingin seorang pasien untuk konsultasi ke poliklinik lain yang ia tunju
 A: Pada form SOAP dokter, berikan pilihan poliklinik tertentu yang akan dituju pasien tersebut pada field 'Konsultasikan ke'. Nama pasien tersebut akan segera muncul pada antrian poliklinik yang ditunjuk tersebut. Bila cara bayar yang dipilih oleh pasien tersebut adalah BPJS atau asuransi lainnya, maka dapat langsung mengantri pada poli yang ditunjuk, sementara bila cara bayar umum maka pasien tersebut harus melunasi terlebih dahulu tagihan pendaftaran poliklinik di kasir, baru lanjut mengantri di poliklinik tujuan.
 ***
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ## 5.4. Tentang Resep & Farmasi
 Q: Bagaimana bila seorang dokter ingin memberikan obat yang diresepkan untuk pasien inap yang bersumber dari apotik?
 
@@ -651,6 +668,7 @@ Q: Apoteker ingin menjual obat secara langsung ke pengunjung rumah sakit, bagaim
 A: Pada halaman Apotik terdapat tombol 'Penjualan Bebas'. Dalam form tersebut apoteker dapat mengisikan daftar obat dan jumlahnya sesuai dengan permintaan pengunjung. Bila dikonfirmasi, sistem akan menunjukkan berapa biaya yang ditagihkan ke pengunjung berikut dengan daftar sumber batch tempat obat tersebut diambil. Pengunjung tersebut dapat membayar terlebih dahulu di kasir atau langsung di apotik (sesuai kebijakan rumah sakit). Setelah pengunjung membayar dan menunjukkan bukti bayarnya, apoteker klik-ganda pada tombol 'Serahkan' pada modal konfirmasi. Sistem akan merekam riwayat penjualan tersebut untuk pelaporan kedepannya (obat apa, jumlah berapa, keluar dari batch mana, tanggal berapa, dan nama apoteker yang mengeluarkan).
 ***
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ## 5.5. Tentang IGD dan Rawat Inap
 Q: Bagaimana cara melayani pasien yang masuk ke IGD melalui sistem?
 
@@ -680,6 +698,7 @@ Q: Di rumah sakit kami beberapa orang perawat/pegawai harus menjalani beberapa p
 A: Sistem ini normalnya tidak mengizinkan seorang user menjalani beberapa peranan sekaligus. Solusi alternatifnya adalah membuatkan akun tambahan untuk perawat/pegawai tersebut dengan username, bidang, dan peranan yang berbeda. Bilamana karyawan tersebut sudah tidak berperan ganda lagi, segera non-aktifkan user tambahan yang pernah dibuatkan tersebut.
 ***
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ## 5.7. Tentang Sistem
 Q: Kami ingin mengganti susunan bed pada rawat inap, bagaimana?
 
@@ -706,8 +725,8 @@ A: Boleh. Tim developer yang terdiri dari beberapa orang dosen memang mengharapk
 
 Bila ada pertanyaan yang masih belum terwakili oleh contoh kasus diatas, silahkan sampaikan kepada developer untuk ditambahkan ke dalam halaman ini. Terimakasih.
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-
 # 6. Pengujian Sistem
 Ini adalah daftar cara pengujian sistem untuk memastikan seluruh fungsi berjalan dengan benar dan menemukan bug. Laporan dari pengujian ini bisa ditulis langsung pada menu 'Issues' di halaman Github ini. Jika laporan ditulis dalam dokumen terpisah maka harap cantumkan nama pelapor, tanggal laporan, dan daftar bugs yang ditemukan (yang berjalan normal tidak perlu). Perlu diingat, pengujian sistem seperti ini hanya boleh dilakukan pada server testing. Melakukannya pada server production akan berakibat fatal terhadap data yang ada.
 
@@ -824,8 +843,8 @@ Menu gizi hanya bisa diakses oleh petugas instalasi gizi
 - Dari form SOAP Dokter untuk observasi pasien rawat inap, masukkan informasi nutrisi/gizi
 : Pastikan informasi nutrisi/gizi yang diminta muncul pada menu gizi
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-
 # 7. Struktur Data
 Ini adalah contoh dokumen dari setiap collection yang digunakan dalam aplikasi SIMRS.dev ini:
 
@@ -939,8 +958,9 @@ Ini adalah contoh dokumen dari setiap collection yang digunakan dalam aplikasi S
 
 ## 7.2. Goods
 Note: Coming soon
-___
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
+___
 # 8. Struktur Kode
 Folder project aplikasi ini menggunakan struktur yang sederhana, dengan rincian sebagai berikut:
 - File [`server.js`](https://github.com/rikyperdana/simrs/blob/master/server.js), yang mengandung instruksi bagi server
@@ -978,8 +998,8 @@ Folder `development` terdiri dari beberapa file sebagai berikut:
 - [`surgery.js`](https://github.com/rikyperdana/simrs/blob/master/development/surgery.js), kode untuk halaman jadwal antrian operasi pendukung rawat inap
 - [`transfer.js`](https://github.com/rikyperdana/simrs/blob/master/development/transfer.js), kode untuk halaman amprah/mutasi barang
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-
 # 9. Galeri Tema
 ## Default
 ![Screenshot from 2020-09-24 10-49-15](https://user-images.githubusercontent.com/11875540/94099349-f804e600-fe54-11ea-8c51-eae205720b12.png)
@@ -1047,8 +1067,8 @@ ___
 ## Yeti
 ![Screenshot from 2020-09-24 10-56-02](https://user-images.githubusercontent.com/11875540/94099475-37cbcd80-fe55-11ea-90b0-a82da7c45834.png)
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-
 # 10. RedisDB
 Sejak Nov 2020, aplikasi ini sudah diperbaharui untuk mendukung RedisDB sebagai alternatif bagi MongoDB.
 
@@ -1065,5 +1085,6 @@ Sejak Nov 2020, aplikasi ini sudah diperbaharui untuk mendukung RedisDB sebagai 
 ## 10.3. Komentar tentang SIMRS.dev + RedisDB:
 RedisDB adalah jenis database yang relatif baru dan sama sekali berbeda dengan SQL bahkan MongoDB, walau demikian ia tetap termasuk dalam golongan No-SQL. RedisDB menjadikan RAM sebagai penyimpanan utama database sehingga lebih cepat karena lebih dekat dengan prosesor, dan untuk persistensi data RedisDB melakukan backup setiap 2 detik ke harddisk. Dalam kasus SIMRS.dev ini developer telah menguji bahwa RedisDB dapat berjalan dengan baik untuk mendukung operasionalisasi data pasien, barang, dan lainnya.
 
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 # 11. Penutup
 
