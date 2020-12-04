@@ -21,6 +21,8 @@ Coming soon
 Coming soon
 
 # 2. Instalasi
+
+## 2.1. Pilihan Teknologi
 Sistem ini dibangun dengan menggunakan spesifikasi sebagai berikut:
 
 |Teknologi|Keterangan|
@@ -44,7 +46,8 @@ Pertimbangan awal dalam mengembangkan aplikasi ini dengan menggunakan bahasa Jav
 ![mongodb](https://user-images.githubusercontent.com/11875540/100571178-14b21400-3305-11eb-8328-c8a156b0a49b.png)
 Pertimbangan developer dalam memilih MongoDB sebagai pilihan sistem basis data untuk Manajemen Informasi Rumah sakit dipaparkan sebagai berkut:
 - Berdasarkan penelitian yang ditaja oleh developer tentang topologi informasi rekam medis, ditemukan bahwa pada kondisi alamiahnya informasi rekam medis tersusun secara hierarkis dimulai dari informasi umum pasien hingga informasi rinci seperti obat dan sebagainya.
-- MongoDB mengizinkan developer untuk menyusun relasi entitas yang tidak tergantung pada tabel, melainkan dalam wujud struktur data hierarkis, yang nanti akan dijelaskan lebih lanjut pada bab Sumber Kode.
+- MongoDB mengizinkan developer untuk menyusun relasi entitas yang tidak tergantung pada tabel, melainkan dalam 
+wujud struktur data hierarkis, yang nanti akan dijelaskan lebih lanjut pada bab Struktur Data.
 - Dengan struktur data yang hierarkis, seluruh informasi yang berkaitan dengan rekam medis elektronik dan sumber daya rumah sakit dapat disusun dalam 2 collections saja. Hal ini berbeda dengan SIMRS pada umumnya yang dapat melibatkan ratusan tabel untuk kebutuhan penyimpanan datanya.
 - MongoDB sebagaimana database profesional lainnya, sudah Enterprise ready. Sehingga keamanan, konsistensi, dan syarat penting lainnya dipastikan sudah terpenuhi.
 - MongoDB memiliki sistem query yang sama sekali berbeda dengan database SQL (Structured Query Language), sehingga tidak memungkinkan bagi hacker untuk menyisipkan SQL injection yang dapat membahayakan sistem.
@@ -61,7 +64,7 @@ Pertimbangan dalam memilih untuk mengembangkan SIMRS dengan menggunakan paradigm
 Pertimbangan dalam memilih MithrilJS sebagai frontend framework / kerangka kerja antarmuka adalah sebagai berikut:
 - Dalam lingkungan development JS, terdapat berbagai metode dalam rendering tampilan yang dapat dikategorikan menjadi 'manipulasi dom' dan 'virtual dom'. Metode virtual dom dianggap lebih cepat dan efisien dibandingkan metode manipulasi dom, dan telah sering dibuktikan melalui berbagai komparasi. Contoh framework manipulasi dom adalah Blaze, Spacebar, hingga Angular, sementara dari kategori terdapat React, Vue, hingga MithrilJS.
 - Bila manipulasi dom menerapkan prinsip 'separation of concern', maka virtual dom menerapkan prinsip 'unity of concern' antara logika bisnis dan tampilan. Maka dalam pengembangan sistem ini developer senantiasa mengikuti prinsip tersebut sehingga tidak ada pemisahan antara logika dan tampilan dan membuat keseluruhan kode menjadi ringkas.
-- Berbeda dengan ReactJS dan VueJS yang lebih dulu populer, MithrilJS tidak memiliki sintaks khusus untuk penggunannya. Karena MithrilJS hanya sebuah fungsi yang dapat menerima beberapa argumen untuk menghasilkan objek tampilan. Fleksibilitas ini memungkinkan developer untuk logika-tampilan dari yang sederhana hingga kompleks.
+- Berbeda dengan ReactJS dan VueJS yang lebih dulu populer, MithrilJS tidak memiliki sintaks khusus untuk penggunannya. Karena MithrilJS hanya sebuah fungsi yang dapat menerima beberapa argumen untuk menghasilkan objek tampilan. Fleksibilitas ini memungkinkan developer untuk mengkode logika-tampilan dari yang sederhana hingga kompleks.
 
 ![bulma](https://user-images.githubusercontent.com/11875540/100571703-55f6f380-3306-11eb-84fc-83c2071986f4.png)
 Pertimbangan dalam memilih BulmaCSS sebagai styling framework adalah sebagai berikut:
@@ -71,7 +74,7 @@ Pertimbangan dalam memilih BulmaCSS sebagai styling framework adalah sebagai ber
 - BulmaCSS mengizinkan aplikasi untuk terlihat adaptif/responsif terhadap ukuran layar perangkat yang mengakses. 
 Sehingga user dapat menggunakan sistem ini pada berbagai perangkat dengan ukuran layar yang berbeda dengan fungsionalitas yang tetap sama (cth: Desktop version dan Mobile version).
 
-### 2.1. Persiapan Pra-install
+## 2.2. Persiapan Pra-install
 1. Paham tentang [MongoDB](https://docs.mongodb.com/) dan [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) atau [RedisDB](https://redis.io/)
 2. Paham tentang paradigma
 [Functional](https://eloquentjavascript.net/1st_edition/chapter6.html)
@@ -83,23 +86,23 @@ Sehingga user dapat menggunakan sistem ini pada berbagai perangkat dengan ukuran
 4. Bila ingin menggunakan Glitch: Buat akun [Glitch](https://glitch.com/) dan [MongoDB Atlas](https://www.mongodb.com/cloud/atlas)
 5. Bila ingin instalasi lokal (PC/Laptop): Install [Node JS](https://nodejs.org/en/download/) dan [Mongo DB](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/) atau [RedisDB](https://redis.io/)
 
-### 2.2. Cara Install
+## 2.3. Cara Install
 
-#### 2.2.1 Bagian App (jika dari Glitch)
+### 2.3.1 Bagian App (jika dari Glitch)
 ![glitch](https://user-images.githubusercontent.com/11875540/100569825-c8b1a000-3301-11eb-8e3a-d0c6e7b6a766.png)
 Tahapan :
 1. Clone project ini dari halaman [Glitch](https://glitch.com/~simrs), rename nama project bila diperlukan
 Keterangan:
 1. Glitch adalah platform online terbuka yang mendukung seluruh developer di dunia untuk mengembangkan dan mempublikasikan karyanya secara online melalui domain acak dan container gratis yang disediakan. Glitch mendukung berbagai pilihan bahasa pemrograman, namun yang paling diutamakan adalah JS karena kemudahannya untuk dipelajari banyak developer pemula.
 
-####  2.2.2. Bagian App (jika dari NodeJS)
+###  2.3.2. Bagian App (jika dari NodeJS)
 ![installnode](https://user-images.githubusercontent.com/11875540/100572153-68bdf800-3307-11eb-8bb9-05006b9fa7a9.png)
 1. `git clone https://github.com/rikyperdana/simrs simrsKita`
 2. `cd simrsKita`
 3. `npm install`
 4. `node server.js`
 
-#### 2.2.3.  Bagian MongoDB
+### 2.3.3.  Bagian MongoDB
 ![atlas](https://user-images.githubusercontent.com/11875540/100572389-eaae2100-3307-11eb-841b-50382789fba2.png)
 1. Login MongoDB Atlas, create Free cluster, klik create cluster
 2. Pada halaman MongoDB Atlas, bagian Cluster, klik Connect
@@ -115,7 +118,7 @@ dbname="nama databasenya"
 ```
 Bila tidak ingin menggunakan Atlas, silahkan ganti nilai variabel `MONGO="alamat lokal"` dengan alamat server database local Anda. Bila ingin menggunakan RedisDB sebagai alternatif MongoDB, silahkan ikuti panduan khusus pada halaman [SIMRS.dev dengan RedisDB](https://github.com/rikyperdana/simrs/wiki/RedisDB).
 
-#### 2.2.4. Bagian Manajemen
+### 2.3.4. Bagian Manajemen
 ![login](https://user-images.githubusercontent.com/11875540/100572497-34970700-3308-11eb-934a-0fc8c0dc193d.png)
 Tahapan import data master awal:
 1. Login dengan username 'admin' password 'admin'
@@ -123,11 +126,11 @@ Tahapan import data master awal:
 3. Unduh dan ganti isi [Daftar tarif tindakan](https://docs.google.com/spreadsheets/d/1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ/edit?usp=sharing), simpan sebagai .csv dan unggah melalui tombol Import
 4. Selamat mengikuti video tutorial pada playlist youtube berikut ini [Playlist Tutorial Pemakaian SIMRS.dev Open Source](https://www.youtube.com/playlist?list=PL4oE8OvUySlyxLt2G6zROOCvrjeeXxNMR)
 
-### 2.3. Cara Menjalankan
-#### 2.3.1. Versi Development
+## 2.4. Cara Menjalankan
+### 2.4.1. Versi Development
 1. `cd namaFolderSimrsnya`
 2. `nodemon server.js`
-#### 2.3.2. Versi Production
+### 2.4.2. Versi Production
 1. Pada .env berikan `production=true` (jika belum ada)
 2. `npm run bundle` (setiap kali pindah ke mode production)
 3. `node server.js`
