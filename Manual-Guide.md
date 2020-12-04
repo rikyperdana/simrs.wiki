@@ -56,7 +56,37 @@ Selamat mencoba.
 - [6. Penutup](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#6-penutup)
 
 ## 1.2. Latar Belakang
-Coming soon
+Hampir seluruh pihak yang berkecimpung dalam manajemen rumah sakit di Indonesia memahami dan menyadari 
+penting dan vitalnya pengelolaan informasi mulai dari pasien, obat, alat kesehatan, barang medis habis 
+pakai, keuangan, kepegawaian, dan selebihnya. Kemampuan dalam mengelola informasi ini dengan baik dapat 
+menentukan performa atau kinerja rumah sakit tersebut. Ukuran kinerja manajemen yang baik pada umumnya 
+adalah tentang memastikan pemanfaatan sumber daya secara efisien, efektif, human error yang minimal dan 
+pengendalian yang ketat, dan sistem informasi manajemen rumah sakit adalah sebuah sarana yang dapat 
+mendukung manajemen untuk mencapai atau menjaga hal tersebut.
+
+Sejak awal dekade 2010, SIMRS mendapat perhatian yang besar oleh masyarakat manajemen dan kesehatan di 
+Indonesia karena adanya himbauan dan urgensi untuk penerapan dan pemanfaatan sistem informasi untuk 
+mendukung operasionalisasi rumah sakit, dan turut tertuang sebagai amanah dalam Undang-undang Rumah 
+Sakit. Hingga saat tulisan ini ditulis, penulis telah cukup banyak menyaksikan ragam bentuk, dan cara 
+kerja masing-masing SIMRS yang pernah pengembang amati. Ada diantaranya yang dikembangkan oleh 
+pemerintah, dan ada pula yang dikembangkan oleh pihak swasta. Penulis tidak hanya mengamati tampilan dan 
+cara kerja masing-masing namun juga melakukan pengamatan lapangan pada beberapa rumah sakit yang telah 
+menggunakan. Dari pengamatan tersebut penulis mendapati bahwa meski software yang dianggap canggih, 
+disertai dengan infrastruktur server yang mahal, tidak serta merta membuat manajemen informasi rumah 
+sakit dapat bekerja sebaik yang diharapkan oleh end-user.
+
+Demi ringkasnya tulisan ini penulis tidak menyebutkan satu per satu apa saja ragam masalah tersebut, 
+namun secara singkat adalah kurangnya kemampuan software manajemen rumah sakit yang ada untuk 
+meminimalkan beban kerja end-user karena kurangnya kemampuan integrasi lintas instalasi. Hal inilah yang 
+menjadi isu strategis sekaligus menjadi pusat perhatian bagi penulis untuk mengembangkan software 
+manajemen rumah sakit yang memiliki kemampuan automasi lintas instalasi yang pada akhirnya akan 
+meminimalisir beban kerja end-user dan human error.
+
+Software yang penulis kembangkan ini dipersembahkan secara Open Source bagi seluruh masyarakat manajemen 
+kesehatan di Indonesia, sekaligus sebagai bakti penulis bagi duni pendidikan khususnya bidang ilmu 
+manajemen informasi rumah sakit.
+
+Semoga bermanfaat. Bismillah.
 
 ## 1.3. Tentang Penulis
 Coming soon
