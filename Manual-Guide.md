@@ -36,23 +36,24 @@ Selamat mencoba.
   - [3.11. ICD 10 & 9-CM](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#311-icd-10--9-cm)
   - [3.12. Gizi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#312-gizi)
   - [3.13. Profil User](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#313-profil-user)
-- [4. Import Data Master](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#4-import-data-master)
-- [5. Pertanyaan & Solusi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#5-pertanyaan--solusi)
-  - [5.1. Tentang Pendaftaran](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#51-tentang-pendaftaran)
-  - [5.2. Tentang Kasir](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#52-tentang-kasir)
-  - [5.3. Tentang Rekam Medis](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#53-tentang-rekam-medis)
-  - [5.4. Tentang Resep & Farmasi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#54-tentang-resep--farmasi)
-  - [5.5. Tentang IGD dan Rawat Inap](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#55-tentang-igd-dan-rawat-inap)
-  - [5.6. Tentang User](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#56-tentang-user)
-  - [5.7. Tentang Sistem](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#57-tentang-sistem)
-  - [5.8. Tentang Lisensi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#58-tentang-lisensi)
-- [6. Pengujian Sistem](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#6-pengujian-sistem)
-- [7. Struktur Data](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#7-struktur-data)
-- [8. Struktur Kode](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#8-struktur-kode)
-- [9. Galeri Tema](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#9-galeri-tema)
-- [10. RedisDB](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#10-redisdb)
-- [11. Integrasi BPJS](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-integrasi-bpjs)
-- [12. Penutup](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#12-penutup)
+- [4. Pertanyaan & Solusi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#4-pertanyaan--solusi)
+  - [4.1. Tentang Pendaftaran](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#41-tentang-pendaftaran)
+  - [4.2. Tentang Kasir](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#42-tentang-kasir)
+  - [4.3. Tentang Rekam Medis](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#43-tentang-rekam-medis)
+  - [4.4. Tentang Resep & Farmasi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#44-tentang-resep--farmasi)
+  - [4.5. Tentang IGD dan Rawat Inap](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#45-tentang-igd-dan-rawat-inap)
+  - [4.6. Tentang User](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#46-tentang-user)
+  - [4.7. Tentang Sistem](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#47-tentang-sistem)
+  - [4.8. Tentang Lisensi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#48-tentang-lisensi)
+- [5. Pengembangan & Kustomisasi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#5-pengembangan--kustomisasi)
+  - [5.1. Pengujian Sistem](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#51-pengujian-sistem)
+  - [5.2. Struktur Data](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#52-struktur-data)
+  - [5.3. Struktur Kode](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#53-struktur-kode)
+  - [5.4. Galeri Tema](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#54-galeri-tema)
+  - [5.5. RedisDB](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#55-redisdb)
+  - [5.6. Integrasi BPJS](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#56-integrasi-bpjs)
+  - [5.7. Pengembangan Kedepan]()
+- [6. Penutup](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#6-penutup)
 
 ## 1.2. Latar Belakang
 Coming soon
@@ -183,6 +184,26 @@ Keterangan: Gambar diatas adalah bentuk halaman login yang dapat diakses seluruh
 Keterangan: Gambar diatas adalah halaman dashboard yang menjadi antar muka utama yang akan selalu didapati oleh seorang user setelah berhasil login. Seorang user hanya akan dapat mengakses menu yang ia berhak akses. Terdapat tombol 'Sync' yang dapat digunakan untuk melakukan sinkronisasi data dengan server secara manual, maupun otomatis setiap beberapa menit sekali tanpa perlu diklik.
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
+
+## 2.5. Import Data Master
+Sistem ini memiliki fitur untuk mengizinkan admin manajemen mengimport data master ke dalam DB. Berikut ini adalah file contoh untuk masing-masing tabel master yang diizinkan untuk diunggah ke tombol 'Import':
+
+- [Referensi](https://docs.google.com/spreadsheets/d/1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ/edit?usp=sharing).
+Ini adalah file import data master yang pertama kali dan yang paling utama untuk diunggah sebelum menggunakan sistem
+- [Pasien](https://docs.google.com/spreadsheets/d/1ePdF_rg5pZoBnjjdfI9tJIJustg6XTKsCZLIS0mCM7g/edit?usp=sharing).
+Mohon ikuti aturan pengisian data sesuai dengan yg terdapat pada file [`selects.js`](https://github.com/rikyperdana/simrs/blob/master/development/selects.js). Format pengisian tanggal harus YYYY-MM-DD. Untuk nilai yang tidak tersedia maka biarkan kosong, jangan diganti simbol '-'/strip. Pada kolom nomor MR harus murni angka, bukan '001234'.
+- [Barang](https://docs.google.com/spreadsheets/d/1LhlOx0rms6AZ6Iy7DdHplNoiG-eTks_CIPMjnR0aKPs/edit?usp=sharing). **Peringatan** setiap baris mewakili 1 batch, bukan barang. Tidak semua kolom wajib diisi. Untuk kolom yang khusus diisi angka, harus mengikuti referensi seperti pada file [`selects.js`](https://github.com/rikyperdana/simrs/blob/master/development/selects.js). Untuk beberapa batch berbeda yang jenis obatnya sama, maka **pastikan** isian kolom 'nama_barang' juga disamakan.
+
+Peringatan:
+1. Mengunggah file import data master tidak sesuai aturan akan merusak database sendiri dan akan mengganggu logika program kedepannya.
+2. Bila dibutuhkan, silahkan minta bantuan developer untuk meninjau kelayakan data untuk diimport.
+3. Import data adalah tanggungjawab dari admin manajemen yang menggunakan sistem. Kesalahan import data berpotensi mengosongkan kembali seluruh isi database untuk perbaikan.
+4. Hanya unggah file .csv yg sudah yakin benar pemformatan datanya.
+5. Pada file contoh import diatas sudah disediakan kolom komentar yang menandakan sebuah kolom wajib atau opsional.
+6. Baca kembali keseluruhan teks diatas, kesalahan isian data import **pasti** berakibat fatal
+
+[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
+___
 # 3. Tutorial Modul
 
 ## 3.1. Manajemen
@@ -566,30 +587,11 @@ Keterangan: Seorang user dapat memperbaharui identitas dan kredensialnya masing-
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-# 4. Import Data Master
-Sistem ini memiliki fitur untuk mengizinkan admin manajemen mengimport data master ke dalam DB. Berikut ini adalah file contoh untuk masing-masing tabel master yang diizinkan untuk diunggah ke tombol 'Import':
-
-- [Referensi](https://docs.google.com/spreadsheets/d/1jtkgvq5SgWsljqtk0ZxkPW4fV-eZlAy5EjkzU41flSQ/edit?usp=sharing).
-Ini adalah file import data master yang pertama kali dan yang paling utama untuk diunggah sebelum menggunakan sistem
-- [Pasien](https://docs.google.com/spreadsheets/d/1ePdF_rg5pZoBnjjdfI9tJIJustg6XTKsCZLIS0mCM7g/edit?usp=sharing).
-Mohon ikuti aturan pengisian data sesuai dengan yg terdapat pada file [`selects.js`](https://github.com/rikyperdana/simrs/blob/master/development/selects.js). Format pengisian tanggal harus YYYY-MM-DD. Untuk nilai yang tidak tersedia maka biarkan kosong, jangan diganti simbol '-'/strip. Pada kolom nomor MR harus murni angka, bukan '001234'.
-- [Barang](https://docs.google.com/spreadsheets/d/1LhlOx0rms6AZ6Iy7DdHplNoiG-eTks_CIPMjnR0aKPs/edit?usp=sharing). **Peringatan** setiap baris mewakili 1 batch, bukan barang. Tidak semua kolom wajib diisi. Untuk kolom yang khusus diisi angka, harus mengikuti referensi seperti pada file [`selects.js`](https://github.com/rikyperdana/simrs/blob/master/development/selects.js). Untuk beberapa batch berbeda yang jenis obatnya sama, maka **pastikan** isian kolom 'nama_barang' juga disamakan.
-
-Peringatan:
-1. Mengunggah file import data master tidak sesuai aturan akan merusak database sendiri dan akan mengganggu logika program kedepannya.
-2. Bila dibutuhkan, silahkan minta bantuan developer untuk meninjau kelayakan data untuk diimport.
-3. Import data adalah tanggungjawab dari admin manajemen yang menggunakan sistem. Kesalahan import data berpotensi mengosongkan kembali seluruh isi database untuk perbaikan.
-4. Hanya unggah file .csv yg sudah yakin benar pemformatan datanya.
-5. Pada file contoh import diatas sudah disediakan kolom komentar yang menandakan sebuah kolom wajib atau opsional.
-6. Baca kembali keseluruhan teks diatas, kesalahan isian data import **pasti** berakibat fatal
-
-[Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
-___
-# 5. Pertanyaan & Solusi
+# 4. Pertanyaan & Solusi
 Berikut ini adalah daftar pertanyaan yang sering atau akan sering ditanyakan pada masa implementasi SIMRS.dev di Rumah Sakit.
 Mohon baca secara utuh untuk pemahaman menyeluruh tentang cara kerja sistem ini.
 
-## 5.1. Tentang Pendaftaran
+## 4.1. Tentang Pendaftaran
 Q: Kenapa tidak muncul tombol 'Pasien Baru' di menu Pendaftaran?
 
 A: Tombol tambah pasien baru hanya akan muncul setelah petugas pendaftaran melakukan pencarian pasien berdasarkan nama atau No. MR terlebih dahulu. Sistem ini sengaja dirancang demikian untuk membantu mencegah/memperkecil kemungkinan kekeliruan penginputan rekam medis baru untuk pasien yang pernah berobat sebelumnya.
@@ -600,7 +602,7 @@ A: Seorang admin pendaftaran mencari nama pasien tersebut di menu pendaftaran, b
 ***
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
-## 5.2. Tentang Kasir
+## 4.2. Tentang Kasir
 Q: Pada tagihan pembayaran kasir mengapa muncul angka 0 pada harga obat?
 
 A: Sistem hanya bisa menetapkan harga obat yang harus dibayar setelah apoteker mengkonfirmasi penyerahan obat untuk pasien tersebut. Maka pasien mengkonfirmasi kepada apoteker apakah akan lanjut menerima obat atau tidak. Bila dikonfirmasi maka harga akan kembali muncul pada rincian tagihan biaya pada halaman kasir. Sedangkan bila pembayaran dilanjutkan sementara angka harga obat masih 0 maka secara otomatis penyerahan obat dianggap sistem sudah ditolak pasien.
@@ -623,7 +625,7 @@ A: Sistem ini dirancang demikian karena mengikuti praktik umum prosedur kebanyak
 ***
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
-## 5.3. Tentang Rekam Medis
+## 4.3. Tentang Rekam Medis
 Q: Pada menu rekam medis, Rincian Kunjungan pasien tidak dapat dibuka/diisi SOAPnya. Kenapa?
 
 A: Bila pasien tersebut memilih cara bayar umum maka pastikan pasien tersebut telah melunasi biaya pendaftaran poliklinik di menu kasir.
@@ -646,7 +648,7 @@ A: Pada form SOAP dokter, berikan pilihan poliklinik tertentu yang akan dituju p
 ***
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
-## 5.4. Tentang Resep & Farmasi
+## 4.4. Tentang Resep & Farmasi
 Q: Bagaimana bila seorang dokter ingin memberikan obat yang diresepkan untuk pasien inap yang bersumber dari apotik?
 
 A: Pada saat dokter menambahkan observasi dan mengisikan SOAP digitalnya, dokter dapat menginputkan data resep yang nantinya akan dikeluarkan oleh apotik, setelah informasi SOAP disimpan salah satu perawat dapat mengambil obat tersebut di apotik mewakili pasien. Sementara bila pasien mengonsumsi obat yang memang tersedia di instalasi rawat inap, maka butuh catatan fisik untuk ditagihkan kepada pasien tersebut setelah keluar dari rawat inap untuk diinputkan sebagai biaya tambahan oleh petugas kasir.
@@ -709,7 +711,7 @@ A: Pada halaman Apotik terdapat tombol 'Penjualan Bebas'. Dalam form tersebut ap
 ***
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
-## 5.5. Tentang IGD dan Rawat Inap
+## 4.5. Tentang IGD dan Rawat Inap
 Q: Bagaimana cara melayani pasien yang masuk ke IGD melalui sistem?
 
 A: Nama pasien tersebut hanya akan muncul di daftar pasien IGD setelah petugas pendaftaran meregistrasikannya ke layanan IGD. Skenario pertama, perawat atau keluarga yang mewakili pasien meregistrasikan identitas pasien di loket pendaftaran. Skenario kedua (bila pasien tersebut datang sendiri), sementara SOAP dapat ditulis secara manual pada blanko SOAP dan setelah selesai dari IGD pasien pendaftarkan dirinya ke loket pendaftaran untuk melaporkan bahwa sudah mendapatkan pelayanan IGD. Bila pasien ingin dibekali obat, dokter menginputkan daftar obatnya ke dalam form SOAP digital. Bila ada obat/bhp yang terpakai selama masa pelayanan maka silahkan buat catatan tertulis untuk disampaikan ke petugas kasir.
@@ -719,7 +721,7 @@ Q: Pasien yang sedang menginap ingin pindah bed atau pindah kelas, bagaimana?
 A: Sejauh ini sistem belum menyediakan fungsi perpindahan bed. Mungkin akan dipertimbangkan untuk pengembangan kedepannya.
 ***
 
-## 5.6. Tentang User
+## 4.6. Tentang User
 Q: Sistem mencatat bahwa saya (merespon amprah/menyerahkan obat/menjual obat/menerima uang di kasir), tapi saya yakin tidak melakukannya, bagaimana?
 
 A: Jika user tersebut memang jujur, bisa jadi akunnya telah digunakan oleh orang lain tanpa disadari. Penting bagi user untuk senantiasa melindungi akunnya dengan logout saat tidak digunakan dan menjaga kerahasiaan password. Silahkan ganti password secara berkala secara mandiri di menu profil atau meminta bantuan admin manajemen untuk melakukannya.
@@ -739,7 +741,7 @@ A: Sistem ini normalnya tidak mengizinkan seorang user menjalani beberapa perana
 ***
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
-## 5.7. Tentang Sistem
+## 4.7. Tentang Sistem
 Q: Kami ingin mengganti susunan bed pada rawat inap, bagaimana?
 
 A: Minta kepada programmer Rumah Sakit atau developer untuk mengganti isi variabel `beds` pada jile `development/inpatient.js`. Kemudian pada terminal lakukan `npm run bundle` untuk menyiapkan aplikasi versi produksi.
@@ -753,7 +755,7 @@ Q: Kami hanya ingin mengunakan modul pendaftaran dan kasir saja, yang lain tidak
 A: Berarti sistem ini tidak cocok untuk rumah sakit Anda, karena sistem ini dirancang untuk terintegrasi penuh melintasi seluruh modul.
 ***
 
-## 5.8. Tentang Lisensi
+## 4.8. Tentang Lisensi
 Q: Kenapa muncul garis coret pada semua teks di keluaran pdf?
 
 A: Software ini dirancang Open Source untuk tujuan materi pendidikan di perguruan tinggi, sementara untuk Rumah Sakit yang ingin menggunakannya untuk tujuan komersil maka diharapkan untuk mengambil edisi [Enterprise](https://github.com/rikyperdana/simrs/wiki/Enterprise-edition).
@@ -767,10 +769,12 @@ Bila ada pertanyaan yang masih belum terwakili oleh contoh kasus diatas, silahka
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-# 6. Pengujian Sistem
+# 5. Pengembangan & Kustomisasi
+
+## 5.1. Pengujian Sistem
 Ini adalah daftar cara pengujian sistem untuk memastikan seluruh fungsi berjalan dengan benar dan menemukan bug. Laporan dari pengujian ini bisa ditulis langsung pada menu 'Issues' di halaman Github ini. Jika laporan ditulis dalam dokumen terpisah maka harap cantumkan nama pelapor, tanggal laporan, dan daftar bugs yang ditemukan (yang berjalan normal tidak perlu). Perlu diingat, pengujian sistem seperti ini hanya boleh dilakukan pada server testing. Melakukannya pada server production akan berakibat fatal terhadap data yang ada.
 
-## 6.1. Login & Menu
+### 5.1.1. Login & Menu
 - Coba login dengan username/password yang salah : Pastikan tampil notifikasi 'Password salah' dan user tetap di halaman login
 - Jika login berhasil, coba refresh halaman: Pastikan status login tetap terjaga dan tidak hilang
 - Jika login sebagai pendaftaran: Pastikan hanya bisa akses menu Pendaftaran, tidak ada yg lain
@@ -781,7 +785,7 @@ Ini adalah daftar cara pengujian sistem untuk memastikan seluruh fungsi berjalan
 - Jika login sebagai manajemen: Pastikan hanya bisa masuk menu Manajemen > Referensi
 - Klik username pada baris menu atas, masuk halaman profil: Coba update informasi akun dan pastikan berhasil
 
-## 6.2. Pendaftaran
+## 5.1.2. Pendaftaran
 - Coba daftarkan 1 pasien baru: Pastikan halaman Rekam Medis menampilkan informasi yang benar
 - Coba cari salah satu pasien dengan menggunakan nama atau No. MR: Pastikan hasil pencarian tidak ada yang janggal
 - Pada halaman Rekam medis, coba daftarkan ia berobat ke salah satu poliklinik dengan cara bayar Umum
@@ -795,7 +799,7 @@ Ini adalah daftar cara pengujian sistem untuk memastikan seluruh fungsi berjalan
 - Login sebagai admin pendaftaran, cari dan buka salah satu pasien, coba hapus salah satu riwayat rawat
 : Pastikan riwayat yang dihapus tersebut tidak muncul kembali
 
-## 6.3. IGD
+## 5.1.3. IGD
 - Melalui akun pendaftaran coba daftarkan 1 seorang pasien lama ke IGD
 : Pastikan nama pasien tersebut muncul pada daftar dalam menu IGD
 - Login sebagai perawat dan isikan SOAP Perawat pada pasien yang dilayani
@@ -804,7 +808,7 @@ Ini adalah daftar cara pengujian sistem untuk memastikan seluruh fungsi berjalan
 - Login sebagai Kasir dan pastikan seluruh item berbiaya yang digunakan selama layanan IGD tertampil pada rincian tagihan
 - Login sebagai Admin IGD dan coba hapus salah satu riwayat rawat IGD (contoh skenario pasien batal dilayani IGD)
 
-## 6.4. Rawat Jalan
+### 5.1.4. Rawat Jalan
 - Melalui akun pendaftaran coba daftarkan seorang pasien lama ke salah satu Poliklinik
 : Pastikan nama pasien tersebut muncul dalam daftar antrian poli bersangkutan
 - Jika uji coba menggunakan skenario pembayaran Umum:
@@ -816,7 +820,7 @@ Ini adalah daftar cara pengujian sistem untuk memastikan seluruh fungsi berjalan
 - Tes cetak SOAP dan pastikan isi pdfnya mengandung seluruh informasi yang diinputkan/diharapkan
 - Login sebagai Admin Rawat Jalan, buka salah satu pasien, coba hapus 1 riwayat rawat jalan
 
-## 6.5. Rawat Inap
+### 5.1.5. Rawat Inap
 - Login sebagai dokter poliklinik manapun, coba buka 1 pasien yang sedang aktif, isikan SOAP Dokter, pada field 'Keluar'
 pilih 'Inap', simpan : Pastikan nama pasien tersebut tercantum pada daftar admisi menu Rawat Inap
 - Login sebagai perawat/dokter, buka menu Rawat Inap, dari daftar admisi, tunjukan pasien kepada salah satu kamar, simpan
@@ -826,14 +830,14 @@ pilih 'Inap', simpan : Pastikan nama pasien tersebut tercantum pada daftar admis
 : Pastikan seluruh informasi yang diisikan/diharapkan, tersedia pada Rincian Observasi tersebut
 - Coba double-klik 'Pulangkan pasien' untuk menutup akses input observasi baru ke riwayat rawat tersebut
 
-## 6.6. Kasir
+### 5.1.6. Kasir
 - Coba test terima pembayaran untuk skenario Rawat Jalan, IGD, dan Rawat Inap
 - Coba test terima pembayaran yang mengandung tagihan tindakan dan/atau obat
 - Jika fitur openBeta aktif, coba test terima pembayaran yang mengandung tagihan labor & radiologi
 - Coba skenario penambahan 'Biaya lainnya' dan cek rincian biaya setelah penambahan
 - Login sebagai Admin Kasir, coba gunakan menu laporan untuk lihat hasil pdfnya
 
-## 6.7. Apotik
+### 5.1.7. Apotik
 - Klik salah satu baris, coba test cetak 'Salinan Resep', dan test 'Serahkan'
 : Pastikan obat yang tercantum pada pdf salinan resep sama dengan yang tertampil pada modal
 - Coba test 'Batal serah' untuk menghilangkan request dari daftar
@@ -844,7 +848,7 @@ pilih 'Inap', simpan : Pastikan nama pasien tersebut tercantum pada daftar admis
 - Sebagai admin kasir coba cetak laporan penjualan bebas
 : Cek apakah ada informasi pada pdf yang ganjil atau tidak lengkap
 
-## 6.8. Gudang
+### 5.1.8. Gudang
 - Coba test cari salah satu barang, dan update informasinya
 : Pastikan informasi yang muncul pada halaman rincian barang sesuai dengan informasi yang diperbaharui
 - Coba test tambahkan jenis barang
@@ -852,13 +856,13 @@ pilih 'Inap', simpan : Pastikan nama pasien tersebut tercantum pada daftar admis
 - Buka menu amprah, klik pada salah satu baris permintaan barang, input sejumlah angka
 : Pastikan baris permintaan tersebut hilang dan sudah muncul pada riwayat penyerahan barang
 
-## 6.9. Manajemen
+### 5.1.9. Manajemen
 - Coba test buat akun baru dengan peranan dan bidang yang berbeda-beda
 : Pastikan akun tersebut muncul dalam daftar user sistem
 - Coba test update informasi salah satu akun (ganti nama, username, password, bidang, peranan, dll)
 : Pastikan akun tersebut menyimpan informasi yang telah diperbaharui
 
-## 6.10. Laboratorium
+### 5.1.10. Laboratorium
 Menu laboratorium hanya bisa diakses oleh tenaga medis (perawat/dokter)
 - Dari halaman SOAP Dokter, masukkan permintaan jenis laboratorium dari baris dropdown, dan submit
 : Pastikan item laboratorium yang diminta muncul pada menu 'Radiologi'.
@@ -868,7 +872,7 @@ Coba skenario pada 3 jenis layanan (Rawat Jalan, IGD, Rawat Inap)
 - Pada salah satu item request laboratorium berstatus 'Diproses', isikan form hasil, dan submit
 : Pastikan item request laboratorium tersebut tidak muncul lagi pada menu laboratorium
 
-## 6.11. Radiologi
+### 5.1.11. Radiologi
 Menu radiologi hanya bisa diakses oleh tenaga medis (perawat/dokter)
 - Dari halaman SOAP Dokter, masukkan permintaan jenis radiologi dari baris dropdown, dan submit
 : Pastikan item radiologi yang diminta muncul pada menu 'Radiologi'.
@@ -878,17 +882,17 @@ Coba skenario pada 3 jenis layanan (Rawat Jalan, IGD, Rawat Inap)
 - Pada salah satu item request radiologi berstatus 'Diproses', isikan form hasil, dan submit
 : Pastikan item request radiologi tersebut tidak muncul lagi pada menu radiologi
 
-## 6.12. Gizi
+### 5.1.12. Gizi
 Menu gizi hanya bisa diakses oleh petugas instalasi gizi
 - Dari form SOAP Dokter untuk observasi pasien rawat inap, masukkan informasi nutrisi/gizi
 : Pastikan informasi nutrisi/gizi yang diminta muncul pada menu gizi
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-# 7. Struktur Data
+## 5.2. Struktur Data
 Ini adalah contoh dokumen dari setiap collection yang digunakan dalam aplikasi SIMRS.dev ini:
 
-## 7.1. Patients
+### 5.2.1. Patients
 ```
 {
   _id: '2d2qu5r7e0qp52kdcjfbp',
@@ -996,12 +1000,13 @@ Ini adalah contoh dokumen dari setiap collection yang digunakan dalam aplikasi S
 }
 ```
 
-## 7.2. Goods
+### 5.2.2. Goods
 Note: Coming soon
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-# 8. Struktur Kode
+
+## 5.3. Struktur Kode
 Folder project aplikasi ini menggunakan struktur yang sederhana, dengan rincian sebagai berikut:
 - File [`server.js`](https://github.com/rikyperdana/simrs/blob/master/server.js), yang mengandung instruksi bagi server
 - Folder `development` yang mengandung seluruh kode javascript sisi client
@@ -1040,103 +1045,103 @@ Folder `development` terdiri dari beberapa file sebagai berikut:
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-# 9. Galeri Tema
-## Default
+## 5.4. Galeri Tema
+### Default
 ![Screenshot from 2020-09-24 10-49-15](https://user-images.githubusercontent.com/11875540/94099349-f804e600-fe54-11ea-8c51-eae205720b12.png)
 
-## Cerulean
+### Cerulean
 ![Screenshot from 2020-09-24 10-49-24](https://user-images.githubusercontent.com/11875540/94099367-018e4e00-fe55-11ea-88c0-ea3433d03e34.png)
 
-## Cosmo
+### Cosmo
 ![Screenshot from 2020-09-24 10-49-37](https://user-images.githubusercontent.com/11875540/94099373-03581180-fe55-11ea-84c5-47060aa23baa.png)
 
-## Cyborg
+### Cyborg
 ![Screenshot from 2020-09-24 10-49-46](https://user-images.githubusercontent.com/11875540/94099405-166ae180-fe55-11ea-8f0d-0c4c9e71584f.png)
 
-## Darkly
+### Darkly
 ![Screenshot from 2020-09-24 10-49-57](https://user-images.githubusercontent.com/11875540/94099410-18cd3b80-fe55-11ea-99f6-bd8ae25e4a29.png)
 
-## Flatly
+### Flatly
 ![Screenshot from 2020-09-24 10-50-28](https://user-images.githubusercontent.com/11875540/94099413-19fe6880-fe55-11ea-8d36-f3366d34805c.png)
 
-## Journal
+### Journal
 ![Screenshot from 2020-09-24 10-50-46](https://user-images.githubusercontent.com/11875540/94099416-1b2f9580-fe55-11ea-95c5-612e7fc33ac1.png)
 
-## Litera
+### Litera
 ![Screenshot from 2020-09-24 10-51-02](https://user-images.githubusercontent.com/11875540/94099420-1cf95900-fe55-11ea-8010-4504d565a240.png)
 
-## Lumen
+### Lumen
 ![Screenshot from 2020-09-24 10-51-14](https://user-images.githubusercontent.com/11875540/94099421-1e2a8600-fe55-11ea-9468-f59843bc3f7f.png)
 
-## Lux
+### Lux
 ![Screenshot from 2020-09-24 10-51-26](https://user-images.githubusercontent.com/11875540/94099423-1ff44980-fe55-11ea-9cd2-84edbae16818.png)
 
-## Materia
+### Materia
 ![Screenshot from 2020-09-24 10-51-39](https://user-images.githubusercontent.com/11875540/94099426-21257680-fe55-11ea-951f-998cd6a4570d.png)
 
-## Minty
+### Minty
 ![Screenshot from 2020-09-24 10-51-54](https://user-images.githubusercontent.com/11875540/94099431-22ef3a00-fe55-11ea-8720-d26fcf6bdbd6.png)
 
-## Nuclear
+### Nuclear
 ![Screenshot from 2020-09-24 10-52-10](https://user-images.githubusercontent.com/11875540/94099434-24206700-fe55-11ea-9702-8cd80e896b8b.png)
 
-## Pulse
+### Pulse
 ![Screenshot from 2020-09-24 10-52-24](https://user-images.githubusercontent.com/11875540/94099437-25519400-fe55-11ea-80b2-be93100b27c6.png)
 
-## Sandstone
+### Sandstone
 ![Screenshot from 2020-09-24 10-52-46](https://user-images.githubusercontent.com/11875540/94099445-271b5780-fe55-11ea-8da1-1dd8cb35bdb6.png)
 
-## Simplex
+### Simplex
 ![Screenshot from 2020-09-24 10-53-04](https://user-images.githubusercontent.com/11875540/94099451-28e51b00-fe55-11ea-8f78-c8aa59b0910b.png)
 
-## Slate
+### Slate
 ![Screenshot from 2020-09-24 10-53-24](https://user-images.githubusercontent.com/11875540/94099452-2aaede80-fe55-11ea-8a7b-768e51bba23e.png)
 
-## Solar
+### Solar
 ![Screenshot from 2020-09-24 10-55-05](https://user-images.githubusercontent.com/11875540/94099455-2be00b80-fe55-11ea-953f-74e6baf0a946.png)
 
-## Spacelab
+### Spacelab
 ![Screenshot from 2020-09-24 10-55-17](https://user-images.githubusercontent.com/11875540/94099458-2d113880-fe55-11ea-8d86-72850b3ef8dc.png)
 
-## Superhero
+### Superhero
 ![Screenshot from 2020-09-24 11-06-30](https://user-images.githubusercontent.com/11875540/94099836-14ede900-fe56-11ea-8423-2365542cf5cb.png)
 
-## United
+### United
 ![Screenshot from 2020-09-24 10-55-44](https://user-images.githubusercontent.com/11875540/94099467-34d0dd00-fe55-11ea-8ec2-f3c3d6c04030.png)
 
-## Yeti
+### Yeti
 ![Screenshot from 2020-09-24 10-56-02](https://user-images.githubusercontent.com/11875540/94099475-37cbcd80-fe55-11ea-90b0-a82da7c45834.png)
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-# 10. RedisDB
+## 5.5. RedisDB
 ![redislab](https://user-images.githubusercontent.com/11875540/101122064-33294f80-3624-11eb-9728-95aba3d8a9ae.png)
 Sejak Nov 2020, aplikasi ini sudah diperbaharui untuk mendukung RedisDB sebagai alternatif bagi MongoDB.
 
-## 10.1. Pra-Instalasi:
+### 5.5.1. Pra-Instalasi:
 1. Paham tentang konsep dan cara kerja RedisDB
 2. Install RedisDB pada OS [Linux](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-redis-on-ubuntu-18-04) atau [Windows](https://github.com/dmajkic/redis/downloads)
 4. Buka terminal atau command prompt dan perintahkan `redis-cli`
 5. Masukkan contoh data baru dengan perintah `rpush contoh satu`
 6. Pastikan data sudah masuk dengan perintah `lrange contoh 0 -1`
 
-## 10.2. Menjalankan SIMRS.dev dengan RedisDB:
+### 5.5.2. Menjalankan SIMRS.dev dengan RedisDB:
 1. Buka terminal / commandprompt pada folder project dan perintahkan `node redisServer.js`
 
-## 10.3. Komentar tentang SIMRS.dev + RedisDB:
+### 5.5.3. Komentar tentang SIMRS.dev + RedisDB:
 RedisDB adalah jenis database yang relatif baru dan sama sekali berbeda dengan SQL bahkan MongoDB, walau demikian ia tetap termasuk dalam golongan No-SQL. RedisDB menjadikan RAM sebagai penyimpanan utama database sehingga lebih cepat karena lebih dekat dengan prosesor, dan untuk persistensi data RedisDB melakukan backup setiap 2 detik ke harddisk. Dalam kasus SIMRS.dev ini developer telah menguji bahwa RedisDB dapat berjalan dengan baik untuk mendukung operasionalisasi data pasien, barang, dan lainnya.
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 
-# 11. Integrasi BPJS
+## 5.6. Integrasi BPJS
 ![vclaim](https://user-images.githubusercontent.com/11875540/101150783-4c95c000-3653-11eb-900d-1459ca79db63.png)
 Ini adalah aplikasi pendukung SIMRS.dev yang khusus untuk tujuan bridging ke server BPJS. Sengaja dibuat terpisah agar perubahan pada satu aplikasi tidak mengubah yang lain. Sebelum menggunakan atau mengubah kode pada aplikasi ini, harap pahami terlebih dahulu cara kerja aplikasi SIMRS.dev
 
 ![wsbpjs](https://user-images.githubusercontent.com/11875540/101150692-2e2fc480-3653-11eb-8275-1d1211807712.png)
 Keterangan: Gambar diatas menunjukkan tampilan aplikasi bridging manual yang dapat mengkomunikasikan data antara SIMRS.dev ini dengan Web Service dari BPJS Kesehatan seperti VClaim, FKRTL Online, dan lainnya. Khusus untuk update data pasien rawat inap sudah otomatis oleh sistem, tidak perlu manual
 
-## 11.1. Ragam Bridging
+### 5.6.1. Ragam Bridging
 - Antrian online FKRTL (`fkrtl.js`, `tindakan.js`, `kodepoli.js`)
 - Rawat Inap Terintegrasi (`kamar.js`, `public/app.js`)
 
@@ -1146,7 +1151,7 @@ Susunan bed yang digunakan oleh aplikasi bridging ini mengikuti susunan bed yang
 
 Lakukan penyesuaian tarif tindakan di `tindakan.js` sesuai dengan tarif rumah sakit sendiri. Pastikan gunakan array yang sama dengan yg dipakai di SIMRS.dev-nya.
 
-## 11.2. Cara Instalasi
+### 5.6.2. Cara Instalasi
 ```
 git clone https://github.com/rikyperdana/wsbpjs bpjsKami
 cd bpjsKami
@@ -1170,7 +1175,7 @@ stage=development  // ganti ke 'production' untuk pindah ke mode produksi
 
 Untuk menjalankannya, perintahkan `node index.js` dan buka http://localhost:3100
 
-## 11.3. Cara mengisi daftar tindakan
+### 5.6.3. Cara mengisi daftar tindakan
 Ctrl-Shift-J pada aplikasi Simrs, masukkan perintah ini:
 ```
   db.references.toArray(array => console.log(
@@ -1182,4 +1187,4 @@ Salin secara utuh ke `var tindakan = [paste disini]` dalam file `tindakan.js`
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
-# 12. Penutup
+# 6. Penutup
