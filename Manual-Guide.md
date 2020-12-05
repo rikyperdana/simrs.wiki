@@ -89,7 +89,22 @@ manajemen informasi rumah sakit.
 Semoga bermanfaat. Bismillah.
 
 ## 1.3. Tentang Penulis
-Coming soon
+Penulis bernama Riky Perdana, digelari S.E., M.M. setelah lulus dari Universitas Riau dalam jenjang 
+Strata 1 dan Strata 2 di bidang ilmu Manajemen. Kini aktif sebagai dosen Program Studi Manajemen di 
+Fakultas Ekonomi Universitas Muhammadiyah Riau. Saat tulisan ini ditulis, penulis sedang menempuh 
+pendidikan lanjutan di program Doktoral bidang Ilmu Manajemen di Universitas Padjadjaran, Bandung. 
+Penulis yang mulai mengajar sejak akhir 2018 secara aktif belajar dan mengajar di bidang Manajemen 
+Operasi, dan sektor yang menjadi minat akademik penulis adalah industri pelayanan kesehatan. Sebelum 
+mengajar, penulis telah sempat menjadi konsultan sistem informasi untuk organisasi pemerintah dan swasta. 
+Meski penulis tidak memiliki latar belakang akademik bidang ilmu komputer, penulis memiliki minat yang 
+hampir tanpa batas terhadap teknologi informasi. Pemrograman hanyalah media ekspresi penulis untuk 
+memberikan solusi terhadap masalah yang selama ini diamati. Sebagaimana yang terlihat, penulis tidak 
+menonjol dalam bidang prestasi, melainkan sebuah niatan untuk memberi manfaat melalui karya berupa Sistem 
+Informasi Rumah sakit yang dikembangkan sendirian. Penulis tidak mengharapkan imbalan dari karya yang 
+dipublikasikan secara Open Source ini melainkan doa agar senantiasa sehat dan khusnul khotimah.
+
+Wassalam.
+
 
 # 2. Instalasi Sistem
 
@@ -1221,3 +1236,11 @@ Salin secara utuh ke `var tindakan = [paste disini]` dalam file `tindakan.js`
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 # 6. Penutup
+Demikianlah buku petunjuk teknis yang diberi judul Sistem Informasi Manajemen Rumah Sakit Berbasis Open 
+Source: Sebuah Manual Guide penulis susun untuk dapat memandu seluruh pihak yang ingin memanfaatkan 
+software ini untuk kebutuhan operasional rumah sakit ataupun pendidikan komputer dan manajemen. Kesalahan 
+dalam penulisan tidak bersifat disengaja dan sepenuhnya kelalaian penulis, maka bila ditemukan 
+kejanggalan atau hal lainnya silahkan sampaikan kritik/saran pembaca kepada penulis melalui alamat email 
+rikyperdana@umri.ac.id
+
+Semoga bermanfaat. Bismillah.
