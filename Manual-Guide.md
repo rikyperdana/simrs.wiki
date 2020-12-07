@@ -16,6 +16,8 @@ Selamat mencoba.
   - [1.1. Daftar Isi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
   - [1.2. Latar Belakang](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#12-latar-belakang)
   - [1.3. Tentang Penulis](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#13-tentang-penulis)
+  - [1.4. Lisensi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#14-lisensi)
+  - [1.5. Disclaimer](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#15-disclaimer)
 - [2. Instalasi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#2-instalasi-sistem)
   - [2.1. Pilihan Teknologi](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#21-pilihan-teknologi)
   - [2.2. Persiapan Pra-install](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#22-persiapan-pra-install)
@@ -105,6 +107,24 @@ dipublikasikan secara Open Source ini melainkan doa agar senantiasa sehat dan kh
 
 Wassalam.
 
+## 1.4. Lisensi
+Aplikasi SIMRS.dev ini dirancang terbuka untuk umum. Boleh digunakan secara bebas untuk tujuan edukasi perguruan tinggi.
+Harus mendapatkan izin hak guna komersil/produksi bagi Rumah Sakit yang ingin menggunakan.
+Pengurusan izin hak guna dapat direquest ke Prog. Studi Manajemen, FEB, Universitas Muhammadiyah Riau.
+Kampus Utama. Jalan Tuanku Tambusai, Kota Pekanbaru, Provinsi Riau. Surel: umri@umri.ac.id.
+Aplikasi ini telah dilindungi Hak Cipta yang terdaftar di Kemenkumham sejak Feb 2019.
+
+Setiap clone dari aplikasi ini tercatat pada server pengelola, harap bekerjasama.
+Kode unik registrasi hak cipta: EC00201930994.
+Lampiran [Hak Cipta](https://drive.google.com/file/d/1WvzHdWEZrsszxUD1txK-30fEtaVax8g0/view?usp=sharing)
+
+## 1.5. Disclaimer
+Penulis / Pengembang tidak bertanggungjawab atas beberapa hal berikut:
+- Dengan menggunakan software ini maka pengguna menyetujui ketentuan penggunaan sebagaimana yang dinyatakan pada video panduan maupun yang tertulis pada halaman ini.
+- Menggunakan software ini tidak sesuai dengan panduan merupakan tanggungjawab dari masing-masing pengguna.
+- Penyalahgunaan sistem ini baik secara sengaja maupun tidak sengaja merupakan tanggungjawab dari pengguna.
+- Seluruh data yang diinput oleh user ke database melalui software ini merupakan tanggungjawab masing-masing pengguna.
+Catatan: Ketentuan ini dapat diubah sewaktu-waktu baik dengan atau tanpa pemberitahuan terlebih dahulu kepada pengguna.
 
 # 2. Instalasi Sistem
 
