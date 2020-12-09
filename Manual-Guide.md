@@ -1,4 +1,6 @@
 Scroll ke bawah >>>
+
+Atau langsung Ctrl-P untuk dapatkan versi PDF-nya
 <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br 
 /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
@@ -1344,3 +1346,5 @@ kejanggalan atau hal lainnya silahkan sampaikan kritik/saran pembaca kepada penu
 rikyperdana@umri.ac.id
 
 Semoga bermanfaat. Bismillah.
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br 
+/><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
