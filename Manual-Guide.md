@@ -128,6 +128,7 @@ Penulis / Pengembang tidak bertanggungjawab atas beberapa hal berikut:
 - Menggunakan software ini tidak sesuai dengan panduan merupakan tanggungjawab dari masing-masing pengguna.
 - Penyalahgunaan sistem ini baik secara sengaja maupun tidak sengaja merupakan tanggungjawab dari pengguna.
 - Seluruh data yang diinput oleh user ke database melalui software ini merupakan tanggungjawab masing-masing pengguna.
+
 Catatan: Ketentuan ini dapat diubah sewaktu-waktu baik dengan atau tanpa pemberitahuan terlebih dahulu kepada pengguna.
 
 # 2. Instalasi Sistem
@@ -406,8 +407,8 @@ Tahapan penanganan pasien IGD pada sistem:
 6. Perawat/Dokter klik tombol 'SOAP ...' untuk membuka form SOAP
 7. Perawat/Dokter mengisikan informasi medis sebagaimana yang disediakan pada form
 8. Bila telah yakin dengan informasi yang diisikan maka klik tombol 'Simpan'
-Catatan: Nama pasien akan hilang dari daftar antrian IGD setelah dokter mengisikan SOAP (walaupun perawat belum 
-ikut mengisi)
+
+Catatan: Nama pasien akan hilang dari daftar antrian IGD setelah dokter mengisikan SOAP (walaupun perawat belum ikut mengisi)
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
@@ -520,6 +521,7 @@ Tahapan penambahan batch baru:
 4. User klik tombol 'Tambah Batch' untuk menampilkan form seperti yang terlihat pada gambar diatas.
 5. User mengisikan informasi secara lengkap dimana yang ditandai bintang merah adalah wajib sementara selebihnya opsional meski lebih baik tetap diisi. Untuk diperhatikan, angka yang harus dimasukkan ke dalam kolom 'Stok Gudang' adalah unit terkecil dari barang tersebut seperti butir, tablet, atau piece, bukan 2 kotak atau 1 kardus.
 6. Bila telah yakin dengan seluruh data yang diisikan, maka silahkan klik tombol 'Simpan'.
+
 Catatan: Setelah data batch diinputkan maka jumlah barang tersebut tidak bisa diubah oleh siapapun kecuali logika sistem sendiri seperti mutasi barang atau penyerahan obat. Bila terjadi kesalahan dalam pengisian silahkan minta bantuan admin untuk menghapus data batch yang salah tersebut, dimana tombol hapus batch hanya akan terlihat oleh admin storage/gudang farmasi.
 
 ![rincian-batch](https://user-images.githubusercontent.com/11875540/100593504-0d9dfc80-332b-11eb-8fa2-a7810b1df7f7.png)
@@ -569,6 +571,7 @@ Tahapan penyerahan obat oleh petugas apotik kepada pasien:
 3. Perhatikan pada tabel bagian tengah terdapat nama obat berikut kode batch dan jumlah yang harus diserahkan. Setiap baris merupakan perhitungan otomatis oleh sistem berdasarkan siklus FEFO (First Expired First Out).
 4. Tersedia tombol 'Cetak salinan resep' untuk mengeluarkan file pdf yang bisa dicetak dan berisi salinan untuk apoteker dan salinan resep untuk pasien.
 5. Bila obat besera salinan resep sudah diserahkan dan diterima oleh pasien, klik tombol 'Serahkan'.
+
 Catatan: Bila pasien mengkonfirmasi untuk menolak pemberian obat oleh apotik, atau tidak hadir ke apotik setelah beberapa kali panggilan maka dapat gunakan tombol 'Batal Serah' untuk membatalkan penyerahan obat dan menghilangkannya dari daftar antrian.
 
 ![apotik-sales](https://user-images.githubusercontent.com/11875540/100593520-11ca1a00-332b-11eb-8d4d-409356bbb08b.png)
