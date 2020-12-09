@@ -1156,10 +1156,10 @@ ___
 ## 5.3. Struktur Kode
 Folder project aplikasi ini menggunakan struktur yang sederhana, dengan rincian sebagai berikut:
 - File [`server.js`](https://github.com/rikyperdana/simrs/blob/master/server.js), yang mengandung instruksi bagi server
-- Folder `development` yang mengandung seluruh kode javascript sisi client
-- Folder `production` yang mengandung hasil bundle seluruh javascript sisi client
+- Folder [`development`](https://github.com/rikyperdana/simrs/blob/master/development) yang mengandung seluruh kode javascript sisi client
+- Folder [`production`](https://github.com/rikyperdana/simrs/blob/master/production) yang mengandung hasil bundle seluruh javascript sisi client
 - File `.env` yang mengandung kredensial khusus yang hanya dapat diakses oleh sisi server
-- File `package.json` yang mengandung daftar dependensi yang dibutuhkan oleh sisi server
+- File [`package.json`](https://github.com/rikyperdana/simrs/blob/master/package.json) yang mengandung daftar dependensi yang dibutuhkan oleh sisi server
 
 Folder `development` terdiri dari beberapa file sebagai berikut:
 - [`app.js`](https://github.com/rikyperdana/simrs/blob/master/development/app.js), seluruh kode yang berkaitan dengan halaman login, dashboard, dan fungsi sinkronisasi client ke server
@@ -1283,7 +1283,8 @@ ___
 
 ## 5.6. Integrasi BPJS
 ![vclaim](https://user-images.githubusercontent.com/11875540/101150783-4c95c000-3653-11eb-900d-1459ca79db63.png)
-Ini adalah aplikasi pendukung SIMRS.dev yang khusus untuk tujuan bridging ke server BPJS. Sengaja dibuat terpisah agar perubahan pada satu aplikasi tidak mengubah yang lain. Sebelum menggunakan atau mengubah kode pada aplikasi ini, harap pahami terlebih dahulu cara kerja aplikasi SIMRS.dev
+
+[SIMRS.dev BPJS Bridge](https://github.com/rikyperdana/wsbpjs) adalah aplikasi pendukung SIMRS.dev yang khusus untuk tujuan bridging ke server BPJS. Sengaja dibuat terpisah agar perubahan pada satu aplikasi tidak mengubah yang lain. Sebelum menggunakan atau mengubah kode pada aplikasi ini, harap pahami terlebih dahulu cara kerja aplikasi SIMRS.dev
 
 ![wsbpjs](https://user-images.githubusercontent.com/11875540/101150692-2e2fc480-3653-11eb-8275-1d1211807712.png)
 Keterangan: Gambar diatas menunjukkan tampilan aplikasi bridging manual yang dapat mengkomunikasikan data antara SIMRS.dev ini dengan Web Service dari BPJS Kesehatan seperti VClaim, FKRTL Online, dan lainnya. Khusus untuk update data pasien rawat inap sudah otomatis oleh sistem, tidak perlu manual
