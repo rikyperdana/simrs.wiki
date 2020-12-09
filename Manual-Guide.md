@@ -958,7 +958,7 @@ Menu gizi hanya bisa diakses oleh petugas instalasi gizi
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 ## 5.2. Struktur Data
-Ini adalah contoh dokumen dari setiap collection yang digunakan dalam aplikasi SIMRS.dev ini:
+Ini adalah contoh dokumen/objek dari setiap collection yang digunakan dalam aplikasi SIMRS.dev ini:
 
 ### 5.2.1. Patients
 ```
@@ -966,40 +966,40 @@ Ini adalah contoh dokumen dari setiap collection yang digunakan dalam aplikasi S
   _id: '2d2qu5r7e0qp52kdcjfbp',
   updated: 1590416308426
   identitas: {
-    no_mr: 123456
-    no_antrian: 'A1',
-    alias: 1, 
-    nama_lengkap: 'Riky Perdana',
-    ktp: 1471071611890001,
-    bpjs: 123456789987651,
-    tanggal_lahir: 627152400000,
-    tempat_lahir: 'Pekanbaru',
-    kelamin: 1,
-    agama: 1,
-    nikah: 1,
-    pendidikan: 1,
-    darah: 1,
-    pekerjaan: 1,
-    tempat_tinggal: 'Jln. Tamansari No. 1A',
-    kontak: 8117696000,
+    no_mr: 123456 // murni angka
+    no_antrian: 'A1', // sesuai yang tertera pada tiket antrian
+    alias: 1, // lihat referensi pada file selects.js
+    nama_lengkap: 'Riky Perdana', // sesuai KTP
+    ktp: 1471071611890001, // sesuai KTP
+    bpjs: 123456789987651, // sesuai kartu BPJS Kesehatan
+    tanggal_lahir: 627152400000, // format timestamp
+    tempat_lahir: 'Pekanbaru', // cukup nama kota saja
+    kelamin: 1, // lihat referensi pada file selects.js
+    agama: 1, // lihat referensi pada file selects.js
+    nikah: 1, // lihat referensi pada file selects.js
+    pendidikan: 1, // lihat referensi pada file selects.js
+    darah: 1, // lihat referensi pada file selects.js
+    pekerjaan: 1, // lihat referensi pada file selects.js
+    tempat_tinggal: 'Jln. Tamansari No. 1A', // sesuai KTP
+    kontak: 8117696000, // angka saja
     keluarga: {
-      ayah: 'Benjamin Syuaib',
-      ibu: 'Titik Puspa',
-      pasangan: 'Pevita Pearce'
+      ayah: 'Benjamin Syuaib', // opsional
+      ibu: 'Titik Puspa', // opsional
+      pasangan: 'Pevita Pearce' // opsional
     },
-    petugas: '0njzol9ih4ms42t9tvq4w',
-    tanggal_input: 1597229732739
+    petugas: '0njzol9ih4ms42t9tvq4w', // kode unik
+    tanggal_input: 1597229732739 // format timestamp
   },
   rawatJalan: [
     {
-      idrawat: '9x8s3j6p8y898vibnm3c6q',
-      tanggal: 1597229732742,
-      no_antrian: 'P1',
-      cara_bayar: 1,
-      no_sep: 1,
-      klinik: 1,
-      rujukan: 2,
-      sumber_rujukan: 'RSUD Arifin Achmad',
+      idrawat: '9x8s3j6p8y898vibnm3c6q', // kode unik
+      tanggal: 1597229732742, // format timestamp
+      no_antrian: 'P1', // sesuai tertera di tiket antrian
+      cara_bayar: 1, // lihat referensi pada file selects.js
+      no_sep: 184723497952854798, // sesuai kartu BPJS Kesehatan
+      klinik: 1, // lihat referensi pada file selects.js
+      rujukan: 2, // lihat referensi pada file selects.js
+      sumber_rujukan: 'RSUD Arifin Achmad', // nama RS perujuk
       penanggungjawab: 'Sendiri',
       soapPerawat: {
         anamnesa: 'batuk kering tidak berdahak',
@@ -1015,7 +1015,7 @@ Ini adalah contoh dokumen dari setiap collection yang digunakan dalam aplikasi S
           berat: 68,
           lila: 0
         },
-        tracer: 'R/12',
+        tracer: 'R/12', // kode berkas fisik SOAP perawat
         perawat: 'dy7mh8wlnkbnbfro8kl40n'
       },
       soapDokter: {
@@ -1023,53 +1023,131 @@ Ini adalah contoh dokumen dari setiap collection yang digunakan dalam aplikasi S
         diagnosa: [
           {
             text: 'infeksi tenggorokan',
-            code: 'F11'
+            code: 'F11' // hasil kodifikasi ICD10
           },
         ],
         tindakan: [
           {
-            idtindakan: 'mldv8bva5rsfln38tour3i',
-            jadwal: 0,
-            code: ''
+            idtindakan: 'mldv8bva5rsfln38tour3i', // kode unik
+            jadwal: 1607491441100, // format timestamp
+            code: 'R12' // hasil kodifikasi ICD9CM
           }
         ],
         bhp: [
           {
-            idbarang: '',
-            jumlah: 0
+            idbarang: '03ecb07zbi27ia1kse0b2t', // kode unik
+            jumlah: 3, // jumlah bhp terpakai saat rawatan
           }
         ],
         obat: [
           {
-            idbarang: '',
-            jumlah: 0,
-            puyer: '',
+            idbarang: 'cgws68i0pxuufywg0ykjr', // kode unik
+            jumlah: 10,
+            puyer: 0, // kode unik puyer
             aturan: {
-              kali: 0,
-              dosis: ''
+              kali: 3,
+              dosis: 1
             }
           }
         ],
-        planning: '',
-        rujuk: 1,
-        keluar: 1,
-        tracer: '',
-        spm: 0,
-        dokter: '',
-        tanggal: 0
+        planning: 'konsul kembali minggu depan',
+        rujuk: 1, // lihat referensi pada file selects.js
+        keluar: 1, // lihat referensi pada file selects.js
+        tracer: 'FRM2834', // kode berkas fisik SOAP dokter
+        spm: 3735880, // selisih timestamp dalam milidetik
+        dokter: '1hkggb5e0s47c3cnvf5g9l', // kode unik dokter
+        tanggal: 1607446800000 // format timestamp
       },
       pembatalan: [
-        'obat'
+        'obat' // item yang dibatalkan
       ]
     }
   ],
-  emergency: [],
-  rawatInap: []
+  emergency: [
+    {
+      // secara umum sama dengan SOAP pada objek rawat jalan
+      // perbedaannya adalah pada tidak adanya pilihan klinik
+    }
+  ]
+  rawatInap: [
+    {
+      idinap: '410943mhyc6ijijr5dsod', // kode unik
+      idrawat: '410943mhyc6ijijr5dsod', // kode unik riwayat rawat jalan
+      tanggal_masuk: 1597826342338, // format timestamp
+      cara_bayar: 1, // lihat referensi pada file selects.js
+      dokter: 'f5u3anfrr2p26ldyfp4g18', // kode unik dokter
+      bed: { // pilihan kamar tempat pasien diinapkan
+        kelas: 'mawar',
+        kamar: 'kl2',
+        nomor: 1
+      },
+      observasi: [
+        {
+          // secara umum sama dengan objek SOAP pada rawat jalan
+          // perbedaannya adalah pada kolom isian planning dan gizi
+        }
+      ],
+      keluar: 1604967947836 // format timestamp
+    }
+  ]
 }
 ```
 
 ### 5.2.2. Goods
-Note: Coming soon
+{
+  _id: '03ecb07zbi27ia1kse0b2t', // kode unik
+  updated: 1604050193182, // format timestamp
+  nama: 'Ephedrin Inj', // nama generik obat/bhp
+  kandungan: 'Ephedrine HCL 50mg', // kandungan kimiawinya
+  jenis: 1, // lihat referensi pada file selects.js
+  satuan: 3, // lihat referensi pada file selects.js
+  stok_minimum: {
+    gudang: 500, // batas minimal gudang sebelum diperingatkan
+    apotik: 150  // batas minimal apotik sebelum diperingatkan
+  },
+  kriteria: {
+    fornas: 1, // termasuk formularium nasional?
+    narkotika: 0, // termasuk narkotika?
+    psikotropika: 0, // termasuk psikotropika?
+    antibiotik: 1 // termasuk antibiotik?
+  },
+  batch: [
+    {
+      idbatch: 'aluqhhn90qp9niuma9bwz8',
+      harga: {
+        beli: 15600, // rupiah satuan terkecil
+        jual: 23000  // rupiah satuan terkecil
+      },
+      masuk: 1591833600000, // format timestamp
+      kadaluarsa: 1651276800000, // format timestamp
+      merek: 'ETHICA INDUSTRI PHARMA', // bila ada
+      no_batch: '97MD0096', // pasti ada dan belum tentu unik
+      petugas: 'st3y79zg5nkv9slfi5on0s', // kode unik petugas
+      stok: {
+        gudang: 160, // jumlah barang di gudang farmasi
+        apotik: 20   // jumlah barnag di apotik
+      },
+      sumber: {
+        supplier: 'PT ANUGERAH PHARMINDO LESTARI', // nama PBF
+        no_spk: 'PD/05/V/2018', // nomor kontrak
+        anggaran: 1 // lihat referensi pada file selects.js
+      },
+      amprah: [
+        {
+          idamprah: 'yvqh4pfr9faaz4c72izaj6', // kode unik amprah
+          peminta: 'wd8f7p1r2lo3yw4zl1k3wg',  // kode unik user
+          ruangan: 4, // lihat referensi pada file selects.js
+          diminta: 10, // jumlah unit terkecil diminta
+          tanggal_minta: 1603697343817, // format timestamp
+          penyerah: 'st3y79zg5nkv9slfi5on0s', // kode unik user
+          diserah: 10, // jumlah unit terkecil diserahkan
+          tanggal_serah: 1603697506096, // format timestamp
+        }
+      ],
+    }
+  ],
+  petugas: 'st3y79zg5nkv9slfi5on0s' // kode unik user
+}
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
