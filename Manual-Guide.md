@@ -102,10 +102,12 @@ Operasi, dan sektor yang menjadi minat akademik penulis adalah industri pelayana
 mengajar, penulis telah sempat menjadi konsultan sistem informasi untuk organisasi pemerintah dan swasta. 
 Meski penulis tidak memiliki latar belakang akademik bidang ilmu komputer, penulis memiliki minat yang 
 hampir tanpa batas terhadap teknologi informasi. Pemrograman hanyalah media ekspresi penulis untuk 
-memberikan solusi terhadap masalah yang selama ini diamati. Sebagaimana yang terlihat, penulis tidak 
-menonjol dalam bidang prestasi, melainkan sebuah niatan untuk memberi manfaat melalui karya berupa Sistem 
-Informasi Rumah sakit yang dikembangkan sendirian. Penulis tidak mengharapkan imbalan dari karya yang 
-dipublikasikan secara Open Source ini melainkan doa agar senantiasa sehat dan khusnul khotimah.
+memberikan solusi terhadap masalah yang selama ini diamati.
+
+Sebagaimana yang terlihat, penulis tidak menonjol dalam bidang prestasi, melainkan hanya sebuah niatan
+untuk memberi manfaat melalui karya berupa Sistem Informasi Rumah sakit yang dikembangkan sendirian.
+Penulis tidak mengharapkan imbalan dari karya yang dipublikasikan secara Open Source ini melainkan doa
+agar senantiasa sehat dan khusnul khotimah.
 
 Wassalam.
 
