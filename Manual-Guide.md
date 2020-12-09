@@ -1094,6 +1094,7 @@ Ini adalah contoh dokumen/objek dari setiap collection yang digunakan dalam apli
 ```
 
 ### 5.2.2. Goods
+```
 {
   _id: '03ecb07zbi27ia1kse0b2t', // kode unik
   updated: 1604050193182, // format timestamp
@@ -1148,7 +1149,7 @@ Ini adalah contoh dokumen/objek dari setiap collection yang digunakan dalam apli
   ],
   petugas: 'st3y79zg5nkv9slfi5on0s' // kode unik user
 }
-
+```
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
 
