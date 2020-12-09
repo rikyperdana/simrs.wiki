@@ -147,24 +147,25 @@ Sistem ini dibangun dengan menggunakan spesifikasi sebagai berikut:
 
 ![javascript](https://user-images.githubusercontent.com/11875540/100571416-a7eb4980-3305-11eb-9439-74f5dc059571.png)
 Pertimbangan awal dalam mengembangkan aplikasi ini dengan menggunakan bahasa JavaScript adalah karena beberapa faktor sebagai berikut:
-- Bahasa JavaScript (selanjutnya disingkat JS) adalah bahasa scripting/pemrograman yang relatif mudah dipelajari bagi kebanyakan programmer pemula di Indonesia
-- JS bersifat multi-paradigm yang mengizinkan programmernya untuk memilih salah satu atau menggunakan beberapa sekaligus paradigma seperti imperative, prosedural, object oriented, hingga fungsional. Dalam pengembangan sistem ini, developer memilih untuk menggunakan paradigma fungsional secara murni karena kesederhanaannya dalam menyelesaikan masalah dan membuat keseluruhan source code menjadi lebih singkat.
+- Bahasa JavaScript (selanjutnya disingkat JS) adalah bahasa scripting/pemrograman yang relatif mudah dipelajari bagi kebanyakan programmer pemula di Indonesia.
+- JS bersifat multi-paradigm yang mengizinkan programmernya untuk memilih salah satu atau menggunakan beberapa paradigma sekaligus seperti imperative, prosedural, object 
+oriented, hingga fungsional. Dalam pengembangan sistem ini, developer memilih untuk menggunakan paradigma fungsional secara murni karena kesederhanaannya dalam menyelesaikan masalah dan membuat keseluruhan source code menjadi lebih singkat.
 - JS tersedia pada seluruh browser yang digunakan oleh user seperti Chrome, Firefox, Edge, Opera, hingga Internet Explorer. Interoperabilitas bahasa lintas platform ini mengizinkan aplikasi untuk dikembangkan dan digunakan secara inklusif.
 - JS mengizinkan developer untuk mengalihkan seluruh logika bisnis pada sisi browser sementara sisi server hanya menangani input/output data ke database. Dengan ini dapat dipastikan bahwa setiap interaksi user dengan sistem secara penuh akan dikerjakan oleh JS sisi browser dan secara drastis mengurangi beban pemrosesan server.
 - Melalui NodeJS engine, JS dapat digunakan pada sisi server sebaik performanya pada sisi browser. Ditambah dengan lingkungan NodeJS yang unik dimana tersedia repositori global seperti NPM (Node Package Manager) yang mempermudah programmer JS untuk dapat mencari dan menggunakan librari-librari yang dibutuhkan untuk pengembangan software sisi server.
 
 ![mongodb](https://user-images.githubusercontent.com/11875540/100571178-14b21400-3305-11eb-8328-c8a156b0a49b.png)
-Pertimbangan developer dalam memilih MongoDB sebagai pilihan sistem basis data untuk Manajemen Informasi Rumah sakit dipaparkan sebagai berkut:
+Pertimbangan developer dalam memilih MongoDB sebagai pilihan sistem basis data untuk Manajemen Informasi Rumah sakit dipaparkan sebagai berikut:
 - Berdasarkan penelitian yang ditaja oleh developer tentang topologi informasi rekam medis, ditemukan bahwa pada kondisi alamiahnya informasi rekam medis tersusun secara hierarkis dimulai dari informasi umum pasien hingga informasi rinci seperti obat dan sebagainya.
 - MongoDB mengizinkan developer untuk menyusun relasi entitas yang tidak tergantung pada tabel, melainkan dalam 
-wujud struktur data hierarkis, yang nanti akan dijelaskan lebih lanjut pada bab Struktur Data.
-- Dengan struktur data yang hierarkis, seluruh informasi yang berkaitan dengan rekam medis elektronik dan sumber daya rumah sakit dapat disusun dalam 2 collections saja. Hal ini berbeda dengan SIMRS pada umumnya yang dapat melibatkan ratusan tabel untuk kebutuhan penyimpanan datanya.
+wujud struktur data hierarkis, yang nanti akan dijelaskan lebih lanjut pada sub-bab Struktur Data.
+- Dengan struktur data yang hierarkis, seluruh informasi yang berkaitan dengan rekam medis elektronik dan sumber daya rumah sakit dapat disusun dalam 5 collections saja. Hal ini berbeda dengan SIMRS pada umumnya yang dapat melibatkan ratusan tabel untuk kebutuhan penyimpanan datanya.
 - MongoDB sebagaimana database profesional lainnya, sudah Enterprise ready. Sehingga keamanan, konsistensi, dan syarat penting lainnya dipastikan sudah terpenuhi.
 - MongoDB memiliki sistem query yang sama sekali berbeda dengan database SQL (Structured Query Language), sehingga tidak memungkinkan bagi hacker untuk menyisipkan SQL injection yang dapat membahayakan sistem.
-- Sebagai alternatif dari MongoDB, maka sistem ini juga mengizinkan penggunaan RedisDB sebagai basis data. Walaupun sama-sama tergolong keluarga No-SQL, RedisDB memiliki arsitektur yang sama sekali berbeda dengan MongoDB. Walau demikian, developer berhasil menciptakan konektor database yang dapat digunakan oleh programmer/admin untuk memilih salah satu atau keduanya sekaligus. Silahkan ikuti panduan khusus RedisDB untuk pemahaman lebih lanjut.
+- Sebagai alternatif dari MongoDB, maka sistem ini juga mengizinkan penggunaan RedisDB sebagai basis data. Walaupun sama-sama tergolong keluarga No-SQL, RedisDB memiliki arsitektur yang sama sekali berbeda dengan MongoDB. Walau demikian, developer berhasil menciptakan adaptor database yang dapat digunakan oleh programmer/admin untuk memilih salah satu atau keduanya sekaligus. Silahkan ikuti panduan khusus RedisDB untuk pemahaman lebih lanjut.
 
 ![functional](https://user-images.githubusercontent.com/11875540/100571529-f7317a00-3305-11eb-8e6a-392dd8e22d10.png)
-Pertimbangan dalam memilih untuk mengembangkan SIMRS dengan menggunakan paradigma Fungsional, sebagai berikut:
+Pertimbangan penulis dalam memilih untuk mengembangkan SIMRS dengan menggunakan paradigma Fungsional antara lain sebagai berikut:
 - Meskipun paradigma fungsional adalah konsep yang sama tuanya dengan paradigma lain namun kalah popularitas dengan object oriented bagi masyarakat programmer di Indonesia. Hal ini menjadikan paradigma fungsional konsep yang unik untuk digunakan mengembangkan sistem skala Enterprise.
 - Paradigma fungsional memandang masalah dengan cara yang berbeda dengan object oriented programming (selanjutnya disingkat OOP). Jika OOP memandang permasalahan dan entitas sebagai object yang herediter, maka paradigma fungsional memandang keduanya sebagai fungsi/persamaan matematis. Konsekuensinya dalam pengembangan sistem enterprise adalah programmer harus memberikan solusi atas permasalahan logis dalam bentuk persamaan, sebuah/beberapa fungsi yang menerima input, mengolahnya, hingga menjadi keluaran yang diharapkan. Setiap fungsi dapat berjalan independen atau dependen terhadap fungsi lainnya, dan dengan catatan bahwa setiap fungsi tidak boleh memutasi data apapun diluar dari fungsi itu sendiri.
 - Sebagai konsekuensi dari berparadigma fungsional, maka sistem ini dalam pengembangannya tidak menggunakan sintaks iterasi seperti 'for loop' maupun 'while do'. Untuk kondisional, tidak menggunakan 'if elseif else' maupun 'switch'. Dan banyak lagi contoh praktik pemrograman konvensional lainnya yang tidak digunakan dalam mengembangkan sistem ini.
@@ -172,7 +173,7 @@ Pertimbangan dalam memilih untuk mengembangkan SIMRS dengan menggunakan paradigm
 
 ![mithril](https://user-images.githubusercontent.com/11875540/100571644-34960780-3306-11eb-87ad-33193ca7e61d.png)
 Pertimbangan dalam memilih MithrilJS sebagai frontend framework / kerangka kerja antarmuka adalah sebagai berikut:
-- Dalam lingkungan development JS, terdapat berbagai metode dalam rendering tampilan yang dapat dikategorikan menjadi 'manipulasi dom' dan 'virtual dom'. Metode virtual dom dianggap lebih cepat dan efisien dibandingkan metode manipulasi dom, dan telah sering dibuktikan melalui berbagai komparasi. Contoh framework manipulasi dom adalah Blaze, Spacebar, hingga Angular, sementara dari kategori terdapat React, Vue, hingga MithrilJS.
+- Dalam lingkungan development JS, terdapat berbagai metode dalam rendering tampilan yang dapat dikategorikan menjadi 'manipulasi dom' dan 'virtual dom'. Metode virtual dom dianggap lebih cepat dan efisien dibandingkan metode manipulasi dom, dan telah sering dibuktikan melalui berbagai komparasi. Contoh framework manipulasi dom adalah Blaze, Spacebar, hingga Angular, sementara dari kategori virtual dom terdapat React, Vue, hingga MithrilJS.
 - Bila manipulasi dom menerapkan prinsip 'separation of concern', maka virtual dom menerapkan prinsip 'unity of concern' antara logika bisnis dan tampilan. Maka dalam pengembangan sistem ini developer senantiasa mengikuti prinsip tersebut sehingga tidak ada pemisahan antara logika dan tampilan dan membuat keseluruhan kode menjadi ringkas.
 - Berbeda dengan ReactJS dan VueJS yang lebih dulu populer, MithrilJS tidak memiliki sintaks khusus untuk penggunannya. Karena MithrilJS hanya sebuah fungsi yang dapat menerima beberapa argumen untuk menghasilkan objek tampilan. Fleksibilitas ini memungkinkan developer untuk mengkode logika-tampilan dari yang sederhana hingga kompleks.
 
@@ -204,8 +205,8 @@ ___
 ![glitch](https://user-images.githubusercontent.com/11875540/100569825-c8b1a000-3301-11eb-8e3a-d0c6e7b6a766.png)
 Tahapan :
 1. Clone project ini dari halaman [Glitch](https://glitch.com/~simrs), rename nama project bila diperlukan
-Keterangan:
-1. Glitch adalah platform online terbuka yang mendukung seluruh developer di dunia untuk mengembangkan dan mempublikasikan karyanya secara online melalui domain acak dan container gratis yang disediakan. Glitch mendukung berbagai pilihan bahasa pemrograman, namun yang paling diutamakan adalah JS karena kemudahannya untuk dipelajari banyak developer pemula.
+
+Keterangan: Glitch adalah platform online terbuka yang mendukung seluruh developer di dunia untuk mengembangkan dan mempublikasikan karyanya secara online melalui domain acak dan container gratis yang disediakan. Glitch mendukung berbagai pilihan bahasa pemrograman, namun yang paling diutamakan adalah JS karena kemudahannya untuk dipelajari banyak developer pemula.
 
 ###  2.3.2. Bagian App (jika dari NodeJS)
 ![installnode](https://user-images.githubusercontent.com/11875540/100572153-68bdf800-3307-11eb-8bb9-05006b9fa7a9.png)
@@ -228,7 +229,7 @@ Keterangan:
 MONGO="isikan dengan connection string, dan ganti <username> dan <password>"
 dbname="nama databasenya"
 ```
-Bila tidak ingin menggunakan Atlas, silahkan ganti nilai variabel `MONGO="alamat lokal"` dengan alamat server database local Anda. Bila ingin menggunakan RedisDB sebagai alternatif MongoDB, silahkan ikuti panduan khusus pada halaman [SIMRS.dev dengan RedisDB](https://github.com/rikyperdana/simrs/wiki/RedisDB).
+Bila tidak ingin menggunakan Atlas, silahkan ganti nilai variabel `MONGO="alamat lokal"` dengan alamat server database lokal Anda. Bila ingin menggunakan RedisDB sebagai alternatif MongoDB, silahkan ikuti panduan khusus pada halaman [SIMRS.dev dengan RedisDB](https://github.com/rikyperdana/simrs/wiki/RedisDB).
 
 ### 2.3.4. Bagian Manajemen
 ![admin-admin](https://user-images.githubusercontent.com/11875540/101150394-c6797980-3652-11eb-95c8-c476d56ebbb2.png)
@@ -270,7 +271,7 @@ Peringatan:
 3. Import data adalah tanggungjawab dari admin manajemen yang menggunakan sistem. Kesalahan import data berpotensi mengosongkan kembali seluruh isi database untuk perbaikan.
 4. Hanya unggah file .csv yg sudah yakin benar pemformatan datanya.
 5. Pada file contoh import diatas sudah disediakan kolom komentar yang menandakan sebuah kolom wajib atau opsional.
-6. Baca kembali keseluruhan teks diatas, kesalahan isian data import **pasti** berakibat fatal
+6. Baca kembali keseluruhan teks diatas, kesalahan isian data import **pasti** berakibat fatal.
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
 ___
@@ -332,6 +333,7 @@ Tahapan backup data:
 2. Klik menu Manajemen > Database
 4. Klik tombol 'Backup' untuk menerima 5 buah file backup berformat .csv
 5. Pindahkan dan simpan 5 file tersebut pada folder khusus sesuai tanggal dan jam backup
+
 Catatan: Upayakan rutin melakukan backup harian, mingguan, atau bulanan pada jam non-operasional Rumah Sakit
 
 Tahapan restore data (WARNING! Hanya digunakan saat darurat):
@@ -339,15 +341,16 @@ Tahapan restore data (WARNING! Hanya digunakan saat darurat):
 2. Klik menu Manajemen > Database
 3. Klik tombol 'Restore' dan pilih file yang akan direstorasi kedalam database
 4. Lakukan ulang hingga kelima file tersebut berhasil direstorasi
+
 Catatan: WARNING! Pastikan file yang direstore adalah dari file yang dengan tanggal dan jam yang sama
 
 Tahapan import data master:
 1. Login sebagai admin manajemen
 2. Klik menu Manajemen > Database
-3. Persiapkan file import data master yang telah disesuaikan dengan format yang tercantum pada halaman Panduan 
-Import Data Master
+3. Persiapkan file import data master yang telah disesuaikan dengan format yang tercantum pada halaman Panduan Import Data Master
 4. Klik tombol 'Pilih File'
 5. Sistem akan memberitahukan bahwa import selesai
+
 Catatan: Menu ini hanya untuk digunakan pertama kali segera setelah aplikasi diinstal
 
 [Kembali ke atas](https://github.com/rikyperdana/simrs/wiki/Manual-Guide#11-daftar-isi)
