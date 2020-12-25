@@ -19,13 +19,12 @@ dan derita berdua, tanpanya saya akan menghadapi ini semua sendirian.
 
 Saya merasa penting halaman ucapan terimakasih ini untuk dicantumkan agar saya tidak lupa ada betapa banyak pihak 
 yang baik secara langsung maupun tidak langsung telah mengantarkan saya kepada posisi saat ini, dan menghasilkan 
-karya terbaik yang saya bisa saya berikan. Atas seluruh kebaikan yang saya telah--dan terus--terima tersebut, maka 
+karya terbaik yang bisa saya berikan. Atas seluruh kebaikan yang saya telah--dan terus--terima tersebut, maka 
 tidak berlebihan pula bila saya mengupayakan dan menjanjikan balasan terbaik yang bisa saya lakukan. Bilamana saya 
 tiada, saya ingin memberikan manfaat baik dalam bentuk karya tulis, software, video tutorial, dan lainnya kepada 
 publik untuk diakses secara terbuka dengan lisensi Open Source. Koleksi buku, catatan tangan, dan alat tulis akan 
-saya serahkan kepada Universitas Muhammadiyah Riau. Sementara carcass saya sebagai kadaver Fakultas Kedokteran, 
-dan semoga fenomena renal agenesis ini bisa membuka wawasan baru bagi generasi dokter muda yang akan datang. 
-Sekian.
+saya serahkan kepada Universitas Muhammadiyah Riau. Sementara kadaver saya untuk Fakultas Kedokteran, dan semoga 
+fenomena renal agenesis ini bisa membuka wawasan baru bagi generasi dokter muda yang akan datang. Sekian.
 
 Sincerely,
 
