@@ -146,13 +146,14 @@ A: Sistem ini normalnya tidak mengizinkan seorang user menjalani beberapa perana
 ***
 
 ## Tentang Sistem
-Q: Kami ingin mengganti susunan bed pada rawat inap, bagaimana?
-
-A: Minta kepada programmer Rumah Sakit atau developer untuk mengganti isi variabel `beds` pada jile `development/inpatient.js`. Kemudian pada terminal lakukan `npm run bundle` untuk menyiapkan aplikasi versi produksi.
-***
 Q: Kami ingin menambah/mengurangi ragam poliklinik, atau memperbaharui tarifnya, bagaimana?
 
-A: Minta kepada programmer Rumah Sakit atau developer untuk mengubah isi property `klinik` dan `tarif_klinik` file `development/selects.js`. Kemudian pada terminal lakukan `npm run bundle` untuk menyiapkan aplikasi versi produksi. Catatan: angka pada baris `tarif_klinik` mewakili tarif pada klinik yang tepat berada diatasnya.
+A: Minta kepada programmer Rumah Sakit atau developer untuk mengubah isi variabel `klinik` dan `tarif_klinik` pada file `custom.js`.
+Kemudian pada terminal lakukan `npm run bundle` untuk menyiapkan aplikasi versi produksi. Catatan: angka pada baris `tarif_klinik` mewakili tarif pada klinik yang tepat berada diatasnya.
+***
+Q: Kami ingin mengganti susunan bed pada rawat inap, bagaimana?
+
+A: Sama dengan cara diatas, silahkan ubah isi variabel `beds` pada file `custom.js`.
 ***
 Q: Kami hanya ingin mengunakan modul pendaftaran dan kasir saja, yang lain tidak usah. Apakah bisa?
 
