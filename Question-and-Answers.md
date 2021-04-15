@@ -116,14 +116,10 @@ Q: Apoteker ingin menjual obat secara langsung ke pengunjung rumah sakit, bagaim
 A: Pada halaman Apotik terdapat tombol 'Penjualan Bebas'. Dalam form tersebut apoteker dapat mengisikan daftar obat dan jumlahnya sesuai dengan permintaan pengunjung. Bila dikonfirmasi, sistem akan menunjukkan berapa biaya yang ditagihkan ke pengunjung berikut dengan daftar sumber batch tempat obat tersebut diambil. Pengunjung tersebut dapat membayar terlebih dahulu di kasir atau langsung di apotik (sesuai kebijakan rumah sakit). Setelah pengunjung membayar dan menunjukkan bukti bayarnya, apoteker klik-ganda pada tombol 'Serahkan' pada modal konfirmasi. Sistem akan merekam riwayat penjualan tersebut untuk pelaporan kedepannya (obat apa, jumlah berapa, keluar dari batch mana, tanggal berapa, dan nama apoteker yang mengeluarkan).
 ***
 
-## Tentang IGD dan Rawat Inap
+## Tentang IGD
 Q: Bagaimana cara melayani pasien yang masuk ke IGD melalui sistem?
 
 A: Nama pasien tersebut hanya akan muncul di daftar pasien IGD setelah petugas pendaftaran meregistrasikannya ke layanan IGD. Skenario pertama, perawat atau keluarga yang mewakili pasien meregistrasikan identitas pasien di loket pendaftaran. Skenario kedua (bila pasien tersebut datang sendiri), sementara SOAP dapat ditulis secara manual pada blanko SOAP dan setelah selesai dari IGD pasien pendaftarkan dirinya ke loket pendaftaran untuk melaporkan bahwa sudah mendapatkan pelayanan IGD. Bila pasien ingin dibekali obat, dokter menginputkan daftar obatnya ke dalam form SOAP digital. Bila ada obat/bhp yang terpakai selama masa pelayanan maka silahkan buat catatan tertulis untuk disampaikan ke petugas kasir.
-***
-Q: Pasien yang sedang menginap ingin pindah bed atau pindah kelas, bagaimana?
-
-A: Sejauh ini sistem belum menyediakan fungsi perpindahan bed. Mungkin akan dipertimbangkan untuk pengembangan kedepannya.
 ***
 
 ## Tentang User
